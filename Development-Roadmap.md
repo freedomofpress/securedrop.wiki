@@ -51,6 +51,8 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/19
 
 #### Application Code
 
+* Merge in Flask-Babel integration for internationalization of the Flask code. 
+
 * General cleanup of SecureDrop Flask application code: adopt a more standard layout for Flask code, remove circular imports, remove global state, reconsider `config.py`. 
 
 #### Support / Monitoring of SecureDrop Instances
