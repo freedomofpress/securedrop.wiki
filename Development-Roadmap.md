@@ -6,9 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## 0.4 Release Series Priorities (Q3 and Q4 in 2017)
 
-### SecureDrop 0.4.2
+### SecureDrop 0.4.3
 
-_Approximate Release Date: September 5, 2017_
+_Approximate Release Date: September 12, 2017_
 
 Tickets: https://github.com/freedomofpress/securedrop/milestone/19
 
@@ -52,7 +52,7 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/19
 
 * Automated verification and monitoring of SecureDrop instances.
 
-### SecureDrop 0.4.3
+### SecureDrop 0.4.4
 
 _Approximate Release Date: October 17, 2017_
 
@@ -80,7 +80,7 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/26
 
 * Formal user testing motivates further UI/UX changes and new features.  
 
-### SecureDrop 0.4.4
+### SecureDrop 0.4.5
 
 _Approximate Release Date: November 28, 2017_
 
