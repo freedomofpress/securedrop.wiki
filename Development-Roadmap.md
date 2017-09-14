@@ -54,7 +54,7 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/19
 
 ### SecureDrop 0.4.4
 
-_Approximate Release Date: October 17, 2017_
+_Approximate Release Date: October 24, 2017_
 
 Tickets: https://github.com/freedomofpress/securedrop/milestone/26
 
