@@ -6,7 +6,6 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## 0.4 Release Series Priorities (Q3 and Q4 in 2017)
 
-
 ### SecureDrop 0.4.4
 
 _Approximate Release Date: October 24, 2017_
@@ -47,7 +46,7 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/26
 
 ### SecureDrop 0.4.5
 
-_Approximate Release Date: November 28, 2017_
+_Approximate Release Date: December 5, 2017_
 
 Tickets: https://github.com/freedomofpress/securedrop/milestone/27
 
@@ -79,16 +78,11 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/27
 
 ### SecureDrop 0.5
 
-_Approximate Release Date: January 23, 2018_
+_Approximate Release Date: January 30, 2018_
 
 Tickets: https://github.com/freedomofpress/securedrop/milestone/28
 
 #### Web Application
-
-* Internationalization ([#1851](https://github.com/freedomofpress/securedrop/issues/1851),[#1168](https://github.com/freedomofpress/securedrop/issues/1168)):
-  * Internationalize source interface. 
-  * Begin accepting translations through a web-based translation platform. 
-  * Note: If this is ready to ship (through contributions) before this date, we will merge it into a prior release. 
 
 * Reconsider email notifications from SecureDrop
 
