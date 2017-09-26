@@ -111,6 +111,7 @@ SecureDrop deployments currently require two physical servers: the application a
 ### SecureDrop Reading Room
 
 Tickets (server): https://github.com/freedomofpress/securedrop/milestone/25
+Tickets (workstation): https://github.com/freedomofpress/securedrop-workstation
 
 Currently SecureDrop journalist users must use two devices, the Journalist Workstation and the Secure Viewing Station, and transfer documents between them manually via USB. This produces a very clunky and error-prone experience for journalists. The Secure Viewing Station is air-gapped and may not receive timely updates. Managing SecureDrop-specific configuration is difficult due to the amnesiac nature of Tails. 
 
@@ -122,9 +123,7 @@ The development goals are to also design and implement a prototype SecureDrop cl
 
 ### SecureDrop Application Code Rewrite
 
-The SecureDrop application code is currently two Python Flask applications that both run on the app server and both write to the same database. We have some cleanup and simplification in the roadmap for the 0.4 release series to break this application up into subcomponents that are as loosely coupled as possible. 
-
-Longer term, we will explore rewriting these subcomponents in Go or Rust. Until we move away from Python, we will consider moving to Django for the journalist interface, which would provide us with migrations support, auth and other useful features out of the box, immediately reducing the amount of Python code that the SecureDrop team needs to maintain.
+The SecureDrop application code is currently two Python Flask applications that both run on the app server and both write to the same database. We have some cleanup and simplification in the roadmap for the 0.4 release series to break this application up into subcomponents that are as loosely coupled as possible. Longer term, we will explore rewriting these subcomponents in Go or Rust. 
 
 ### Alternatives to OSSEC for SecureDrop Logging
 
