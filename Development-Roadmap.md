@@ -6,51 +6,6 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## 0.4 Release Series Priorities (Q3 and Q4 in 2017)
 
-### SecureDrop 0.4.3
-
-_Approximate Release Date: September 12, 2017_
-
-Tickets: https://github.com/freedomofpress/securedrop/milestone/19
-
-#### Logging and Intrusion Detection
-
-* Cleanup OSSEC rules to fix pain points for administrators and improve the SecureDrop monitoring story ([#1712](https://github.com/freedomofpress/securedrop/issues/1712), [#1691](https://github.com/freedomofpress/securedrop/issues/1691), [#1670](https://github.com/freedomofpress/securedrop/issues/1670), [#1667](https://github.com/freedomofpress/securedrop/issues/1667)). 
-
-#### Security Testing
-
-* Roll out financial compensation for the SecureDrop Bugcrowd bug bounty.
-
-#### Deployment / Installation
-
-* Reduce manual steps in the SecureDrop installation process. 
-
-* Review, update, and document Apache configs ([#1775](https://github.com/freedomofpress/securedrop/issues/1775), [#1607](https://github.com/freedomofpress/securedrop/issues/1607))
-
-* Support OCSP Stapling and consider OCSP Must-Staple for HTTPS configs ([#1941](https://github.com/freedomofpress/securedrop/issues/1941))
-
-#### Developer Workflow / CI
-
-* Move to a Docker-based development environment for a faster and smoother developer spin up ([#1748](https://github.com/freedomofpress/securedrop/issues/1748)). 
-
-* Linting and automated style checking in CI ([#1897](https://github.com/freedomofpress/securedrop/issues/1897), [#886](https://github.com/freedomofpress/securedrop/issues/886), [#1634](https://github.com/freedomofpress/securedrop/issues/1634)). 
-
-* Add style guide to contributor guidelines ([#47](https://github.com/freedomofpress/securedrop/issues/47)).
-
-* Improve staging CI builds: workflow for running Circle CI on PRs from forks ([#1826](https://github.com/freedomofpress/securedrop/issues/1826)), stabilize Circle CI builds ([#1825](https://github.com/freedomofpress/securedrop/issues/1825))
-
-#### Testing
-
-* 100% test coverage of SecureDrop application code.
-
-#### Application Code
-
-* First, merge in the Flask-Babel integration for internationalization of the Flask code before the cleanup and refactor below to avoid conflicts. 
-
-* General cleanup of SecureDrop Flask application code: adopt a more standard layout for Flask code, remove circular imports, remove global state, reconsider `config.py`. 
-
-#### Support / Monitoring of SecureDrop Instances
-
-* Automated verification and monitoring of SecureDrop instances.
 
 ### SecureDrop 0.4.4
 
@@ -60,17 +15,27 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/26
 
 #### Deployment / Installation
 
+* Ship new Tor releases via `securedrop-config` deb package ([#2106](https://github.com/freedomofpress/securedrop/issues/2106)).
+
 * Remove 2FA dependency on console login ([#1283](https://github.com/freedomofpress/securedrop/issues/1283)). 
 
-* Add support for 16.04 Ubuntu ([#1530](https://github.com/freedomofpress/securedrop/issues/1530))
+* Review, update, and document Apache configs ([#1775](https://github.com/freedomofpress/securedrop/issues/1775), [#1607](https://github.com/freedomofpress/securedrop/issues/1607))
 
-* Switch to upstream for system configuration to reduce custom hardening maintenance burden. 
+* Support OCSP Stapling and consider OCSP Must-Staple for HTTPS configs ([#1941](https://github.com/freedomofpress/securedrop/issues/1941))
 
-* System configuration revamp.
+* Move to a Docker-based development environment for a faster and smoother developer spin up ([#1748](https://github.com/freedomofpress/securedrop/issues/1748)). 
+
+#### Logging and Intrusion Detection
+
+* More OSSEC cleanup to fix pain points for administrators and improve the SecureDrop monitoring story ([#1712](https://github.com/freedomofpress/securedrop/issues/1712), [#1667](https://github.com/freedomofpress/securedrop/issues/1667)). 
 
 #### Application Code
 
-* Remove aging PyCrypto dependency ([#1609](https://github.com/freedomofpress/securedrop/issues/1609)). 
+* Merging of remainder of `i18n` code and ship first translations.
+
+* Refactoring of application code (at least [#2294](https://github.com/freedomofpress/securedrop/issues/2294) and  [#2057](https://github.com/freedomofpress/securedrop/issues/2057))
+
+* Increase test coverage to 100%
 
 #### Testing
 
@@ -86,6 +51,14 @@ _Approximate Release Date: November 28, 2017_
 
 Tickets: https://github.com/freedomofpress/securedrop/milestone/27
 
+#### Deployment
+
+* System configuration revamp.
+
+* Switch to upstream for system configuration to reduce custom hardening maintenance burden. 
+
+* Add support for 16.04 Ubuntu ([#1530](https://github.com/freedomofpress/securedrop/issues/1530))
+
 #### Logging and Intrusion Detection
 
 * Revamp logging: Automatically provide a subset of system alerts to FPF on an optional basis for upstream analysis ([#973](https://github.com/freedomofpress/securedrop/issues/973)).
@@ -95,6 +68,8 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/27
 * Enable database migrations in journalist interface ([#1419](https://github.com/freedomofpress/securedrop/issues/1419)).
 
 * Conversation view on source and journalist interfaces.
+
+* Remove aging PyCrypto dependency ([#1609](https://github.com/freedomofpress/securedrop/issues/1609)). 
 
 #### CI
 
