@@ -4,17 +4,21 @@ This document describes the current priorities for the SecureDrop project. If yo
 
 Please note that this is a tentative roadmap. As releases approach, tickets will become more fine grained. Items may be added, removed or modified. The versioning here may also change - e.g. if bugfixes need to be pushed out, there may be some deviation from this roadmap. 
 
-## 0.4 Release Series Priorities (Q3 and Q4 in 2017)
+## SecureDrop 0.5.x Release Series (Q4 2017 - Q1 2018)
 
-### SecureDrop 0.4.4
-
-_Approximate Release Date: October 24, 2017_
-
-Tickets: https://github.com/freedomofpress/securedrop/milestone/26
-
-#### Deployment / Installation
+### SecureDrop 0.5.1
 
 * Ship new Tor releases via `securedrop-config` deb package ([#2106](https://github.com/freedomofpress/securedrop/issues/2106)).
+
+* TBD
+
+## SecureDrop 0.6.x Release Series (Q1, Q2 2018)
+
+### SecureDrop 0.6
+
+* TBD
+
+## Items from Q3, Q4 2018 roadmap
 
 * Remove 2FA dependency on console login ([#1283](https://github.com/freedomofpress/securedrop/issues/1283)). 
 
@@ -22,19 +26,19 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/26
 
 * Support OCSP Stapling and consider OCSP Must-Staple for HTTPS configs ([#1941](https://github.com/freedomofpress/securedrop/issues/1941))
 
-* Move to a Docker-based development environment for a faster and smoother developer spin up ([#1748](https://github.com/freedomofpress/securedrop/issues/1748)). 
+* Move to a Docker-based development environment for a faster and smoother developer spin up ([#1748](https://github.com/freedomofpress/securedrop/issues/1748)). - PR up
 
 #### Logging and Intrusion Detection
 
-* More OSSEC cleanup to fix pain points for administrators and improve the SecureDrop monitoring story ([#1712](https://github.com/freedomofpress/securedrop/issues/1712), [#1667](https://github.com/freedomofpress/securedrop/issues/1667)). 
+* More OSSEC cleanup to fix pain points for administrators and improve the SecureDrop monitoring story ([#1712](https://github.com/freedomofpress/securedrop/issues/1712), [#1667](https://github.com/freedomofpress/securedrop/issues/1667)). - Some progress, more to do
 
 #### Application Code
 
-* Merging of remainder of `i18n` code and ship first translations.
+* Merging of remainder of `i18n` code and ship first translations. - Done
 
-* Refactoring of application code (at least [#2294](https://github.com/freedomofpress/securedrop/issues/2294) and  [#2057](https://github.com/freedomofpress/securedrop/issues/2057))
+* Refactoring of application code (at least [#2294](https://github.com/freedomofpress/securedrop/issues/2294) and  [#2057](https://github.com/freedomofpress/securedrop/issues/2057)) - Done
 
-* Increase test coverage to 100%
+* Increase test coverage to 100% - up to 92%, almost there 
 
 #### Testing
 
@@ -42,7 +46,7 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/26
 
 #### UI/UX
 
-* Formal user testing motivates further UI/UX changes and new features.  
+* Formal user testing motivates further UI/UX changes and new features. - Collaboration with Simply Secure beginning to do this
 
 ### SecureDrop 0.4.5
 
@@ -92,13 +96,13 @@ Tickets: https://github.com/freedomofpress/securedrop/milestone/28
 
 #### Developer/CI
 
-* Automation of Tails QA ([#1767](https://github.com/freedomofpress/securedrop/issues/1767))
+* Automation of Tails QA ([#1767](https://github.com/freedomofpress/securedrop/issues/1767)) - major progress
 
 #### Security Testing
 
-* Streamline security audit process
+* Streamline security audit process - slated for Summer 2018
 
-* Begin security audit process for the next round of major changes (e.g. the journalist API, rewritten application subcomponents) landing
+* Begin security audit process for the next round of major changes (e.g. the journalist API, rewritten application subcomponents) landing - slated for Summer 2018
 
 ## Next Generation SecureDrop: Prototyping
 
