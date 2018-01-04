@@ -8,101 +8,34 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### SecureDrop 0.5.1
 
+String and feature freeze: January 9, 2018
+Release date: January 16, 2018
+
 * Ship new Tor releases via `securedrop-config` deb package ([#2106](https://github.com/freedomofpress/securedrop/issues/2106)).
 
-* TBD
+### SecureDrop 0.5.2
+
+Release date: End of January (Tentative)
+
+* SecureDrop kernel update release: this is high priority and requires significant QA/testing energy prior to sending to production. 
+
+* SecureDrop threat model refresh: Currently under internal review, planned for public release end of January.
 
 ## SecureDrop 0.6.x Release Series (Q1, Q2 2018)
 
 ### SecureDrop 0.6
 
-* TBD
-
-## Items from Q3, Q4 2018 roadmap
-
-* Remove 2FA dependency on console login ([#1283](https://github.com/freedomofpress/securedrop/issues/1283)). 
-
-* Review, update, and document Apache configs ([#1775](https://github.com/freedomofpress/securedrop/issues/1775), [#1607](https://github.com/freedomofpress/securedrop/issues/1607))
-
-* Support OCSP Stapling and consider OCSP Must-Staple for HTTPS configs ([#1941](https://github.com/freedomofpress/securedrop/issues/1941))
-
-* Move to a Docker-based development environment for a faster and smoother developer spin up ([#1748](https://github.com/freedomofpress/securedrop/issues/1748)). - PR up
-
-#### Logging and Intrusion Detection
-
-* More OSSEC cleanup to fix pain points for administrators and improve the SecureDrop monitoring story ([#1712](https://github.com/freedomofpress/securedrop/issues/1712), [#1667](https://github.com/freedomofpress/securedrop/issues/1667)). - Some progress, more to do
-
-#### Application Code
-
-* Merging of remainder of `i18n` code and ship first translations. - Done
-
-* Refactoring of application code (at least [#2294](https://github.com/freedomofpress/securedrop/issues/2294) and  [#2057](https://github.com/freedomofpress/securedrop/issues/2057)) - Done
-
-* Increase test coverage to 100% - up to 92%, almost there 
-
-#### Testing
-
-* Enable running the functional tests against an external service for integration testing.
-
-#### UI/UX
-
-* Formal user testing motivates further UI/UX changes and new features. - Collaboration with Simply Secure beginning to do this
-
-### SecureDrop 0.4.5
-
-_Approximate Release Date: December 5, 2017_
-
-Tickets: https://github.com/freedomofpress/securedrop/milestone/27
-
-#### Deployment
-
-* System configuration revamp.
-
-* Switch to upstream for system configuration to reduce custom hardening maintenance burden. 
+Approximate release date: March 13, 2018
 
 * Add support for 16.04 Ubuntu ([#1530](https://github.com/freedomofpress/securedrop/issues/1530))
 
-#### Logging and Intrusion Detection
+* Add grsecurity testing in CI
 
-* Revamp logging: Automatically provide a subset of system alerts to FPF on an optional basis for upstream analysis ([#973](https://github.com/freedomofpress/securedrop/issues/973)).
-
-#### Application Code
-
-* Enable database migrations in journalist interface ([#1419](https://github.com/freedomofpress/securedrop/issues/1419)).
-
-* Conversation view on source and journalist interfaces.
-
-* Remove aging PyCrypto dependency ([#1609](https://github.com/freedomofpress/securedrop/issues/1609)). 
-
-#### CI
-
-* Add grsecurity and AppArmor tests in CI
-
-## 0.5 Release Series Priorities (Q1 2018)
-
-### SecureDrop 0.5
-
-_Approximate Release Date: January 30, 2018_
-
-Tickets: https://github.com/freedomofpress/securedrop/milestone/28
-
-#### Web Application
-
-* Reconsider email notifications from SecureDrop
-
-* Consider configurable auto-delete of submissions ("Disappearing submissions")
-
-* DOS detection/mitigations
-
-#### Developer/CI
-
-* Automation of Tails QA ([#1767](https://github.com/freedomofpress/securedrop/issues/1767)) - major progress
-
-#### Security Testing
+## Security Auditing
 
 * Streamline security audit process - slated for Summer 2018
 
-* Begin security audit process for the next round of major changes (e.g. the journalist API, rewritten application subcomponents) landing - slated for Summer 2018
+* Begin security audit process for the next round of major changes (e.g. the journalist API, Qubes workstation) landing - slated for Summer 2018
 
 ## Next Generation SecureDrop: Prototyping
 
@@ -127,7 +60,7 @@ The development goals are to also design and implement a prototype SecureDrop cl
 
 ### SecureDrop Application Code Rewrite
 
-The SecureDrop application code is currently two Python Flask applications that both run on the app server and both write to the same database. We have some cleanup and simplification in the roadmap for the 0.4 release series to break this application up into subcomponents that are as loosely coupled as possible. Longer term, we will explore rewriting these subcomponents in Go or Rust. 
+The SecureDrop application code is currently two Python Flask applications that both run on the app server and both write to the same database. We should break this application up into subcomponents that are as loosely coupled as possible. Longer term, we will explore rewriting these subcomponents in Go or Rust. 
 
 ### Alternatives to OSSEC for SecureDrop Logging
 
