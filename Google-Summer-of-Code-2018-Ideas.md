@@ -15,7 +15,7 @@ We maintain a [full section of documents](https://docs.securedrop.org/en/stable/
 
 ### Tips for writing GSoC application
 
-Please mentioned *SecureDrop* in the title of your student application.
+Please mention *SecureDrop* in the title of your student application. Use the [student template](http://python-gsoc.org/studenttemplate.html) from the PSF to write your application.
 
 ## Project Ideas
 
