@@ -45,6 +45,8 @@ Intermediate
 - **Potential mentors**
 
 [Loïc Dachary](mailto:loic@dachary.org)
+[heartsucker](https://github.com/heartsucker)
+[kushaldas](https://github.com/kushaldas)
 
 ### Idea 2
 
