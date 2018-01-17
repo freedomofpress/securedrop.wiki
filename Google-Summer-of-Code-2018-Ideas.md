@@ -20,7 +20,7 @@ Please mention *SecureDrop* in the title of your student application. Use the [s
 
 The following are the project ideas we already have. Students can choose any of the following to work, or they can come the gitter channel mentioned above to discuss any new ideas.
 
-### Idea 1
+### Add SecureDrop packages to Debian GNU/Linux and tails
 
 - **Description**
 Rewrite [ansible based package creation](https://github.com/freedomofpress/securedrop/tree/develop/install_files/ansible-base/roles/build-generic-pkg) for the [SecureDrop app](https://github.com/freedomofpress/securedrop/tree/develop/install_files/ansible-base/roles/build-securedrop-app-code-deb-pkg) into proper [Debian GNU/Linux packages](https://www.debian.org/doc/debian-policy/) and submit them to Debian GNU/Linux. 
