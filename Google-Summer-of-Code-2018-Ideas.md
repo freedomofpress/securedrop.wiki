@@ -48,6 +48,13 @@ Intermediate
 [heartsucker](https://github.com/heartsucker)
 [kushaldas](https://github.com/kushaldas)
 
+### Reproducible builds for SecureDrop Debian packages
+- **Description**: The Debian packages used for SecureDrop are built from a signed git tag on the GitHub repository, then distributed via an apt repository. The package build process is not reproducible, however, so users who wish to verify the integrity of the packages beyond trusting the SecureDrop Release Signing Key cannot easily do so. 
+- **Skills required** Debian, packaging, diffoscope
+- **Difficulty level**: Intermediate
+- **Related links to read**
+- **Potential mentors**: [conorsch](https://github.com/conorsch)
+
 ### Improve monitoring of SecureDrop source interfaces
 
 - **Description**: We currently use Nagios to monitor source interfaces. We send alerts to SecureDrop administrators when we detect their source interfaces are down. Unfortunately the current approach leads to a lot of false positives, which causes admin frustration and confusion. The student’s project would be to develop an improved monitoring solution using the Tor stem library and integrate it into the securedrop.org directory (being migrated to Django).
