@@ -48,12 +48,11 @@ Intermediate
 [heartsucker](https://github.com/heartsucker)
 [kushaldas](https://github.com/kushaldas)
 
-### Idea 2
+### Improve monitoring of SecureDrop source interfaces
 
-
-
-- **Description**
-- **Skills required**
-- **Difficulty level**
+- **Description**: We currently use Nagios to monitor source interfaces. We send alerts to SecureDrop administrators when we detect their source interfaces are down. Unfortunately the current approach leads to a lot of false positives, which causes admin frustration and confusion. The student’s project would be to develop an improved monitoring solution using the Tor stem library and integrate it into the securedrop.org directory (being migrated to Django).
+- **Skills required** Python, Django, stem
+- **Difficulty level**: Intermediate
 - **Related links to read**
-- **Potential mentors**
+- **Potential mentors**: [redshiftzero](https://github.com/redshiftzero), [kushaldas](https://github.com/kushaldas)
+
