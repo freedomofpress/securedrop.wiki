@@ -33,10 +33,8 @@ The following are the project ideas we already have. Students can choose any of 
 - **Skills required** Debian, packaging, diffoscope
 - **Difficulty level**: Intermediate
 - **Related links to read**
-- **Potential mentors**: 
+- **Potential mentors**: [conorsch](https://github.com/conorsch),  [kushaldas](https://github.com/kushaldas)
 
-[conorsch](https://github.com/conorsch)
-[kushaldas](https://github.com/kushaldas)
 ### Improve monitoring of SecureDrop source interfaces
 
 - **Description**: We currently use Nagios to monitor source interfaces. We send alerts to SecureDrop administrators when we detect their source interfaces are down. Unfortunately the current approach leads to a lot of false positives, which causes admin frustration and confusion. The student’s project would be to develop an improved monitoring solution using the Tor stem library and integrate it into the securedrop.org directory (being migrated to Django).
