@@ -23,13 +23,9 @@ The following are the project ideas we already have. Students can choose any of 
 ### Add SecureDrop packages to Debian GNU/Linux and tails
 
 - **Description** Rewrite [ansible based package creation](https://github.com/freedomofpress/securedrop/tree/develop/install_files/ansible-base/roles/build-generic-pkg) for the [SecureDrop app](https://github.com/freedomofpress/securedrop/tree/develop/install_files/ansible-base/roles/build-securedrop-app-code-deb-pkg) into proper [Debian GNU/Linux packages](https://www.debian.org/doc/debian-policy/) and submit them to Debian GNU/Linux.  After the packages are part of the official Debian GNU/Linux distribution, propose them for integration in [tails](https://tails.boum.org/).
-
 - **Skills required** Ansible, Python, Debian GNU/Linux packaging
-
 - **Difficulty level** Intermediate
-
 - **Related links to read** [pdf-redact-tools added to Debian GNU/Linux](https://github.com/firstlookmedia/pdf-redact-tools/issues/26), [pdf-redact-tools package proposal to tails](https://labs.riseup.net/code/issues/15052)
-
 - **Potential mentors** [Loïc Dachary](mailto:loic@dachary.org), [heartsucker](https://github.com/heartsucker), [kushaldas](https://github.com/kushaldas)
 
 ### Reproducible builds for SecureDrop Debian packages
