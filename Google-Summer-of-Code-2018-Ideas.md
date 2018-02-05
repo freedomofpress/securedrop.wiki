@@ -51,7 +51,7 @@ The following are the project ideas we already have. Students can choose any of 
 - **Potential mentors**: [redshiftzero](https://github.com/redshiftzero),  [emkll](https://github.com/emkll)
 
 ### Prototype Greenfield Re-Design of the Logging story with Elasticsearch-Logstash + OSSEC
-A SecureDrop production deployment today currently utilizes a second physical instance dedicated to running [ossec HIDS](https://ossec.github.io/) and sending out email alerts. The current design very frail and barrages the administrator with messages that are not directly actionable. Internally at FPF, we have a lot of experience with the ELK stack (Elasticsearch-Logstash-Kibana) coupled with Elastalert for generating actionable alerts. We need someone to go one step further, do further research, and integrate a HIDS (OSSEC the first likely candidate) into the system and get actionable alerts firing again!
+A SecureDrop production deployment today currently utilizes a second physical instance dedicated to running [ossec HIDS](https://ossec.github.io/) and sending out email alerts. The current design is frail and barrages the administrator with messages that are not directly actionable. Internally at FPF, we have a lot of experience with the ELK stack (Elasticsearch-Logstash-Kibana) coupled with Elastalert for generating actionable alerts. We need someone to go one step further, do further research, and integrate a HIDS (OSSEC the first likely candidate) into the system and get actionable alerts firing again!
 - **Skills required** Python, Docker 
 - **Difficulty level**: Hard
 - **Potential mentors**: [msheiny](https://github.com/msheiny),  [conorsch](https://github.com/conorsch)
