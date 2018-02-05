@@ -42,3 +42,10 @@ The following are the project ideas we already have. Students can choose any of 
 - **Difficulty level**: Intermediate
 - **Related links to read**
 - **Potential mentors**: [conorsch](https://github.com/conorsch),  [kushaldas](https://github.com/kushaldas)
+
+### Prototype client-side cryptography for use in SecureDrop
+- **Description**: SecureDrop currently encrypts submissions server-side. An attacker that is able to compromise the SecureDrop server can read submissions in server memory before submissions are written (encrypted) to disk. SecureDrop does not perform client-side cryptography, as we recommend sources to disable JavaScript, as it may be an attack vector to serve JavaScript-based exploits from an attacker-controlled server (a watering hole attack). However, if we used a browser extension ([see one approach here](https://github.com/tasn/webext-signed-pages)) that for example, only executes code that is signed by a developer, then we could perform encryption client-side while preventing the execution of potentially malicious code, thus ensuring end-to-end encryption of SecureDrop submissions.
+- **Skills required** JavaScript, cryptography, UI/UX
+- **Difficulty level**: Hard
+- **Related links to read**: [SecureDrop issue #92: client-side crypto](https://github.com/freedomofpress/securedrop/issues/92), [Background on the use of JavaScript exploits to deanonymize Tor users](https://arstechnica.com/information-technology/2013/08/attackers-wield-firefox-exploit-to-uncloak-anonymous-tor-users/)
+- **Potential mentors**: [redshiftzero](https://github.com/redshiftzero),  [emkll](https://github.com/emkll)
