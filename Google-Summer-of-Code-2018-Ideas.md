@@ -56,3 +56,9 @@ A SecureDrop production deployment today currently utilizes a second physical in
 - **Difficulty level**: Hard
 - **Potential mentors**: [msheiny](https://github.com/msheiny),  [conorsch](https://github.com/conorsch)
 
+### Develop SecureDrop admin client
+- **Description**: SecureDrop instances are installed and administered using a basic command-line administration tool (a combination of ansible, bash and python scripts). The goal of this project would be develop a user-friendly graphical interface to allow an easy and user-friendly way to install and maintain a SecureDrop instance. This would reduce SecureDrop’s administrative burden and decrease the technical skill level required for a SecureDrop administrator.
+
+- **Skills required** Python, UI/UX
+- **Difficulty level**: Easy
+- **Related links to read**: [SecureDrop issue #2976: add securedrop-admin upgrade command](https://github.com/freedomofpress/securedrop/issues/2976)- **Potential mentors**: [redshiftzero](https://github.com/redshiftzero), [kushaldas](https://github.com/kushaldas)
