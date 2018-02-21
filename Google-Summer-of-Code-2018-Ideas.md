@@ -8,6 +8,11 @@ The project has a few different parts, the actual web application is a Python Fl
 
 We use a [gitter channel](https://gitter.im/freedomofpress/securedrop) and a [forum](https://forum.securedrop.club/c/development) for all the communication related to the development of the project. We also have daily video stand up meetings at 18:00UTC. Any interested student should come to the gitter channel and say "Hi". The developers of the project are located in different timezones all across the world, so it may take sometime before someone replies on the channel.
 
+### Links to read before everything else
+
+* [How To Ask Questions The Smart Way](http://catb.org/~esr/faqs/smart-questions.html)
+* [Communication guidelines](http://www.shakthimaan.com/downloads/glv/presentations/communication-guidelines.pdf)
+
 ### Getting started with development of SecureDrop
 
 We maintain a [full section of documents](https://docs.securedrop.org/en/latest/development/getting_started.html) on how to get started with development of SecureDrop. Please start from there and ask any question you have in the [gitter channel](https://gitter.im/freedomofpress/securedrop) or the [forum](https://forum.securedrop.club/c/development) .
