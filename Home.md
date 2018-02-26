@@ -1,1 +1,1 @@
-Welcome to the securedrop wiki!
+Welcome to the SecureDrop wiki! This wiki is used for public planning documents and meeting minutes primarily of interest to the developers. For documentation, see: https://docs.securedrop.org/
