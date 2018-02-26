@@ -5,6 +5,7 @@ This page is a list of the notes of the development team's daily standups; this 
 - What blockers, if any, do you anticipate?
 
 The meeting generally takes place in the following Jitsi meeting room:
+
 https://meet.jit.si/QuickWizardsDanceHigh
 
 # February 2018
