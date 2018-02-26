@@ -1,0 +1,6 @@
+This page is a list of the notes of the development team's daily standups; this includes both FPF staff and volunteers who want to give status updates. A standup typically answers three questions:
+
+- What did you do yesterday / most recent work day?
+- What are you planning to do today?
+- What blockers, if any, do you anticipate?
+
