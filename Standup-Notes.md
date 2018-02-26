@@ -2,7 +2,7 @@ This page is a list of the notes of the development team's daily standups; this 
 
 - What did you do yesterday / most recent work day?
 - What are you planning to do today?
-- What blockers, if any, do you anticipate?
+- What blockers or impediments, if any, do you anticipate?
 
 The meeting generally takes place in the following Jitsi meeting room:
 
