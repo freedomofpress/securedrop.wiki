@@ -4,3 +4,6 @@ This page is a list of the notes of the development team's daily standups; this 
 - What are you planning to do today?
 - What blockers, if any, do you anticipate?
 
+# February 2018
+
+[[Standup Notes/2018-02-26]]
