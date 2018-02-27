@@ -4,7 +4,7 @@ This page is a list of the notes of the development team's daily standups; this 
 - What are you planning to do today?
 - What blockers or impediments, if any, do you anticipate?
 
-The meeting generally takes place in the following Jitsi meeting room:
+The meeting generally takes place in the following Jitsi meeting room. If you plan to participate for the first time, please do click your profile picture to choose a name:
 
 https://meet.jit.si/QuickWizardsDanceHigh
 
