@@ -54,7 +54,7 @@ Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Mike, Mickael, Loic, Be
 
 *Today:* Upgrade testing on physical instance. Getting OSSEC alerts - will investigate. Signal cLI flow.
     
-*Blockers:*
+*Blockers:* None
 
 # Bernard
 
