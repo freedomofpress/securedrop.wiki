@@ -8,6 +8,10 @@ The meeting generally takes place in the following Jitsi meeting room. If you pl
 
 https://meet.jit.si/QuickWizardsDanceHigh
 
+# March 2018
+
+- [[Standup Notes/2018-03-02]]
+
 # February 2018
 
 - [[Standup Notes/2018-02-26]]
