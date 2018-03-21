@@ -1,6 +1,6 @@
 Sprint Planning Meeting, SecureDrop, March 21, 2018
 
-Participants (alphabetical): Conor, Emmanuel, Erik, Freddy, Harris, Jen, Kushal, Loic (listening in), Mike, Mickael
+Participants (alphabetical): Conor, Emmanuel, Erik, Freddy, Harris, Jen, Kushal, Loic (listening in + providing context), Mike, Mickael
 
 Agenda: 
 
