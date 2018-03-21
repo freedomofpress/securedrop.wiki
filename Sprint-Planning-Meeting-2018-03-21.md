@@ -10,7 +10,7 @@ Agenda:
 https://docs.google.com/spreadsheets/d/1suD_hQApz2cAm3JT4AZLmgsnuzpYWotgvudE3keulqs/edit#gid=0
 
 2) Review our tools:
-[Board](https://github.com/orgs/freedomofpress/projects/1?fullscreen=true), [Task Estimation](https://docs.google.com/spreadsheets/d/1dCbE4PrhVTjOHf_QrVQj43Wkx7ViClAK4R4WhCHiq9A/edit#gid=0). Task scores: 2, 4, 8, 16, 32 - roughly map against hours, but we'll lose that distinction as we develop a better sense of real team capacity.
+[Board](https://github.com/orgs/freedomofpress/projects/1?fullscreen=true) (requires org access), [Task Estimation](https://docs.google.com/spreadsheets/d/1dCbE4PrhVTjOHf_QrVQj43Wkx7ViClAK4R4WhCHiq9A/edit#gid=0). Task scores: 2, 4, 8, 16, 32 - roughly map against hours, but we'll lose that distinction as we develop a better sense of real team capacity.
 
 3) Agree on the primary sprint goals. Proposed:
 
