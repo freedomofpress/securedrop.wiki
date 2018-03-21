@@ -2,4 +2,4 @@ Welcome to the SecureDrop wiki! This wiki is used for public planning documents 
 
 Notes you will find here:
 - [[Standup Notes]] - for daily standup Monday, Tuesday, Wednesday, Thursday, Friday. (Thursdays are extended to 30 minutes to allow for small updates and issue/PR triage.)
-- [[Sprint Planning Notes]] - capturing agendas/outputs of sprint planing meetings every week
+- [[Sprint Planning Notes]] - capturing agendas/outputs of sprint planing meetings every two weeks
