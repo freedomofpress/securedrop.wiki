@@ -71,7 +71,6 @@ From Gitter: "I will miss the standup/engineering meeting today. I scheduled an 
 
 ## Other discussions
 
-- UX interviews update (Bernard, Loic)
 - Signal CLI discussion - see ticket https://github.com/freedomofpress/securedrop/issues/3182
 
 Package is a fork of libsignal - pretty much a one person team. Simply doing device management, no change or modifications to any code that does transmission of code or encryption. Java dependency might induce operational/security issues.
