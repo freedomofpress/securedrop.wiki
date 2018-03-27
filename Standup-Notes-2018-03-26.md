@@ -30,11 +30,11 @@ Mostly on non-SD work now
 
 # Kushal
 
-*Yesterday:*: Worked on the io.open PR, thank you @heartsucker for merging that.
+*Yesterday:* Worked on the io.open PR, thank you @heartsucker for merging that.
 
-*Today:*: Fixed the merge conflict for #3036 but that caused missing things in test_source. I also created 3 issues for #1966 
+*Today:* Fixed the merge conflict for #3036 but that caused missing things in test_source. I also created 3 issues for #1966 
 
-*Blockers:*None
+*Blockers:* None
 
 # Loic
 
