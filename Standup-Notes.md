@@ -26,6 +26,7 @@ https://meet.jit.si/QuickWizardsDanceHigh
 - [[Standup Notes/2018-03-27]]
 - [[Standup Notes/2018-03-28]]
 - [[Standup Notes/2018-03-29]] (extended)
+- [[Standup Notes/2018-03-30]]
 
 # February 2018
 
