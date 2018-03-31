@@ -55,7 +55,7 @@ I want to **get fast software updates**, so that I can make of new features when
 
 #### Moderate confidence of value
 
-I want to **see which journalists are working on which source documents** so that I can avoid stepping on any toes. 
+I want to **see which journalists are working on which source documents** so that I can coordinate and follow up with specific journalists in my organization. 
 
 #### Low confidence of value
 > *↑ Note: This is where we need the most user research to validate that these reflect real world needs.*
