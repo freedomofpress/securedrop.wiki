@@ -1,3 +1,5 @@
+*See [this forum post](https://forum.securedrop.club/t/collecting-organizing-user-stories-for-the-qubes-os-securedrop-workstation/565) for background on this page.*
+
 ## “As a journalist, I …”
 
 ### Covered in current SecureDrop Workstation prototype
