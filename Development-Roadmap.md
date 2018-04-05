@@ -4,38 +4,30 @@ This document describes the current priorities for the SecureDrop project. If yo
 
 Please note that this is a tentative roadmap. As releases approach, tickets will become more fine grained. Items may be added, removed or modified. The versioning here may also change - e.g. if bugfixes need to be pushed out, there may be some deviation from this roadmap. 
 
-## SecureDrop 0.5.x Release Series (Q4 2017 - Q1 2018)
-
-### SecureDrop 0.5.1
-
-String and feature freeze: January 9, 2018
-Release date: January 16, 2018
-
-* Ship new Tor releases via `securedrop-config` deb package ([#2106](https://github.com/freedomofpress/securedrop/issues/2106)).
-
-### SecureDrop 0.5.2
-
-Release date: End of January (Tentative)
-
-* SecureDrop kernel update release: this is high priority and requires significant QA/testing energy prior to sending to production. 
-
-* SecureDrop threat model refresh: Currently under internal review, planned for public release end of January.
-
-## SecureDrop 0.6.x Release Series (Q1, Q2 2018)
-
 ### SecureDrop 0.6
 
-Approximate release date: March 13, 2018
+SecureDrop 0.6 was released on March 13, 2018. Highlights from this release include a major Linux kernel upgrade for the SecureDrop servers and a simplified process for updating workstations and server configurations. [See the release notes for details](https://securedrop.org/news/securedrop-06-released).
 
-* Add support for 16.04 Ubuntu ([#1530](https://github.com/freedomofpress/securedrop/issues/1530))
+### SecureDrop 0.7
 
-* Add grsecurity testing in CI
+This release is slated for May 8, 2018, and relevant issues/pull requests are associated with the [release milestones](https://github.com/freedomofpress/securedrop/milestone/42). In addition to many bugfixes, highlights of this release will likely include:
 
-## Security Auditing
+- a graphical updater for journalist workstations
+- support for connecting to the SecureDrop servers using the local network, without using Tor
+- daily yes/no email notification to journalists about new SecureDrop submissions
 
-* Streamline security audit process - slated for Summer 2018
+### Later this year
 
-* Begin security audit process for the next round of major changes (e.g. the journalist API, Qubes workstation) landing - slated for Summer 2018
+We're anticipating the following major changes to SecureDrop later this calendar year:
+
+- Support for Ubuntu Xenial (16.04)
+- An API for the journalist interface, which will be used by the SecureDrop Workstation (see below)
+- Support for schema migrations, and for migrating configuration files to newer versions
+- UI improvements to the "shared inbox" workflow
+
+### Security Auditing
+
+We anticipate a renewed security audit in late 2018, which will be focused on the SecureDrop Workstation (see below).
 
 ## Next Generation SecureDrop: Prototyping
 
