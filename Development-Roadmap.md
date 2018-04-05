@@ -45,7 +45,7 @@ In order to evolve the SecureDrop architecture, as time permits, we are explorin
 
 SecureDrop deployments currently require two physical servers: the application and monitoring servers, as well as a hardware firewall. While the application and monitoring servers receive automatic updates via apt, the hardware firewall does not. We will explore migrating SecureDrop to a container-based deployment: initially prototyping with Docker and later using CoreOS Container Linux. The goal is to consolidate these three physical components into one physical machine and enable automatic updates across all these containers. 
 
-### SecureDrop Reading Room
+### SecureDrop Workstation
 
 Tickets (server): https://github.com/freedomofpress/securedrop/milestone/25
 Tickets (workstation): https://github.com/freedomofpress/securedrop-workstation
@@ -54,9 +54,7 @@ Currently SecureDrop journalist users must use two devices, the Journalist Works
 
 To address these concerns, this prototyping project is a dedicated Qubes-based SecureDrop workstation for journalists to use to decrypt, read, and work with SecureDrop documents. This workstation would consolidate the Journalist Workstation and Secure Viewing Station into one device, with Xen-based compartmentalization replacing the airgap. 
 
-The automation-related goals are to get the existing SecureDrop architecture running on Qubes (equivalent of the journalist + SVS drives working on one physical machine). We would also need to figure out the provisioning (using SALT management stack to setup VMs) and update story. 
-
-The development goals are to also design and implement a prototype SecureDrop client using a API on the journalist workstation. The earliest this could go to prod is in the SecureDrop 0.5.x release series.  
+As of April 2018, the SecureDrop Workstation prototype can connect to a SecureDrop server and download submissions. We are in the process of prioritizing, designing and developing additional functionality.
 
 ### SecureDrop Application Code Rewrite
 
