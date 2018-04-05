@@ -10,7 +10,7 @@ SecureDrop 0.6 was released on March 13, 2018. Highlights from this release incl
 
 ### SecureDrop 0.7
 
-This release is slated for May 8, 2018, and relevant issues/pull requests are associated with the [release milestones](https://github.com/freedomofpress/securedrop/milestone/42). In addition to many bugfixes, highlights of this release will likely include:
+This release is slated for May 8, 2018, and relevant issues/pull requests are associated with the [release milestone](https://github.com/freedomofpress/securedrop/milestone/42). In addition to many bugfixes, highlights of this release will likely include:
 
 - a graphical updater for journalist workstations
 - support for connecting to the SecureDrop servers using the local network, without using Tor
