@@ -33,10 +33,6 @@ We anticipate a renewed security audit in late 2018, which will be focused on th
 
 In order to evolve the SecureDrop architecture, as time permits, we are exploring some prototyping projects. As the prototypes mature, we will bring them into mainline SecureDrop. Prototyping projects include:
 
-### Containerize SecureDrop
-
-SecureDrop deployments currently require two physical servers: the application and monitoring servers, as well as a hardware firewall. While the application and monitoring servers receive automatic updates via apt, the hardware firewall does not. We will explore migrating SecureDrop to a container-based deployment: initially prototyping with Docker and later using CoreOS Container Linux. The goal is to consolidate these three physical components into one physical machine and enable automatic updates across all these containers. 
-
 ### SecureDrop Workstation
 
 Tickets (server): https://github.com/freedomofpress/securedrop/milestone/25
@@ -48,12 +44,10 @@ To address these concerns, this prototyping project is a dedicated Qubes-based S
 
 As of April 2018, the SecureDrop Workstation prototype can connect to a SecureDrop server and download submissions. We are in the process of prioritizing, designing and developing additional functionality.
 
-### SecureDrop Application Code Rewrite
+### Containerize SecureDrop
 
-The SecureDrop application code is currently two Python Flask applications that both run on the app server and both write to the same database. We should break this application up into subcomponents that are as loosely coupled as possible. Longer term, we will explore rewriting these subcomponents in Go or Rust. 
+SecureDrop deployments currently require two physical servers: the application and monitoring servers, as well as a hardware firewall. While the application and monitoring servers receive automatic updates via apt, the hardware firewall does not. We will explore migrating SecureDrop to a container-based deployment: initially prototyping with Docker and later using CoreOS Container Linux. The goal is to consolidate these three physical components into one physical machine and enable automatic updates across all these containers. 
 
 ### Alternatives to OSSEC for SecureDrop Logging
 
-Tickets: https://github.com/freedomofpress/securedrop/milestone/29
-
-SecureDrop currently uses OSSEC for alerts. We should determine if this is still the best tool for the task or if other alternatives, e.g. the Elasticsearch, Logstash, and Kibana (ELK) stack might be a better. The logging solution we choose should also work well in a context where a subset of alerts are sent to FPF for review (on an optional basis, as is planned in the 0.4.x release series). 
+SecureDrop currently uses OSSEC for alerts. We should determine if this is still the best tool for the task or if other alternatives, e.g. the Elasticsearch, Logstash, and Kibana (ELK) stack might be a better. The logging solution we choose should also work well in a context where a subset of alerts are sent to FPF for review.
