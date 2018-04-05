@@ -35,8 +35,7 @@ In order to evolve the SecureDrop architecture, as time permits, we are explorin
 
 ### SecureDrop Workstation
 
-Tickets (server): https://github.com/freedomofpress/securedrop/milestone/25
-Tickets (workstation): https://github.com/freedomofpress/securedrop-workstation
+Workstation repository: https://github.com/freedomofpress/securedrop-workstation
 
 Currently SecureDrop journalist users must use two devices, the Journalist Workstation and the Secure Viewing Station, and transfer documents between them manually via USB. This produces a very clunky and error-prone experience for journalists. The Secure Viewing Station is air-gapped and may not receive timely updates. Managing SecureDrop-specific configuration is difficult due to the amnesiac nature of Tails. 
 
