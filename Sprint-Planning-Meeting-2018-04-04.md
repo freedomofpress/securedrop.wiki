@@ -53,6 +53,6 @@ We try to stick to the sprint backlog _except_ for:
 
 We may run out of tasks that one team member can work on! We will keep an eye on our velocity and may do mid-point adjustment. 
 
-# 5) Estimate and pick tasks for sprint backlog => screenshare
+# 5) Estimate and pick tasks for sprint backlog
 
 # 6) Any immediate blockers we should discuss?
