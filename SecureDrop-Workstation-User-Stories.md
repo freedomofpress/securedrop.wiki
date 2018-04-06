@@ -65,7 +65,7 @@ I want to **see which journalists are working on which source documents**, so th
 > *↑ Note: This is where we need the most user research to validate that these reflect real world needs.*
 
 I want to **organize the submissions I am dealing with by recent activity**, so that I can focus my attention on sources who have recently submitted or responded.
-> *↑ Note: This was specifically referenced in one user interview.
+> *↑ Note: This was specifically referenced in one user interview.*
 
 I want to **organize the submissions I am dealing with into queues** such as “to do”, “in progress”, “rejected” so that I can manage my work effectively.
 
