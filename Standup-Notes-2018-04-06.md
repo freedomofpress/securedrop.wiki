@@ -6,14 +6,6 @@
     
 *Blockers:* None
  
-# Emmanuel
- 
-*Yesterday:* 
- 
-*Today:*
-    
-*Blockers:*
- 
 # Erik
  
 *Yesterday:* Support and non-SD work. SD staging site content udpates. Updated SD roadmap w/ Jen ( https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap )
