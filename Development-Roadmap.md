@@ -4,9 +4,11 @@ This document describes the current priorities for the SecureDrop project. If yo
 
 Please note that this is a tentative roadmap. As releases approach, tickets will become more fine grained. Items may be added, removed or modified. The versioning here may also change - e.g. if bugfixes need to be pushed out, there may be some deviation from this roadmap. 
 
-### SecureDrop 0.6
+## Most recent release
 
 SecureDrop 0.6 was released on March 13, 2018. Highlights from this release include a major Linux kernel upgrade for the SecureDrop servers and a simplified process for updating workstations and server configurations. [See the release notes for details](https://securedrop.org/news/securedrop-06-released).
+
+## Upcoming
 
 ### SecureDrop 0.7
 
