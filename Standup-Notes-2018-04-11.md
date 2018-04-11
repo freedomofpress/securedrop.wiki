@@ -1,5 +1,5 @@
 
-Participants (alphabetical): Conor, Erik, Freddy, Harris, Jen, Kushal, Loic
+Participants (alphabetical): Conor, Erik, Freddy, Harris, Jen, Kushal, Saptak
 
 # Conor
 
