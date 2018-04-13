@@ -1,3 +1,4 @@
+Participants: Conor, Emmanuel, Erik, Freddy, Jen, Josh, Kushal
 
 # Conor
 
