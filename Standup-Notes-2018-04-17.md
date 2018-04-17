@@ -64,7 +64,7 @@ Trying to get screencasting working on Qubes. It is exceedingly complex, involvi
 
 Fixed a problem with dependency hash. Someone pushed wheel package without updating source tarball. System chose wheel over tarball. Dead test because file did not begin with test*.
 
-None
+No blockers.
 
 # Mike
 
