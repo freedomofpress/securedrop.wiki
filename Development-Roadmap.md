@@ -16,7 +16,7 @@ This release is slated for May 8, 2018, and relevant issues/pull requests are as
 
 - a graphical updater for journalist workstations
 - support for connecting to the SecureDrop servers using the local network, without using Tor
-- daily yes/no email notification to journalists about new SecureDrop submissions
+- optional daily yes/no email notification to journalists about new SecureDrop submissions
 
 ### Later this year
 
