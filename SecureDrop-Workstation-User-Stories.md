@@ -49,6 +49,10 @@ I want to **export the redacted submission** so that I can work on it on my regu
 I want to **be notified on a device I use regularly if there is source or journalist activity** so that I know I need to check my SecureDrop workstation.
 > *↑ Note: Submission email notifications are in the works in the near-term.*
 
+I want to **create a trusted PDF from a source PDF**, so that I can transfer it to another computer (a trusted PDF being one that contains only the original text/image content and no extraneous embedded content or metadata).
+
+> *↑ Note: User research interview `AvatarJumboPickyCavortFeudFeeds` confirmed that this is important, and sometimes achieved with separate air-gapped Macs.
+
 I want to **securely redact parts of documents**, so that I can work with them with other journalists without risking source exposure.
 
 I want to **securely redact metadata** for the same reason.
@@ -62,22 +66,26 @@ I want to **see which submissions are being dealt with already** by other journa
 I want to **see which journalists are working on which source documents**, so that I can coordinate and follow up with specific journalists in my organization. 
 
 #### Low confidence of value
-> *↑ Note: This is where we need the most user research to validate that these reflect real world needs.*
+> ↑ Note: This is where we need the most user research to validate that these reflect real world needs.
 
 I want to **organize the submissions I am dealing with by recent activity**, so that I can focus my attention on sources who have recently submitted or responded.
-> *↑ Note: This was specifically referenced in one user interview.*
+> ↑ Note: This was specifically referenced in one user interview.
 
 I want to **organize the submissions I am dealing with into queues** such as “to do”, “in progress”, “rejected” so that I can manage my work effectively.
+> ↑ Note: User research interview `AvatarJumboPickyCavortFeudFeeds` confirmed that maintaining a "rejected" pile could be useful.
 
 I want to **annotate the submissions I am dealing with** so that I can more easily identify the contents, e.g., “Tax haven document dump - South America”.
 
 I want to **securely talk with the source and ≥1 other journalists in a single conversation**, so that we can communicate and collaborate effectively. 
+> ↑ Note: User research interview `AvatarJumboPickyCavortFeudFeeds` suggested this may not be very important (inter-journalist comms more important). "[Communicating via] SecureDrop is very annoying because it is slow." But, normally only one journalist is taking with a source at a given time. Speed in the ability to communicate with the source is the main issue, not multi-user participation.
 
 I want to **securely discuss source documents with other journalists**, so that we can safely collaborate and prioritize our work.
+> ↑ Note: User research interview `AvatarJumboPickyCavortFeudFeeds` suggested this is very important.
 
 I want to **securely regenerate text in images** so that image-based metadata cannot identify my source.
-> *↑ Note: This could be accomplished via open source OCR tools, but would also require tools to specifically mark up the images to be OCR’d. OCR quality will be highly variable depending on source document.*
+> ↑ Note: This could be accomplished via open source OCR tools, but would also require tools to specifically mark up the images to be OCR’d. OCR quality will be highly variable depending on source document.
 
 I want to **safely compose notes for my story** so that I can work on it with minimal risk of exposure.
+> ↑ "I use LibreOffice in a VM."—user research interview `AvatarJumboPickyCavortFeudFeeds`.
 
 I want to **install or request new software packages** so that I can read submissions in unusual formats that are not installed by default on my workstation.
