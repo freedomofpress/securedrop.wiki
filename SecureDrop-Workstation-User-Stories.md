@@ -77,7 +77,7 @@ I want to **organize the submissions I am dealing with into queues** such as “
 I want to **annotate the submissions I am dealing with** so that I can more easily identify the contents, e.g., “Tax haven document dump - South America”.
 
 I want to **securely talk with the source and ≥1 other journalists in a single conversation**, so that we can communicate and collaborate effectively. 
-> ↑ Note: User research interview `AvatarJumboPickyCavortFeudFeeds` suggested this may not be very important (inter-journalist comms more important). "[Communicating via] SecureDrop is very annoying because it is slow." But, normally only one journalist is taking with a source at a given time. Speed in the ability to communicate with the source is the main issue, not multi-user participation.
+> ↑ Note: User research interview `AvatarJumboPickyCavortFeudFeeds` suggested this may not be very important (inter-journalist comms more important). "[Communicating via] SecureDrop is very annoying because it is slow." But, normally only one journalist is communicating with a source at a given time.
 
 I want to **securely discuss source documents with other journalists**, so that we can safely collaborate and prioritize our work.
 > ↑ Note: User research interview `AvatarJumboPickyCavortFeudFeeds` suggested this is very important.
