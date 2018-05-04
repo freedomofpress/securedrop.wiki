@@ -10,6 +10,7 @@ https://meet.jit.si/QuickWizardsDanceHigh
 
 # May 2018 
 
+- [[Standup Notes/2018-05-03]]
 - [[Standup Notes/2018-05-01]]
 
 # April 2018
