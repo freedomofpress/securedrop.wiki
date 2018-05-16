@@ -6,18 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.6 was released on March 13, 2018. Highlights from this release include a major Linux kernel upgrade for the SecureDrop servers and a simplified process for updating workstations and server configurations. [See the release notes for details](https://securedrop.org/news/securedrop-06-released).
+SecureDrop 0.7.0 was released on May 15, 2018. Highlights from this release include support for setting up encrypted email alerts about new SecureDrop submissions, a graphical workstation updater, and an option to connect to the SecureDrop servers over the local network (instead of via Tor). See the [release notes](https://securedrop.org/news/securedrop-070-released/) for details.
 
 ## Upcoming
-
-### SecureDrop 0.7
-
-This release is slated for May 15, 2018 **(updated; originally May 8)**, and relevant issues/pull requests are associated with the [release milestone](https://github.com/freedomofpress/securedrop/milestone/42). In addition to many bugfixes, highlights of this release will likely include:
-
-- a graphical updater for journalist workstations
-- support for connecting to the SecureDrop servers using the local network, without using Tor
-- optional daily yes/no email notification to journalists about new SecureDrop submissions
-
 ### Later this year
 
 We're anticipating the following major changes to SecureDrop later this calendar year:
