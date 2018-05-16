@@ -1,3 +1,5 @@
+Participants: Conor, Emmanuel, Erik, Freddy, Jen, Mike, Mickael
+
 # Conor
 
 *Yesterday:* Nagios staging stuff
