@@ -6,3 +6,4 @@ These are mostly interactive meetings with lots of discussion of pending work, b
 - [[Sprint Planning Meeting 2018-04-04]]
 - [[Sprint Planning Meeting 2018-04-18]]
 - [[Sprint Planning Meeting 2018-05-02]]
+- [[Sprint Planning Meeting 2018-05-16]]
