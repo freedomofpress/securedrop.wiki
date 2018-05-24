@@ -7,6 +7,7 @@ Next topic:
 
 
 Suggested topics:
+- Alembic, migrations, and tooling - @heartsucker
 - ...
 
 Past topics:
