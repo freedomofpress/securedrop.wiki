@@ -1,6 +1,6 @@
 Participants (alphabetical):  Emmanuel, Erik, Harris, Kushal, Mike, Mickael
 
-# Emmanuel is in an area w/ high latency and really loud human sitting next to me, so is not joining live.
+# Emmanuel 
 
 *Yesterday:* Hiring + SD support work + non-SD work
 
