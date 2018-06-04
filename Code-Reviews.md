@@ -3,12 +3,11 @@ Next code review meeting: 2018-05-24, [10:30 AM PDT / 5:30 PM UTC](https://www.t
 The usual Jitsi channel: https://meet.jit.si/QuickWizardsDanceHigh
 
 Next topic:
-- https://github.com/kushaldas/sdstatus - Monitoring the status of SecureDrop instances - Kushal Das
-
+- Alembic, migrations, and tooling - @heartsucker
 
 Suggested topics:
-- Alembic, migrations, and tooling - @heartsucker
 - ...
 
 Past topics:
+- https://github.com/kushaldas/sdstatus - Monitoring the status of SecureDrop instances - Kushal Das
 - [Weblate Playbook Review](https://forum.securedrop.club/t/weblate-code-walk/679) (presenter: @dachary)
