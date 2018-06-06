@@ -4,7 +4,7 @@ Participants (alphabetical): Conor, Emmanuel, Erik, Heartsucker, Jen, Mickael
 
 *Yesterday:* Working on hardware testing for new/rolled back kernels
 
-*Today:*Didn't look at #3479 yet, but will sanity check
+*Today:* Didn't look at #3479 yet, but will sanity check
     
 *Blockers:* None
 
