@@ -1,4 +1,4 @@
-Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Josh, Kushal, Loic, Mike, Mickael
+Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Josh, Kushal (async), Mike, Mickael
 
 # Conor
 
