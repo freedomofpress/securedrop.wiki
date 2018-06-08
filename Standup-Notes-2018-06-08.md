@@ -38,4 +38,4 @@ Just reviewed Erik's doc PR
 
 # Extended discussion
 
-- Kill2FA rollout, implications for kernel troubleshooting
+- Kill2FA rollout, implications for kernel troubleshooting. We can assume it'll be removed in postinst, so should remove 2FA docs, but still offer single user mode instructions in case folks don't have access to their admin password (normal login is via SSH passphrase).
