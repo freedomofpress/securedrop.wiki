@@ -10,8 +10,8 @@ What did we get done? What do we want to change?
 
 #### 1) Review important dates:
 
-EOD June 19: String freeze, pre-release announcement
-EOD June 26: SecureDrop 0.8.0 Release
+- EOD June 19: String freeze, pre-release announcement
+- EOD June 26: SecureDrop 0.8.0 Release
 
 #### 2) Review our time commitments
 
