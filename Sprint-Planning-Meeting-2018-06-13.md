@@ -39,8 +39,8 @@ Task estimation: https://docs.google.com/spreadsheets/d/1JF9VvXQUgnySsZn5OzTkh1L
 - quick (< 1 hour) community PR merges + comments -- alternatively, communicate that PR will be handled next sprint
 - responding to issues
 
-6) Estimate and pick tasks for sprint backlog => screenshare
+#### 6) Estimate and pick tasks for sprint backlog => screenshare
 
 Consider tasks not in the spreadsheet: bugs, PRs, other urgent issues
 
-7) Mini standup
+#### 7) Mini standup
