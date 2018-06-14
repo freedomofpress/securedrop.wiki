@@ -5,3 +5,4 @@ You will find here:
 - [[Standup Notes]] - for notes from our daily standup Monday, Tuesday, Wednesday, Thursday, Friday. (Thursdays are extended to 30 minutes to allow for small updates and issue/PR triage.)
 - [[Sprint Planning Notes]] - capturing agendas/outputs of sprint planing meetings every two weeks
 - [[Code Reviews]] - capturing suggested topics for our code review sessions (jointly learning a section of the codebase/dev environment), every two weeks
+- [[Architecture Meetings]] - notes from intermittent discussions about major architectural questions
