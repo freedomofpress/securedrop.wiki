@@ -1,4 +1,4 @@
-### Architecture Meeting: June 13, 2018, 10:00 AM PDT (5:00 PM UTC)
+### Architecture Meeting: June 14, 2018, 10:00 AM PDT (5:00 PM UTC)
 #### Topic: SecureDrop Server Operating System Transition
 #### Participants: Emmanuel, Joshua, Conor, Loic, Mickael, Jen, Mike, Erik
 
