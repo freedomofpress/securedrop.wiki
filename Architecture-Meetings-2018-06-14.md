@@ -1,6 +1,6 @@
 ### Architecture Meeting: June 13, 2018, 10:00 AM PDT (5:00 PM UTC)
 #### Topic: SecureDrop Server Operating System Transition
-### Participants: Emmanuel, Joshua, Conor, Loic, Mickael, Jen, Mike, Erik
+#### Participants: Emmanuel, Joshua, Conor, Loic, Mickael, Jen, Mike, Erik
 
 Background: Ubuntu Trusty reaches end-of-life in April 2019. We must begin the transition to an upgraded version or a new SecureDrop base OS well before that date, to bring the number of SecureDrop instances running on an unsupported base OS as close to zero as possible.
 
@@ -39,9 +39,8 @@ Erik: Would have to be attended upgrade?
 
 Conor: SSH'd in over Tor. SSH sessions create tmux section. There are prompts we can't really get around. I was able to follow all the defaults. One exception: don't restart services (will break the connection). At the end it prompts you to reboot.
 
-# Choices, Choices, Choices
-
-Xenial vs. Atomic? Or other choices?
+## Choices, Choices, Choices
+### Xenial vs. Atomic? Or other choices?
 
 Conor: People have advocated Debian and CoreOS. If we're seriously considering Atomic, I don't see value in considering CoreOS.
 
