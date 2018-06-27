@@ -1,5 +1,5 @@
 ## Sprint Planning Meeting, SecureDrop, June 27, 2018
-## Sprint timeframe: BOD 6/27-BOD-7/11 BOD
+### Sprint timeframe: BOD 6/27-BOD-7/11 BOD
 
 #### 0) Mini retro (max 15 minutes)
 
