@@ -76,4 +76,4 @@ Jen: multiple orgs = individual keys for each org?
 
 Heartsucker: yes
 
-Extended discussion followed, which concluded with an agreed upon action to focus discussion/research on previously deferred functionality such as https://github.com/freedomofpress/securedrop/issues/1355 , and to re-convene next week.
+Extended discussion followed, which concluded with an agreed upon action to focus discussion/research on previously deferred functionality such as https://github.com/freedomofpress/securedrop/pull/1491 , and to re-convene next week.
