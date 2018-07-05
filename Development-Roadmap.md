@@ -6,7 +6,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.7.0 was released on May 15, 2018. Highlights from this release include support for setting up encrypted email alerts about new SecureDrop submissions, a graphical workstation updater, and an option to connect to the SecureDrop servers over the local network (instead of via Tor). See the [release notes](https://securedrop.org/news/securedrop-070-released/) for details.
+SecureDrop 0.8.0 was released on June 26, 2018. Highlights from this release include an updated kernel with expanded hardware support, and removal of two-factor authentication for logins with a physical keyboard. See the [release notes](https://securedrop.org/news/securedrop-080-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.8/changelog.md) for details. From a developer perspective, this release adds support for database schema migrations, which has previously blocked certain feature work.
 
 ## Upcoming
 ### Later this year
@@ -15,7 +15,6 @@ We're anticipating the following major changes to SecureDrop later this calendar
 
 - Support for Ubuntu Xenial (16.04)
 - An API for the journalist interface, which will be used by the SecureDrop Workstation (see below)
-- Support for schema migrations, and for migrating configuration files to newer versions
 - UI improvements to the "shared inbox" workflow
 
 ### Security Auditing
