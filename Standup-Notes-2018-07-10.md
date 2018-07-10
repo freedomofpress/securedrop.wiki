@@ -72,8 +72,8 @@ Kushal, push up that Bionic torsocks strategy!
 
 End of sprint highlights:
 
-    Freddy's out, Mickael can you get firewall docs over the line? https://github.com/freedomofpress/securedrop/pull/3620 Commit directly until you get to green
+* Freddy's out, Mickael can you get firewall docs over the line? https://github.com/freedomofpress/securedrop/pull/3620 Commit directly until you get to green
 
-    Mike's rebase PR https://github.com/freedomofpress/securedrop/pull/3617 Suggesting Conor review
+* Mike's rebase PR https://github.com/freedomofpress/securedrop/pull/3617 Suggesting Conor review
 
-    Grsec template: https://github.com/freedomofpress/securedrop-workstation/issues/104 Close out task with a research report, don't have to have a full reproducible build process
+* Grsec template: https://github.com/freedomofpress/securedrop-workstation/issues/104 Close out task with a research report, don't have to have a full reproducible build process
