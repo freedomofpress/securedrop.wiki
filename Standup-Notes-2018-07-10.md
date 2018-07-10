@@ -70,7 +70,7 @@ Kushal, push up that Bionic torsocks strategy!
 *Blockers:*  No other blockers.
 
 
-End of sprint highlights:
+# End of sprint highlights:
 
 * Freddy's out, Mickael can you get firewall docs over the line? https://github.com/freedomofpress/securedrop/pull/3620 Commit directly until you get to green
 
