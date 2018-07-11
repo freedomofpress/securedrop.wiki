@@ -1,7 +1,7 @@
 ## Sprint Planning Meeting, SecureDrop, July 11, 2018
 ### Sprint timeframe: BOD 7/11-BOD-7/25 BOD
 
-0) Mini retro (max 15 minutes)
+#### 0) Mini retro (max 15 minutes)
 
 - Entered sprint with a lot of optimism from smooth 0.8.0 release -- took on too much.
 - Need to pair more consistently to ensure we move tasks to the finish line. Do fewer things with more focus.
