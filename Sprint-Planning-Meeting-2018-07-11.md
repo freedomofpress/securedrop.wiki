@@ -19,12 +19,12 @@ Ensure we capture PTO/holidays (incl international).
 ```
 
 Time commitments:
-https://docs.google.com/spreadsheets/d/1ZcHfOimS464y5bqK1RsuhGIZEnm6QOnLBcfsDl8oRzk/edit#gid=0
+- https://docs.google.com/spreadsheets/d/1ZcHfOimS464y5bqK1RsuhGIZEnm6QOnLBcfsDl8oRzk/edit#gid=0
 
 #### 2) Review our tools:
 
-Board: https://github.com/orgs/freedomofpress/projects/1
-Task estimation: https://docs.google.com/spreadsheets/d/1kOraJ2YuVP-p5CA1tXp9H6pwVoikWrwzq55eD7ejujU/edit#gid=0
+- Board: https://github.com/orgs/freedomofpress/projects/1
+- Task estimation: https://docs.google.com/spreadsheets/d/1kOraJ2YuVP-p5CA1tXp9H6pwVoikWrwzq55eD7ejujU/edit#gid=0
 
 #### 3) Decide on must-accomplish sprint goals. Proposed:
 
