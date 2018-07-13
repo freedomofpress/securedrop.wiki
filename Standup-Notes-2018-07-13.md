@@ -1,4 +1,4 @@
-Participants (alphabetical): Conor,, Erik, Freddy, Jen, Kevin, Kushal, Mike, Mickael
+Participants (alphabetical): Conor, Erik, Freddy, Jen, Kevin, Kushal, Mike, Mickael
 
 # Conor
  
