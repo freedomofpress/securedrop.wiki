@@ -15,12 +15,13 @@ What did we get done? What do we want to change?
 
 Ensure we capture PTO/holidays (incl international).
 
-````
+```
 2018-07-25 to 2018-07-26: PTO: Jen
 2018-07-25 to 2018-07-27: PTO: Harris
 2018-07-25 to 2018-08-02: PTO: Mike
 2018-08-06 to 2018-08-10: PTO: Kevin
 ```
+
 After sprint:
 
 ```
