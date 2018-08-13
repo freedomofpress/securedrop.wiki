@@ -9,17 +9,54 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 SecureDrop 0.8.0 was released on June 26, 2018. Highlights from this release include an updated kernel with expanded hardware support, and removal of two-factor authentication for logins with a physical keyboard. See the [release notes](https://securedrop.org/news/securedrop-080-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.8/changelog.md) for details. From a developer perspective, this release adds support for database schema migrations, which has previously blocked certain feature work.
 
 ## Upcoming
+
+### SecureDrop 0.9.0
+
+**QA and feature freeze begins:** Wednesday, August 22nd, 2018
+
+**Pre-release announcement and string freeze:** Wednesday, August 29th, 2018 
+
+**Release:** Wednesday, September 5th, 2018
+
+* Add an API for the journalist interface
+* Enables journalists to view the conversation history between sources and history
+* Updates password hash function (to `argon2`)
+* Bumps expiry of SecureDrop release signing key
+* Updates grsec kernels
+
+### SecureDrop 0.10.0
+
+**QA and feature freeze begins:** Tuesday, October 9th, 2018
+
+**Pre-release announcement and string freeze:** Tuesday, October 26th, 2018
+
+**Release:** Tuesday, October 23rd, 2018
+
+* Initial release of SecureDrop SDK
+
+### Alpha release of SecureDrop workstation: Q4
+
+The alpha release of the SecureDrop journalist workstation (see below) will occur in Q4 of 2018. The alpha release will not be ready for production use, and instead will be appropriate for auditing and user testing in a non-production environment. We anticipate a security audit in late 2018 of this new functionality. 
+
+`securedrop-client` 0.1-alpha
+
+`securedrop-workstation` 0.1-alpha 
+
+### SecureDrop 0.11.0
+
+**QA and feature freeze begins:** Tuesday, November 27th, 2018
+
+**Pre-release announcement and string freeze:** Tuesday, December 4th, 2018
+
+**Release:** Tuesday, December 11th, 2018
+
+* TBD
+
 ### Later this year
 
 We're anticipating the following major changes to SecureDrop later this calendar year:
 
 - Support for Ubuntu Xenial (16.04)
-- An API for the journalist interface, which will be used by the SecureDrop Workstation (see below)
-- UI improvements to the "shared inbox" workflow
-
-### Security Auditing
-
-We anticipate a renewed security audit in late 2018, which will be focused on the SecureDrop Workstation (see below).
 
 ## Next Generation SecureDrop: Prototyping
 
