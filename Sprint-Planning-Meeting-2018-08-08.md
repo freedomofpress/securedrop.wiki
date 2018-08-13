@@ -1,7 +1,7 @@
-Sprint Planning Meeting, SecureDrop, August 8, 2018
-Sprint timeframe: Beginning of Day (PDT) 2018-08-08 to Beginning of Day (PDT) 2018-08-22
+## Sprint Planning Meeting, SecureDrop, August 8, 2018
+### Sprint timeframe: Beginning of Day (PDT) 2018-08-08 to Beginning of Day (PDT) 2018-08-22
 
-0) Mini retro
+#### 0) Mini retro
 
 Board review:
 https://github.com/orgs/freedomofpress/projects/1
@@ -26,7 +26,7 @@ Functional testing: What, if anything, should have been done differently during 
    * Kushal was several times blocked on review; more hollering at each other in standup very welcome =)
    * Conor has considered skewing work hours *earlier* (PT) in order to maximize overlap; maybe switching *later* for overlap with Kushal's morning would be useful.
 
-1) Review important dates and time commitments. 
+#### 1) Review important dates and time commitments. 
 
 ```
 2018-08-08 to 2018-08-10: Staff travel: Jen, Mickael, Emmanuel at DEF CON
@@ -42,13 +42,13 @@ Functional testing: What, if anything, should have been done differently during 
 Time check:
 https://docs.google.com/spreadsheets/d/1sHXbUnInZPxtF94GXbSYDGnAcSA89QEvJJIwxHGpHS0/edit#gid=0
 
-2) Decide on must-accomplish goals. Proposed:
+#### 2) Decide on must-accomplish goals. Proposed:
 
 - Finish up Tor browser functional testing work to deliver useful value for 0.9.0 pre-release testing. That includes fixing CI.
 - Create critical path dependencies for SD client: API proxy, MVP of SecureDrop SDK
 - Add support for Xenial staging VMs to local environment (not CI)
 
-3) Rules of engagement.
+#### 3) Rules of engagement.
 
 We try to stick to the sprint backlog _except_ for:
 
@@ -61,7 +61,7 @@ We try to stick to the sprint backlog _except_ for:
     responding to issues
 
 
-4)  Estimate and pick tasks for sprint backlog
+#### 4)  Estimate and pick tasks for sprint backlog
 
 https://docs.google.com/spreadsheets/d/1YgM8STcXM3ezTc4U_ra0qUHoGxSCYmPON7aNIMcD00I/edit#gid=0
 
