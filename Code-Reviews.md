@@ -1,14 +1,16 @@
-Next code review meeting: 2018-08-16, [10:30 AM PDT / 5:30 PM UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Code+Review+Meeting&year=&month=&day=&hour=10&min=30&sec=00&p1=224&am=15)
+Next code review meeting: 2018-08-30, [10:30 AM PDT / 5:30 PM UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Code+Review+Meeting&year=&month=&day=&hour=10&min=30&sec=00&p1=224&am=15)
 
 The usual Jitsi channel: https://meet.jit.si/QuickWizardsDanceHigh
 
 Next topic:
-- [Python Client for SecureDrop](https://github.com/freedomofpress/sdclientapi) - @kushaldas
+- From Vagrantfile to Molecule scenarios in the SecureDrop dev env -- @conorsch
 
 Suggested topics:
 - ...
 
 Past topics:
+
+- [Python Client for SecureDrop](https://github.com/freedomofpress/sdclientapi) - @kushaldas
 - Tor-based functional testing of SecureDrop (`tbb-0.9.0` branch) - @kushaldas
 - Walkthrough of the [Journalist API](https://github.com/freedomofpress/securedrop/issues/1761) - @redshiftzero
 - Alembic, migrations, and tooling - @heartsucker
