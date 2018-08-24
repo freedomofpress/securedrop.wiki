@@ -1,4 +1,4 @@
-Participants (alphabetical): Conor, Emmanuel, Erik, Harris, Jen, Kevin, Kusha, Mike, Mickael
+Participants (alphabetical): Conor, Emmanuel, Erik, Harris, Jen, Kevin, Kushal, Mike, Mickael
 
 # QA update for 0.9.0 (Mickael)
 
