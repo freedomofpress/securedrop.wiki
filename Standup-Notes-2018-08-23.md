@@ -14,7 +14,7 @@ Add test for source interface to test plan
 
 # Conor
  
-*Yesterday:* Spent time in Qubes world - reviewing Mickael's word.
+*Yesterday:* Spent time in Qubes world - reviewing Mickael's work
  
 *Today:* More ^^, meetings, hiring
     
