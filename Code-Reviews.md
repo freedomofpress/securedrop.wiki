@@ -3,13 +3,13 @@ Next code review meeting: 2018-08-30, [10:30 AM PDT / 5:30 PM UTC](https://www.t
 The usual Jitsi channel: https://meet.jit.si/QuickWizardsDanceHigh
 
 Next topic:
-- From Vagrantfile to Molecule scenarios in the SecureDrop dev env -- @conorsch
+- TBD
 
 Suggested topics:
-- ...
+- Salt intro
 
 Past topics:
-
+- From Vagrantfile to Molecule scenarios in the SecureDrop dev env -- @conorsch
 - [Python Client for SecureDrop](https://github.com/freedomofpress/sdclientapi) - @kushaldas
 - Tor-based functional testing of SecureDrop (`tbb-0.9.0` branch) - @kushaldas
 - Walkthrough of the [Journalist API](https://github.com/freedomofpress/securedrop/issues/1761) - @redshiftzero
