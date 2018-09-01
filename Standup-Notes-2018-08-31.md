@@ -6,7 +6,7 @@ All eyes on https://github.com/freedomofpress/securedrop/issues/3758
  
 # Conor
  
-*Yesterday:*Touching base with Josh on workstation work. Workstation master is broken - needs investigation.
+*Yesterday:* Touching base with Josh on workstation work. Workstation master is broken - needs investigation.
  
 *Today:* Debugging #3758. Otherwise heavy meeting schedule.
     
