@@ -6,23 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.8.0 was released on June 26, 2018. Highlights from this release include an updated kernel with expanded hardware support, and removal of two-factor authentication for logins with a physical keyboard. See the [release notes](https://securedrop.org/news/securedrop-080-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.8/changelog.md) for details. From a developer perspective, this release adds support for database schema migrations, which has previously blocked certain feature work.
+SecureDrop 0.9.0 was released on September 5, 2018. The highlights of this release include an updated kernel (from version 4.4.135 to version 4.4.144), a new feature to enable journalists download their replies to sources, an API for the Journalist Interface, and an upgraded version of Tor. See the [release notes](https://securedrop.org/news/securedrop-090-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.9/changelog.md) for details.
 
 ## Upcoming
-
-### SecureDrop 0.9.0
-
-**QA and feature freeze begins:** Wednesday, August 22nd, 2018
-
-**Pre-release announcement and string freeze:** Wednesday, August 29th, 2018 
-
-**Release:** Wednesday, September 5th, 2018
-
-* Add an API for the journalist interface
-* Enables journalists to view the conversation history between sources and history
-* Updates password hash function (to `argon2`)
-* Bumps expiry of SecureDrop release signing key
-* Updates grsec kernels
 
 ### SecureDrop 0.10.0
 
