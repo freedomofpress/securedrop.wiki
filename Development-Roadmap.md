@@ -16,7 +16,7 @@ Securedrop 0.9.0 [was followed by a bugfix release](https://securedrop.org/news/
 
 **QA and feature freeze begins:** Tuesday, October 9th, 2018
 
-**Pre-release announcement and string freeze:** Tuesday, October 26th, 2018
+**Pre-release announcement and string freeze:** Tuesday, October 16th, 2018
 
 **Release:** Tuesday, October 23rd, 2018
 
