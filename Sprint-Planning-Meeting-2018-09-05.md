@@ -1,5 +1,5 @@
 # Sprint Planning Meeting, SecureDrop, September 5, 2018
-## Sprint timeframe: Beginning of Day (PDT) 2018-09-05 to Beginning of Day (PDT) 2018-09-19
+## Sprint timeframe: Beginning of Day (PDT) 2018-09-05 to Beginning of Day (PDT) 2018-09-24 (due to all-staff)
 
 ### 0) Board review
 
