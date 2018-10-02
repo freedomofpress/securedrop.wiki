@@ -2,7 +2,7 @@ Participants (alphabetical): Conor, Emmanuel, Erik, Heartsucker, Kevin, Kushal, 
 
 # Conor
  
-*Yesterday:* Docs cleanup. Kev - you should be able to access encrypted support comms now. Opened 3833 - second Xenial PR. 
+*Yesterday:* (Thursday) Docs cleanup. Kev - you should be able to access encrypted support comms now. Opened 3833 - second Xenial PR. 
  
 *Today:* (Tomorrow) Will be splitting time between infra and SD. Working on 131 -- adding templates for persistence. 
     
@@ -10,7 +10,7 @@ Participants (alphabetical): Conor, Emmanuel, Erik, Heartsucker, Kevin, Kushal, 
  
 # Emmanuel
  
-*Yesterday:* Support work, non-SD work
+*Yesterday:* (Friday) Support work, non-SD work
  
 *Today:* Support routine work, HW procurement and research, non-SD work
     
@@ -22,7 +22,7 @@ Nothing to escalate.
 
 Sprint planning time - Wednesday or Thursday
  
-*Yesterday:* UX outreach for user-testing prototype, non-SD work
+*Yesterday:* (Thursday) UX outreach for user-testing prototype, non-SD work
  
 *Today:* More of ^^. Two testers have confirmed so far. Otherwise mainly non-SD, hiring related work. 
     
@@ -40,7 +40,7 @@ At Tor meeting.
 
 # Kevin
 
-*Yesterday:* More hardware research. Need sync with Emmanuel.
+*Yesterday:* (Friday) More hardware research. Need sync with Emmanuel.
 
 *Today:* Reviewed PR for Conor. Writing up docs PR for testinfra (3780). Then back to functional tests.
 
@@ -72,7 +72,7 @@ At Tor meeting.
 
 # Nicholas
 
-*Yesterday:* Non SD work.
+*Yesterday:* (Friday) Non SD work.
  
 *Today:* Work on connecting to the SD API in a non-blocking way. Code plumbing the models, storage, ui and logic layers. 
     
