@@ -6,5 +6,6 @@ You will find here:
 * [[Sprint Planning Notes]] - capturing agendas/outputs of sprint planing meetings every two weeks
 * [[Code Reviews]] - capturing suggested topics for our code review sessions (jointly learning a section of the codebase/dev environment), every two weeks
 * [[Architecture Meetings]] - notes from intermittent discussions about major architectural questions
+* [[Test plans]] - test plans for pre-release QA
 
 Please also see our [https://github.com/freedomofpress/securedrop-ux/wiki UX wiki] for our work in the area of user experience design and research.
