@@ -91,8 +91,6 @@ QA loader - trying to make it easier to QA for 0.10.0
 Looking for help on https://github.com/freedomofpress/securedrop/issues/3566 
 Looking for review on https://github.com/freedomofpress/securedrop/pull/3854
 
-# Extended discussion
-
 # Aman (Pycon)
 
 *Yesterday:* Worked on the UI of the admin_add_user page(status:-reviewed and just 2 changes left)
