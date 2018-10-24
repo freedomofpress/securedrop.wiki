@@ -1,9 +1,9 @@
-Next code review meeting: 2018-10-25, [10:30 AM PDT / 5:30 PM UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Code+Review+Meeting&year=&month=&day=&hour=10&min=30&sec=00&p1=224&am=15)
+Next code review meeting: 2018-10-29, [10:15 AM PDT / 5:15 PM UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Code+Review+Meeting&year=&month=&day=&hour=10&min=30&sec=00&p1=224&am=15)
 
 The usual Jitsi channel: https://meet.jit.si/QuickWizardsDanceHigh
 
 Next topic:
-- SecureDrop Workstation Client Codebase Overview 
+- SecureDrop Workstation Client Codebase Overview with @ntoll and @redshiftzero
 
 Suggested topics:
 - Salt intro
