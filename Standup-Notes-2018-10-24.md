@@ -1,4 +1,4 @@
-Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Kevin, Kushal, Mike, Mickael, Nicholas, Nina
+Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Josh, Kevin, Kushal, Mike, Mickael, Nicholas, Nina
 
 # Call-outs for release, workstation
 
