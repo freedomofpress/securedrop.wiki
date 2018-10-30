@@ -6,7 +6,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.10.0 was released on September 5, 2018. The highlights of this release include an updated version of OSSEC. See the [release notes](https://securedrop.org/news/securedrop-0100-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.10.0/changelog.md) for details.
+SecureDrop 0.10.0 was released on October 23, 2018. The highlights of this release include an updated version of OSSEC. See the [release notes](https://securedrop.org/news/securedrop-0100-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.10.0/changelog.md) for details.
 
 ## Upcoming
 
