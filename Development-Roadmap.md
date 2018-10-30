@@ -6,21 +6,19 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.9.0 was released on September 5, 2018. The highlights of this release include an updated kernel (from version 4.4.135 to version 4.4.144), a new feature to enable journalists download their replies to sources, an API for the Journalist Interface, and an upgraded version of Tor. See the [release notes](https://securedrop.org/news/securedrop-090-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.9/changelog.md) for details.
-
-Securedrop 0.9.0 [was followed by a bugfix release](https://securedrop.org/news/securedrop-091-released/), SecureDrop 0.9.1, on September 6, which fixed a problem with the graphical updater for workstations.
+SecureDrop 0.10.0 was released on September 5, 2018. The highlights of this release include an updated version of OSSEC. See the [release notes](https://securedrop.org/news/securedrop-0100-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.10.0/changelog.md) for details.
 
 ## Upcoming
 
-### SecureDrop 0.10.0
+### SecureDrop 0.11.0
 
-**QA and feature freeze begins:** Tuesday, October 9th, 2018
+**QA and feature freeze begins:** Tuesday, November 27, 2018 (EOD PDT)
 
-**Pre-release announcement and string freeze:** Tuesday, October 16th, 2018
+**Pre-release announcement and string freeze:** Tuesday, December 4, 2018 (EOD PDT)
 
-**Release:** Tuesday, October 23rd, 2018
+**Release:** Tuesday, December 11, 2018 (EOD PDT)
 
-* Initial release of SecureDrop SDK
+### Initial release of SecureDrop SDK
 
 ### Alpha release of SecureDrop workstation: Q4
 
@@ -30,19 +28,9 @@ The alpha release of the SecureDrop journalist workstation (see below) will occu
 
 `securedrop-workstation` 0.1-alpha 
 
-### SecureDrop 0.11.0
+### Later this year / early next year
 
-**QA and feature freeze begins:** Tuesday, November 27th, 2018
-
-**Pre-release announcement and string freeze:** Tuesday, December 4th, 2018
-
-**Release:** Tuesday, December 11th, 2018
-
-* TBD
-
-### Later this year
-
-We're anticipating the following major changes to SecureDrop later this calendar year:
+We're anticipating the following major changes to SecureDrop later this calendar year or early next year:
 
 - Support for Ubuntu Xenial (16.04)
 
