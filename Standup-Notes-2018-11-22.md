@@ -1,29 +1,5 @@
 
-Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Kevin, Kushal, Mike, Mickael, Nina
-
-# Conor
- 
-*Yesterday:*
- 
-*Today:*
-    
-*Blockers:*
- 
-# Emmanuel
- 
-*Yesterday:* 
- 
-*Today:*
-    
-*Blockers:*
- 
-# Erik
- 
-*Yesterday:*
- 
-*Today:*
-    
-*Blockers:*
+Participants (alphabetical): Jaysinh, Kushal, Mickael
 
 # Jaysinh Shukla
 
@@ -39,21 +15,6 @@ Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Kevin, Kushal, Mike, Mi
 
 * Blockers:* None
 
-# Jen
- 
-*Yesterday:*
- 
-*Today:*
-    
-*Blockers:*
-
-# Kevin
-
-*Yesterday:*
-
-*Today:*
-
-*Blockers:*
  
 # Kushal
  
@@ -63,14 +24,6 @@ Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Kevin, Kushal, Mike, Mi
  
 *Blockers:* None
  
-# Mike
- 
-*Yesterday:*
- 
-*Today:*
-    
-*Blockers:*
- 
 # Mickael
  
 *Yesterday:* Supporting auditors + grsec testing
@@ -78,12 +31,3 @@ Participants (alphabetical): Conor, Emmanuel, Erik, Jen, Kevin, Kushal, Mike, Mi
 *Today:* Fixing review comment and upgrade to ansible 2.7 (https://github.com/freedomofpress/securedrop/issues/3891), Auditor support
     
 *Blockers:*
-
-# Nina
-
-*Yesterday:*
- 
-*Today:*
-    
-*Blockers:*
-
