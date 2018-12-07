@@ -2,7 +2,7 @@
 
 *Scope: The work on the workstation from approximately March 2018 to the 0.1.1 Alpha Release on November 15, 2018.*
 
-Participants: Jen, Conor, Mickael, Erik, Nina, Josh, Kevin, Kushal, Mike, Jaysinh, heartsucker
+Participants: Jen, Conor, Mickael, Erik, Nina, Kevin, Kushal,, heartsucker
 
 ## What went well?
 
