@@ -7,12 +7,15 @@ This page is a list of the notes of the development team's daily standups; this 
 The 15 minute meeting generally takes place in the following Jitsi meeting room Mondays, Tuesdays, Wednesday and Fridays at [10 AM pacific time (5 PM UTC)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+Daily+Standup&year=&month=&day=&hour=10&min=00&sec=00&p1=224&am=15). If you plan to participate for the first time, please do click your profile picture to choose a name:
 
 https://meet.jit.si/QuickWizardsDanceHigh
-# November 2018
+# December 2018
+- [[Standup Notes/2018-12-10]]
 - [[Standup Notes/2018-12-07]]
 - [[Standup Notes/2018-12-06]]
 - [[Standup Notes/2018-12-05]]
 - [[Standup Notes/2018-12-04]]
 - [[Standup Notes/2018-12-03]]
+
+# November 2018
 - [[Standup Notes/2018-11-30]]
 - [[Standup Notes/2018-11-29]]
 - [[Standup Notes/2018-11-27]]
