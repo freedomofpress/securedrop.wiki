@@ -1,4 +1,4 @@
-Participants (alphabetical): Conor, Emmanuel, Erik, Heartsucker, Jen, Kevin, Kushal, Mike, Mickael, Nina
+Participants (alphabetical): Conor, Emmanuel, Erik, Heartsucker, Jen, Josh, Kevin, Kushal, Mike, Mickael, Nina
 
 # Release
 
