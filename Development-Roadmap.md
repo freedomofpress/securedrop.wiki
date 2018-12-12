@@ -6,29 +6,21 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.10.0 was released on October 23, 2018. The highlights of this release include an updated version of OSSEC. See the [release notes](https://securedrop.org/news/securedrop-0100-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.10.0/changelog.md) for details.
+SecureDrop 0.11.0 was released on December 11, 2018. This release includes a fix for a low severity security regression concerning SSH logins, a kernel update, user interface improvements, a new version of Tor, a new version of Ansible, and more. See the [release notes](https://securedrop.org/news/securedrop-0110-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.11.0/changelog.md) for details.
 
 ## Upcoming
 
-### SecureDrop 0.11.0
+### SecureDrop 0.12.0
 
-**QA and feature freeze begins:** Tuesday, November 27, 2018 (EOD PDT)
+Given the holiday period, this will likely be a minor release.
 
-**Pre-release announcement and string freeze:** Tuesday, December 4, 2018 (EOD PDT)
+**QA and feature freeze begins:** Tuesday, January 15, 2019 (EOD PDT)
 
-**Release:** Tuesday, December 11, 2018 (EOD PDT)
+**Pre-release announcement and string freeze:** Tuesday, January 22, 2019 (EOD PDT)
 
-### Initial release of SecureDrop SDK
+**Release:** Tuesday, January 29, 2019 (EOD PDT)
 
-### Alpha release of SecureDrop workstation: Q4
-
-The alpha release of the SecureDrop journalist workstation (see below) will occur in Q4 of 2018. The alpha release will not be ready for production use, and instead will be appropriate for auditing and user testing in a non-production environment. We anticipate a security audit in late 2018 of this new functionality. 
-
-`securedrop-client` 0.1-alpha
-
-`securedrop-workstation` 0.1-alpha 
-
-### Later this year / early next year
+### Early 2019
 
 We're anticipating the following major changes to SecureDrop later this calendar year or early next year:
 
