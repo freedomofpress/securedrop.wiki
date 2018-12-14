@@ -99,13 +99,7 @@ Spent a fair amount of time on source snippet issue, has gotten more complex tha
 Today intend to review Kushal's PR.
 
 # Kevin
-
-*Yesterday:*
-
-*Today:*
-
-*Blockers:*
- 
+(offsite, no update)
 # Kushal
  
 *Yesterday:*
