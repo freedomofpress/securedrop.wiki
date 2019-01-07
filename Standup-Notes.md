@@ -9,9 +9,8 @@ The 15 minute meeting generally takes place in the following Jitsi meeting room 
 https://meet.jit.si/QuickWizardsDanceHigh
 
 # January 2019
-- [[Standup Notes/2019-01-02]]
 - [[Standup Notes/2019-01-03]]
-- [[Standup Notes/2019-01-04]]
+- [[Standup Notes/2019-01-02]]
 
 # December 2018
 - [[Standup Notes/2018-12-20]]
