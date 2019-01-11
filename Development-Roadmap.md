@@ -12,19 +12,13 @@ SecureDrop 0.11.0 was released on December 11, 2018. This release includes a fix
 
 ### SecureDrop 0.12.0
 
-Given the holiday period, this will likely be a minor release.
+Key priority for this release is full support for Ubuntu 16.04 (Xenial) as the server base operating system, as Ubuntu 14.04 will reach end-of-life in April 2019.
 
-**QA and feature freeze begins:** Tuesday, January 15, 2019 (EOD PDT)
+**QA and feature freeze begins:** Tuesday, February 5, 2019 (EOD PST)
 
-**Pre-release announcement and string freeze:** Tuesday, January 22, 2019 (EOD PDT)
+**Pre-release announcement and string freeze:** Tuesday, February 12, 2019 (EOD PST)
 
-**Release:** Tuesday, January 29, 2019 (EOD PDT)
-
-### Early 2019
-
-We're anticipating the following major changes to SecureDrop later this calendar year or early next year:
-
-- Support for Ubuntu Xenial (16.04)
+**Release:** Tuesday, February 19, 2019 (EOD PST)
 
 ## Next Generation SecureDrop: Prototyping
 
