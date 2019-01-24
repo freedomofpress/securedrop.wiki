@@ -2,6 +2,7 @@ The SecureDrop team at Freedom of the Press Foundation organizes its work into t
 
 These are mostly interactive meetings with lots of discussion of pending work, but you can find links to the working documents (task estimation, burndown charts, etc.) in the pages below.
 
+- [[Sprint Planning Meeting 2019-01-23]]
 - [[Sprint Planning Meeting 2019-01-09]]
 - [[Sprint Planning Meeting 2018-12-12]]
 - [[Sprint Planning Meeting 2018-11-28]]
