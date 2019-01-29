@@ -5,6 +5,7 @@ This document describes the current priorities for the SecureDrop project. If yo
 Please note that this is a tentative roadmap. As releases approach, tickets will become more fine grained. Items may be added, removed or modified. The versioning here may also change - e.g. if bugfixes need to be pushed out, there may be some deviation from this roadmap. 
 
 ## Most recent release
+SecureDrop 0.11.1 was released on January 24, 2019. It addresses a security vulnerability in the APT package manager, which is most relevant to new installations of SecureDrop started on or after January 22, 2019. See the [release notes](https://securedrop.org/news/securedrop-0111-released/) for details.
 
 SecureDrop 0.11.0 was released on December 11, 2018. This release includes a fix for a low severity security regression concerning SSH logins, a kernel update, user interface improvements, a new version of Tor, a new version of Ansible, and more. See the [release notes](https://securedrop.org/news/securedrop-0110-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.11.0/changelog.md) for details.
 
