@@ -1,3 +1,5 @@
+Participants (alphabetical): Allie, Conor, Emmanuel, Erik, Heartsucker, Jen, John, Kevin, Kushal, Mike, Mickael, Nina (async)
+
 # Topics and Call-outs
 
 - No support sync today
@@ -137,8 +139,3 @@ None
 
 *Blockers:* None
  
-
-
-
-
-
