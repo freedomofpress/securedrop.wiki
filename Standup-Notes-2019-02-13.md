@@ -1,4 +1,4 @@
-Participants (alphabetical): Allie, Conor, Emmanuel, Erik, Heartsucker, Jen, John, Kevin, Kushal, Mike, Mickael, Nina
+Participants (alphabetical): Allie, Conor,  Deeplow, Emmanuel, Erik, Heartsucker, Jen, John, Kevin, Kushal, Mike, Mickael, Nina
 
 # Topics and Call-outs
 
