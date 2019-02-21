@@ -8,5 +8,6 @@ You will find here:
 * [[Architecture Meetings]] - notes from intermittent discussions about major architectural questions
 * [[Test plans]] - test plans for pre-release QA
 * [[Retrospectives]] - learning from history :)
+* [[Dependency Update Policies]] - policies for updating dependencies
 
 Please also see our [https://github.com/freedomofpress/securedrop-ux/wiki UX wiki] for our work in the area of user experience design and research.
