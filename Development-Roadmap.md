@@ -5,21 +5,21 @@ This document describes the current priorities for the SecureDrop project. If yo
 Please note that this is a tentative roadmap. As releases approach, tickets will become more fine grained. Items may be added, removed or modified. The versioning here may also change - e.g. if bugfixes need to be pushed out, there may be some deviation from this roadmap. 
 
 ## Most recent release
-SecureDrop 0.11.1 was released on January 24, 2019. It addresses a security vulnerability in the APT package manager, which is most relevant to new installations of SecureDrop started on or after January 22, 2019. See the [release notes](https://securedrop.org/news/securedrop-0111-released/) for details.
+SecureDrop 0.12.0 was released on February 26, 2019. It is the first release to support Ubuntu 16.04 (Xenial) as the base operating system for the *Application* and *Monitor Server*.  As Ubuntu 14.04 reaches end-of-life for security updates on April 30, 2019, all SecureDrop instances installed prior to the release of SecureDrop 0.12.0 will need to be manually upgraded to Ubuntu 16.04. Please see our [detailed instructions](https://securedrop.org/xenial-upgrade).
 
-SecureDrop 0.11.0 was released on December 11, 2018. This release includes a fix for a low severity security regression concerning SSH logins, a kernel update, user interface improvements, a new version of Tor, a new version of Ansible, and more. See the [release notes](https://securedrop.org/news/securedrop-0110-released/) and [complete changelog](https://github.com/freedomofpress/securedrop/blob/release/0.11.0/changelog.md) for details.
+In addition to support for Ubuntu 16.04, SecureDrop 0.12.0 ships a new kernel version, and includes several smaller changes, including a notice on the *Source Interface* to account for a NoScript/Firefox issue with file uploads. See the [release notes](https://securedrop.org/news/securedrop-0120-released/) for details.
 
 ## Upcoming
 
-### SecureDrop 0.12.0
+### SecureDrop 0.12.1
 
-Key priority for this release is full support for Ubuntu 16.04 (Xenial) as the server base operating system, as Ubuntu 14.04 will reach end-of-life in April 2019.
+(Releases in the 0.12.x series will be the last releases to be made available for SecureDrop installations running Ubuntu 14.04.)
 
-**QA and feature freeze begins:** Tuesday, February 12, 2019 (EOD PST)
+This is a planned point release to clean up some smaller issues related to the upgrade flow to Xenial, and to potentially resolve persistent issues with keyservers during workstation updates. There will be no pre-release announcement for this point release.
 
-**Pre-release announcement and string freeze:** Tuesday, February 19, 2019 (EOD PST)
+**QA and string/feature freeze begins:** Tuesday, March 12, 2019 (EOD PST)
 
-**Release:** Tuesday, February 26, 2019 (EOD PST)
+**Release:** Tuesday, March 19, 2019 (EOD PST)
 
 ## Next Generation SecureDrop: Prototyping
 
