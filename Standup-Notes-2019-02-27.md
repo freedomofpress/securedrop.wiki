@@ -3,7 +3,7 @@ Participants (alphabetical): Allie, Conor, Emmanuel, Erik, Jen, John, Kevin (asy
 # Topics and Call-outs
 
 Release status
-- > 30 instances on 0.12.0 already
+- more than 30 instances on 0.12.0 already
 - no problems reported via support portal
 - Xenial tracking TBD
 - Development roadmap updated, most other post-release tasks pending
