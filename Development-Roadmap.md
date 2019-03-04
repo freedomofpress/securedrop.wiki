@@ -15,11 +15,50 @@ In addition to support for Ubuntu 16.04, SecureDrop 0.12.0 ships a new kernel ve
 
 (Releases in the 0.12.x series will be the last releases to be made available for SecureDrop installations running Ubuntu 14.04.)
 
-This is a planned point release to clean up some smaller issues related to the upgrade flow to Xenial, and to potentially resolve persistent issues with keyservers during workstation updates. There will be no pre-release announcement for this point release.
+This is a planned point release to:
+- Clean up some smaller issues related to the upgrade flow to Xenial
+- Remove JQuery from the SecureDrop web applications (#4211)
+- Improve hardware support for NUCs (stretch goal, #4024)
+- Resolve persistent issues with keyservers during workstation updates (stretch goal, #4128)
+- Resolve other high priority bugs as needed
 
-**QA and string/feature freeze begins:** Tuesday, March 12, 2019 (EOD PST)
+There will be no pre-release announcement for this point release.
+
+**QA and feature freeze begins:** Tuesday, March 12, 2019 (EOD PST)
 
 **Release:** Tuesday, March 19, 2019 (EOD PST)
+
+### SecureDrop 0.13.0
+
+This is a planned regular release that will:
+
+- Update Apache configs for journalist API (#4023)
+- Python 3 migration for `securedrop-admin` CLI (#3489)
+- Consolidate build processes for SecureDrop workstation and SecureDrop core (https://github.com/freedomofpress/securedrop-debian-packaging/issues/34)
+- CI and testing improvements: 
+   - complete remaining functional testing work (#4029, #3661), 
+   - complete SDK/API CI job (https://github.com/freedomofpress/securedrop-sdk/pull/59)
+
+**QA and feature freeze begins:** Tuesday, April 30, 2019 (EOD PST)
+
+**String freeze begins:** Tuesday, May 7, 2019 (EOD PST)
+
+**Release:** Tuesday, May 14, 2019 (EOD PST)
+
+### SecureDrop 0.14.0
+
+This is a planned regular release that will:
+
+- Migrate SecureDrop webapps to Python 3 (#997)
+- Support Tor v3 onion services (#2951)
+- Parallelize application test suite (#2535)
+- API integration testing (#4030)
+
+**QA and feature freeze begins:** Tuesday, June 25, 2019 (EOD PST)
+
+**String freeze begins:** Tuesday, July 2, 2019 (EOD PST)
+
+**Release:** Tuesday, July 9, 2019 (EOD PST)
 
 ## Next Generation SecureDrop: Prototyping
 
@@ -28,6 +67,7 @@ In order to evolve the SecureDrop architecture, as time permits, we are explorin
 ### SecureDrop Workstation
 
 Workstation repository: https://github.com/freedomofpress/securedrop-workstation
+
 Journalist reading room GUI repository: https://github.com/freedomofpress/securedrop-client
 
 Currently SecureDrop journalist users must use two devices, the Journalist Workstation and the Secure Viewing Station, and transfer documents between them manually via USB. This produces a very clunky and error-prone experience for journalists. The Secure Viewing Station is air-gapped and may not receive timely updates. Managing SecureDrop-specific configuration is difficult due to the amnesiac nature of Tails. 
