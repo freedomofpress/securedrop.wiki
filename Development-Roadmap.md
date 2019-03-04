@@ -53,12 +53,18 @@ This is a planned regular release that will:
 - Support Tor v3 onion services (#2951)
 - Parallelize application test suite (#2535)
 - API integration testing (#4030)
+- Add automated server state testing against prod SecureDrop servers (#4216)
 
 **QA and feature freeze begins:** Tuesday, June 25, 2019 (EOD PST)
 
 **String freeze begins:** Tuesday, July 2, 2019 (EOD PST)
 
 **Release:** Tuesday, July 9, 2019 (EOD PST)
+
+### SecureDrop 0.15.0 and beyond
+
+- Begin work on Ansible pull to enforce state on running servers (#3136)
+- Nightly upgrade in CI (#3018, #1689)
 
 ## Next Generation SecureDrop: Prototyping
 
