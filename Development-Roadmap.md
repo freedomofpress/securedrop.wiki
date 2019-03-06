@@ -19,6 +19,7 @@ This is a planned point release to:
 - Clean up some smaller issues related to the upgrade flow to Xenial
 - Remove JQuery from the SecureDrop web applications (#4211)
 - Improve hardware support for NUCs (stretch goal, #4024)
+- Update Apache configs for the journalist API (#4023)
 - Resolve persistent issues with keyservers during workstation updates (stretch goal, #4128)
 - Resolve other high priority bugs as needed
 
@@ -31,8 +32,6 @@ There will be no pre-release announcement for this point release.
 ### SecureDrop 0.13.0
 
 This is a planned regular release that will:
-
-- Update Apache configs for journalist API (#4023)
 - Python 3 migration for `securedrop-admin` CLI (#3489)
 - Consolidate build processes for SecureDrop workstation and SecureDrop core (https://github.com/freedomofpress/securedrop-debian-packaging/issues/34)
 - CI and testing improvements: 
@@ -53,6 +52,7 @@ This is a planned regular release that will:
 - Support Tor v3 onion services (#2951)
 - Parallelize application test suite (#2535)
 - API integration testing (#4030)
+- Migrate to a static configuration file format (#1966, PR #3850)
 - Add automated server state testing against prod SecureDrop servers (#4216)
 
 **QA and feature freeze begins:** Tuesday, June 25, 2019 (EOD PST)
