@@ -32,7 +32,7 @@ There will be no pre-release announcement for this point release.
 ### SecureDrop 0.13.0
 
 This is a planned regular release that will:
-- Python 3 migration for `securedrop-admin` CLI (#3489)
+- Migrate SecureDrop webapps to Python 3 (#997)
 - Consolidate build processes for SecureDrop workstation and SecureDrop core (https://github.com/freedomofpress/securedrop-debian-packaging/issues/34)
 - CI and testing improvements: 
    - complete remaining functional testing work (#4029, #3661), 
@@ -48,7 +48,7 @@ This is a planned regular release that will:
 
 This is a planned regular release that will:
 
-- Migrate SecureDrop webapps to Python 3 (#997)
+- Python 3 migration for `securedrop-admin` CLI (#3489)
 - Support Tor v3 onion services (#2951)
 - Parallelize application test suite (#2535)
 - API integration testing (#4030)
