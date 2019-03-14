@@ -38,9 +38,7 @@ This is a planned regular release that will:
    - complete remaining functional testing work (#4029, #3661), 
    - complete SDK/API CI job (https://github.com/freedomofpress/securedrop-sdk/pull/59)
 
-**QA and feature freeze begins:** Tuesday, April 30, 2019 (EOD PST)
-
-**String freeze begins:** Tuesday, May 7, 2019 (EOD PST)
+**QA, feature and string freeze begins:** Tuesday, April 30, 2019 (EOD PST)
 
 **Release:** Tuesday, May 14, 2019 (EOD PST)
 
@@ -55,9 +53,7 @@ This is a planned regular release that will:
 - Migrate to a static configuration file format (#1966, PR #3850)
 - Add automated server state testing against prod SecureDrop servers (#4216)
 
-**QA and feature freeze begins:** Tuesday, June 25, 2019 (EOD PST)
-
-**String freeze begins:** Tuesday, July 2, 2019 (EOD PST)
+**QA, feature and string freeze:** Tuesday, June 25, 2019 (EOD PST)
 
 **Release:** Tuesday, July 9, 2019 (EOD PST)
 
