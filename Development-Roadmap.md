@@ -25,9 +25,9 @@ This is a planned point release to:
 
 There will be no pre-release announcement for this point release.
 
-**QA and feature freeze begins:** Tuesday, March 12, 2019 (EOD PST)
+**QA and feature freeze begins:** Wednesday, March 13, 2019 (EOD PDT) (was extended by one day)
 
-**Release:** Tuesday, March 19, 2019 (EOD PST)
+**Release:** Wednesday, March 20, 2019 (EOD PDT)
 
 ### SecureDrop 0.13.0
 
