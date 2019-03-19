@@ -70,16 +70,12 @@ None
 
 *Yesterday:*
 
-    Helped Allie when needed with SD install 
+- Helped Allie when needed with SD install 
+- Used learning time to write a wee script to backport PRs https://github.com/freedomofpress/securedrop/pull/4268 (polling the GitHub notifications API, it currently only acts on commands from my handle)
 
-    Used learning time to write a wee script to backport PRs https://github.com/freedomofpress/securedrop/pull/4268 (polling the GitHub notifications API, it currently only acts on commands from my handle)
-
-    Client land: 
-
-    Reviewed and merged heartsucker’s file counter PR 
-
-    Merged a temporary workaround from Allie for the segfault issue, which we discovered last week was an upstream issue in pyqt 
-
+Client land: 
+- Reviewed and merged heartsucker’s file counter PR 
+- Merged a temporary workaround from Allie for the segfault issue, which we discovered last week was an upstream issue in pyqt 
 
 *Today:*
 
