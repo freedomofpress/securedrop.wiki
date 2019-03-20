@@ -17,9 +17,6 @@ In addition to support for Ubuntu 16.04, SecureDrop 0.12.0 ships a new kernel ve
 
 This is a planned point release to:
 - Clean up some smaller issues related to the upgrade flow to Xenial
-- Remove JQuery from the SecureDrop web applications (#4211)
-- Improve hardware support for NUCs (stretch goal, #4024)
-- Update Apache configs for the journalist API (#4023)
 - Resolve persistent issues with keyservers during workstation updates (stretch goal, #4128)
 - Resolve other high priority bugs as needed
 
@@ -32,6 +29,9 @@ There will be no pre-release announcement for this point release.
 ### SecureDrop 0.13.0
 
 This is a planned regular release that will:
+- Remove JQuery from the SecureDrop web applications (#4211) - merged
+- Improve hardware support for NUCs (stretch goal, #4024)
+- Update Apache configs for the journalist API (#4023) 
 - Migrate SecureDrop webapps to Python 3 (#997)
 - Consolidate build processes for SecureDrop workstation and SecureDrop core (https://github.com/freedomofpress/securedrop-debian-packaging/issues/34)
 - CI and testing improvements: 
