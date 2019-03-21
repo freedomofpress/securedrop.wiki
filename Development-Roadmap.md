@@ -5,26 +5,14 @@ This document describes the current priorities for the SecureDrop project. If yo
 Please note that this is a tentative roadmap. As releases approach, tickets will become more fine grained. Items may be added, removed or modified. The versioning here may also change - e.g. if bugfixes need to be pushed out, there may be some deviation from this roadmap. 
 
 ## Most recent release
+
+SecureDrop 0.12.1 was released on March 20, 2019 as a point release in the 0.12 series. It is mainly focused on a smoother upgrade experience from Ubuntu 14.04 to Ubuntu 16.04. See the [release notes](https://securedrop.org/news/securedrop-0121-released/) for details.
+
 SecureDrop 0.12.0 was released on February 26, 2019. It is the first release to support Ubuntu 16.04 (Xenial) as the base operating system for the *Application* and *Monitor Server*.  As Ubuntu 14.04 reaches end-of-life for security updates on April 30, 2019, all SecureDrop instances installed prior to the release of SecureDrop 0.12.0 will need to be manually upgraded to Ubuntu 16.04. Please see our [detailed instructions](https://securedrop.org/xenial-upgrade).
 
 In addition to support for Ubuntu 16.04, SecureDrop 0.12.0 ships a new kernel version, and includes several smaller changes, including a notice on the *Source Interface* to account for a NoScript/Firefox issue with file uploads. See the [release notes](https://securedrop.org/news/securedrop-0120-released/) for details.
 
 ## Upcoming
-
-### SecureDrop 0.12.1
-
-(Releases in the 0.12.x series will be the last releases to be made available for SecureDrop installations running Ubuntu 14.04.)
-
-This is a planned point release to:
-- Clean up some smaller issues related to the upgrade flow to Xenial
-- Resolve persistent issues with keyservers during workstation updates (stretch goal, #4128)
-- Resolve other high priority bugs as needed
-
-There will be no pre-release announcement for this point release.
-
-**QA and feature freeze begins:** Wednesday, March 13, 2019 (EOD PDT) (was extended by one day)
-
-**Release:** Wednesday, March 20, 2019 (EOD PDT)
 
 ### SecureDrop 0.13.0
 
