@@ -34,12 +34,11 @@ This is a planned regular release that will:
 
 This is a planned regular release that will:
 
-- Python 3 migration for `securedrop-admin` CLI (#3489)
 - Support Tor v3 onion services (#2951)
 - Parallelize application test suite (#2535)
 - API integration testing (#4030)
 - Migrate to a static configuration file format (#1966, PR #3850)
-- Add automated server state testing against prod SecureDrop servers (#4216)
+- (Stretch goal) Add automated server state testing against prod SecureDrop servers (#4216)
 
 **QA, feature and string freeze:** Tuesday, June 25, 2019 (EOD PST)
 
@@ -47,6 +46,7 @@ This is a planned regular release that will:
 
 ### SecureDrop 0.15.0 and beyond
 
+- Python 3 migration for `securedrop-admin` CLI (#3489)
 - Begin work on Ansible pull to enforce state on running servers (#3136)
 - Nightly upgrade in CI (#3018, #1689)
 
