@@ -1,3 +1,5 @@
+Participants (alphabetical): Allie, Conor, Emmanuel, Erik, Heartsucker, Jen, John, Kevin, Kushal, Mike, Mickael
+
 # Allie
 
 *Yesterday:*
