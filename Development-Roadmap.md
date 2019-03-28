@@ -26,9 +26,9 @@ This is a planned regular release that will:
    - complete remaining functional testing work (#4029, #3661), 
    - complete SDK/API CI job (https://github.com/freedomofpress/securedrop-sdk/pull/59)
 
-**QA, feature and string freeze begins:** Tuesday, April 30, 2019 (EOD PST)
+**QA, feature and string freeze begins:** Wednesday, May 15, 2019 (EOD PDT)
 
-**Release:** Tuesday, May 14, 2019 (EOD PST)
+**Release:** Wednesday, May 29, 2019 (EOD PDT)
 
 ### SecureDrop 0.14.0
 
