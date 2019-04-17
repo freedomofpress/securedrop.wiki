@@ -14,6 +14,18 @@ In addition to support for Ubuntu 16.04, SecureDrop 0.12.0 ships a new kernel ve
 
 ## Upcoming
 
+### SecureDrop 0.12.2
+
+This planned point release will:
+- add support for the e1000e kernel module to support newer generation Intel NUCs;
+- ensure that the source interface is disabled on SecureDrop servers running Ubuntu 14.04 after April 30 (see [our advisory](https://securedrop.org/news/advisory-why-you-must-manually-upgrade-your-securedrop-servers-april-30/))
+- make large backups more resilient;
+- fix issues with the graphical updater sometimes appearing multiple times;
+- remove the instructions on the upload screen regarding NoScript, since the underlying issue has since been resolved;
+- fix a regression with certain OSSEC alerts not being delivered;
+- update several dependencies.
+
+The release is scheduled for Wednesday, April 24. See https://github.com/freedomofpress/securedrop/milestone/53 for more information.
 ### SecureDrop 0.13.0
 
 This is a planned regular release that will:
