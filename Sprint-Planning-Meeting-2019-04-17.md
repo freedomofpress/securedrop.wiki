@@ -45,7 +45,7 @@ Free-form comments:
 - (allie) Where are we on getting the client running on qubes? (Sorry if I just missed this)
     - John got securedrop-sdk 0.0.7 released yesterday and on PyPI so now we just need to update the version we're using in the client repo and we can make a securedrop-client release (yay) - i.e. this issue https://github.com/freedomofpress/securedrop-client/issues/292
 
-1) Review important dates and time commitments
+##### 1) Review important dates and time commitments
 
 ```
 2019-04-17              : PTO: Jen (1/2 day)
@@ -67,12 +67,12 @@ Free-form comments:
 
 Time check: https://docs.google.com/spreadsheets/d/1AR_DJ6-9YwmdTq_Af6gPkjp7pCm6qlhLEso5PzK8oCE/edit#gid=0
 
-2) Agree on must-achieve sprint goals
+##### 2) Agree on must-achieve sprint goals
 
 - Ship a successful SecureDrop 0.12.2 with all milestoned fixes and improvements
 - Assist the last batch of news organizations with a successful Xenial upgrade
 - Implement first iteration of queue for all server actions in the SecureDrop Workstation client
 
-3) Task estimation
+##### 3) Task estimation
 
 https://docs.google.com/spreadsheets/d/1AOmOSly-e5ex0hFFYW_o9AAWPZtZZ_v3KcRU8FTyLzo/edit#gid=0
