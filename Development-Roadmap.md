@@ -25,7 +25,8 @@ This planned point release will:
 - fix a regression with certain OSSEC alerts not being delivered;
 - update several dependencies.
 
-The release is scheduled for Wednesday, April 24. See https://github.com/freedomofpress/securedrop/milestone/53 for more information.
+The release is scheduled for Thursday, April 25. See https://github.com/freedomofpress/securedrop/milestone/53 for more information.
+
 ### SecureDrop 0.13.0
 
 This is a planned regular release that will:
