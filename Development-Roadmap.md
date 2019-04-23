@@ -30,12 +30,11 @@ The release is scheduled for Wednesday, April 24. See https://github.com/freedom
 
 This is a planned regular release that will:
 - Remove JQuery from the SecureDrop web applications (#4211) - merged
-- Update Apache configs for the journalist API (#4023) 
-- Migrate SecureDrop webapps to Python 3 (#997)
-- Consolidate build processes for SecureDrop workstation and SecureDrop core (https://github.com/freedomofpress/securedrop-debian-packaging/issues/34)
+- Update Apache configs for the journalist API (#4023) - merged
+- (Stretch) Consolidate build processes for SecureDrop workstation and SecureDrop core (https://github.com/freedomofpress/securedrop-debian-packaging/issues/34)
 - CI and testing improvements: 
    - complete remaining functional testing work (#4029, #3661), 
-   - complete SDK/API CI job (https://github.com/freedomofpress/securedrop-sdk/pull/59)
+   - complete SDK/API CI job (https://github.com/freedomofpress/securedrop-sdk/pull/59) - merged
 
 **QA, feature and string freeze begins:** Wednesday, May 15, 2019 (EOD PDT)
 
@@ -45,10 +44,10 @@ This is a planned regular release that will:
 
 This is a planned regular release that will:
 
+- Migrate SecureDrop webapps to Python 3
 - Support Tor v3 onion services (#2951)
 - Parallelize application test suite (#2535)
 - API integration testing (#4030)
-- Migrate to a static configuration file format (#1966, PR #3850)
 - (Stretch goal) Add automated server state testing against prod SecureDrop servers (#4216)
 
 **QA, feature and string freeze:** Tuesday, June 25, 2019 (EOD PST)
@@ -57,6 +56,7 @@ This is a planned regular release that will:
 
 ### SecureDrop 0.15.0 and beyond
 
+- Migrate to a static configuration file format (#1966, PR #3850)
 - Python 3 migration for `securedrop-admin` CLI (#3489)
 - Begin work on Ansible pull to enforce state on running servers (#3136)
 - Nightly upgrade in CI (#3018, #1689)
