@@ -30,7 +30,6 @@ The release is scheduled for Wednesday, April 24. See https://github.com/freedom
 
 This is a planned regular release that will:
 - Remove JQuery from the SecureDrop web applications (#4211) - merged
-- Improve hardware support for NUCs (stretch goal, #4024)
 - Update Apache configs for the journalist API (#4023) 
 - Migrate SecureDrop webapps to Python 3 (#997)
 - Consolidate build processes for SecureDrop workstation and SecureDrop core (https://github.com/freedomofpress/securedrop-debian-packaging/issues/34)
