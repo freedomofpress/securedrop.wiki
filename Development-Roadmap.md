@@ -6,6 +6,8 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
+SecureDrop 0.12.2 was released on April 25, 2019 as a point release in the 0.12 series. The release adds hardware support for newer generation Intel NUCs via an updated kernel, improves the reliability of the backup script for large backups, and includes several other smaller fixes and updates. It also will disable source interface submissions on instances running the soon to be EOLed Ubuntu 14.04 after April 30. See the [release notes](https://securedrop.org/news/securedrop-0122-released/) for details.
+
 SecureDrop 0.12.1 was released on March 20, 2019 as a point release in the 0.12 series. It is mainly focused on a smoother upgrade experience from Ubuntu 14.04 to Ubuntu 16.04. See the [release notes](https://securedrop.org/news/securedrop-0121-released/) for details.
 
 SecureDrop 0.12.0 was released on February 26, 2019. It is the first release to support Ubuntu 16.04 (Xenial) as the base operating system for the *Application* and *Monitor Server*.  As Ubuntu 14.04 reaches end-of-life for security updates on April 30, 2019, all SecureDrop instances installed prior to the release of SecureDrop 0.12.0 will need to be manually upgraded to Ubuntu 16.04. Please see our [detailed instructions](https://securedrop.org/xenial-upgrade).
@@ -13,19 +15,6 @@ SecureDrop 0.12.0 was released on February 26, 2019. It is the first release to 
 In addition to support for Ubuntu 16.04, SecureDrop 0.12.0 ships a new kernel version, and includes several smaller changes, including a notice on the *Source Interface* to account for a NoScript/Firefox issue with file uploads. See the [release notes](https://securedrop.org/news/securedrop-0120-released/) for details.
 
 ## Upcoming
-
-### SecureDrop 0.12.2
-
-This planned point release will:
-- add support for the e1000e kernel module to support newer generation Intel NUCs;
-- ensure that the source interface is disabled on SecureDrop servers running Ubuntu 14.04 after April 30 (see [our advisory](https://securedrop.org/news/advisory-why-you-must-manually-upgrade-your-securedrop-servers-april-30/));
-- make large backups more resilient;
-- fix issues with the graphical updater sometimes appearing multiple times;
-- remove the instructions on the upload screen regarding NoScript, since the underlying issue has since been resolved;
-- fix a regression with certain OSSEC alerts not being delivered;
-- update several dependencies.
-
-The release is scheduled for Thursday, April 25. See https://github.com/freedomofpress/securedrop/milestone/53 for more information.
 
 ### SecureDrop 0.13.0
 
