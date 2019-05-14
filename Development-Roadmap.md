@@ -21,10 +21,11 @@ In addition to support for Ubuntu 16.04, SecureDrop 0.12.0 ships a new kernel ve
 This is a planned regular release that will:
 - Remove JQuery from the SecureDrop web applications (#4211) - merged
 - Update Apache configs for the journalist API (#4023) - merged
-- (Stretch) Consolidate build processes for SecureDrop workstation and SecureDrop core (https://github.com/freedomofpress/securedrop-debian-packaging/issues/34)
 - CI and testing improvements: 
    - complete remaining functional testing work (#4029, #3661), 
    - complete SDK/API CI job (https://github.com/freedomofpress/securedrop-sdk/pull/59) - merged
+- Build logic improvements:
+   - pin exact hashes for `securedrop-app-code` Python requirements ([#4435](https://github.com/freedomofpress/securedrop/pull/4435))
 
 **QA, feature and string freeze begins:** Wednesday, May 15, 2019 (EOD PDT)
 
