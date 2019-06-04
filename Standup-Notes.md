@@ -10,6 +10,7 @@ https://meet.google.com/ekb-kkhf-mrk
 
 # May 2019
 
+- [[Standup Notes/2019-06-03]]
 - [[Standup Notes/2019-05-31]]
 - [[Standup Notes/2019-05-29]]
 - [[Standup Notes/2019-05-28]]
