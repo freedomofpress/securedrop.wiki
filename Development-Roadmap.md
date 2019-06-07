@@ -14,6 +14,7 @@ See the [release notes](https://securedrop.org/news/securedrop-0130-released/) f
 
 This is a planned regular release that will:
 
+- Add support for first names and last names to be configured for journalist users (#4225)
 - Migrate SecureDrop webapps to Python 3
 - Parallelize application test suite (#2535)
 - API integration testing (#4030)
