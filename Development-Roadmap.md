@@ -14,15 +14,16 @@ See the [release notes](https://securedrop.org/news/securedrop-0130-released/) f
 
 This is a planned regular release that will:
 
-- Add support for first names and last names to be configured for journalist users (#4225)
+- Add support for first names and last names to be configured for journalist users ([#4425](https://github.com/freedomofpress/securedrop/issues/4425))
 - Migrate SecureDrop webapps to Python 3
-- Parallelize application test suite (#2535)
-- API integration testing (#4030)
-- (Stretch goal) Add automated server state testing against prod SecureDrop servers (#4216)
+- Convert functional tests to use pytest/fixtures ([#3836](https://github.com/freedomofpress/securedrop/issues/3836)) 
+- **Stretch goal:** Parallelize application test suite ([#2535](https://github.com/freedomofpress/securedrop/issues/2535))
 
-**QA, feature and string freeze:** Tuesday, June 25, 2019 (EOD PST)
+**QA, feature and string freeze:** Tuesday, June 25, 2019 (EOD PDT)
 
-**Release:** Tuesday, July 9, 2019 (EOD PST)
+**Translation Freeze (new):** Sunday, July 7, 2019 (EOD PDT)
+
+**Release:** Tuesday, July 9, 2019 (EOD PDT)
 
 ### SecureDrop 0.15.0 and beyond
 
