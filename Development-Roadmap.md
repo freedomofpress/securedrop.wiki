@@ -6,9 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.13.0 was released on May 29, 2019. It removed all remaining support for Ubuntu 14.04 as the server operating system (Ubuntu 14.04 reached end-of-life on April 30; if you have not upgraded to Ubuntu 16.04 yet, we [urge you to reinstall SecureDrop](https://securedrop.org/news/advisory-securedrop-no-longer-accepting-submissions-now-what/)). SecureDrop 0.13.0 also fixed a sporadic session bug in the Source Interface, removed jQuery from the Source Interface and the Journalist Interface, and included several other smaller updates and fixes.
+SecureDrop 0.13.1 was released on June 18, 2019. It fixed an issue where the Journalist key endpoint could not be accessed on the source interface.
 
-See the [release notes](https://securedrop.org/news/securedrop-0130-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/0.13.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
+See the [release notes](https://securedrop.org/news/securedrop-0131-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/0.13.1/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
 
 ### SecureDrop 0.14.0
 
