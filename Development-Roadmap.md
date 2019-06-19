@@ -15,7 +15,6 @@ See the [release notes](https://securedrop.org/news/securedrop-0131-released/) f
 This is a planned regular release that will:
 
 - Add support for first names and last names to be configured for journalist users ([#4425](https://github.com/freedomofpress/securedrop/issues/4425))
-- Migrate SecureDrop webapps to Python 3
 - Convert functional tests to use pytest/fixtures ([#3836](https://github.com/freedomofpress/securedrop/issues/3836)) 
 - **Stretch goal:** Parallelize application test suite ([#2535](https://github.com/freedomofpress/securedrop/issues/2535))
 
@@ -25,13 +24,25 @@ This is a planned regular release that will:
 
 **Release:** Tuesday, July 9, 2019 (EOD PDT)
 
-### SecureDrop 0.15.0 and beyond
+### SecureDrop 1.0.0
+
+This is a planned regular release that will:
 
 - Support Tor v3 onion services (#2951)
+- Migrate SecureDrop webapps to Python 3
+
+**QA, feature and string freeze:** August 20, 2019 (EOD PDT)
+
+**Translation Freeze (new):** September 1, 2019 (EOD PDT)
+
+**Release:** September 3, 2019 (EOD PDT)
+
+### SecureDrop 1.1.0 and beyond
+
 - Migrate to a static configuration file format (#1966, PR #3850)
-- Python 3 migration for `securedrop-admin` CLI (#3489)
 - Begin work on Ansible pull to enforce state on running servers (#3136)
 - Nightly upgrade in CI (#3018, #1689)
+- Python 3 migration for `securedrop-admin` CLI (#3489)
 
 ## Next Generation SecureDrop: Prototyping
 
