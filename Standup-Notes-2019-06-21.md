@@ -76,14 +76,6 @@ Rewriting bits of https://github.com/freedomofpress/securedrop/pull/3844 to work
 *Blockers or Asks:*
 None
 
-# Kushal
- 
-*Today:*
- 
-*Tomorrow:*
- 
-*Blockers or Asks:*
-
 # Mickael
  
 *Yesterday:*
