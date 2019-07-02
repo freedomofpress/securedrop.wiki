@@ -7,6 +7,8 @@ This page is a list of the notes of the development team's daily standups; this 
 The 15 minute meeting generally takes place in the following Jitsi meeting room Mondays, Tuesdays, Wednesday and Fridays at [10 AM pacific time (5 PM UTC)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+Daily+Standup&year=&month=&day=&hour=10&min=00&sec=00&p1=224&am=15). You can join via this link (if you're prompted to identify yourself, please type your name or your GitHub username):
 
 https://meet.google.com/ekb-kkhf-mrk
+# July 2019
+- [[Standup Notes/2019-07-01]]
 
 # June 2019
 - [[Standup Notes/2019-06-28]]
