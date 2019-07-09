@@ -1,5 +1,7 @@
 
-Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal, Mickael, Nina
+Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal, Mickael
+
+(Notes appear to be incomplete due to Etherpad syncing issues)
 
 # Topics and Call-outs
 
