@@ -35,7 +35,7 @@ This is a planned regular release that will:
 
 **Translation Freeze (new):** September 1, 2019 (EOD PDT)
 
-**Release:** September 3, 2019 (EOD PDT)
+**Release:** September 4, 2019 (EOD PDT)
 
 ### SecureDrop 1.1.0 and beyond
 
