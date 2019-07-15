@@ -6,23 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.13.1 was released on June 18, 2019. It fixed an issue where the Journalist key endpoint could not be accessed on the source interface.
+SecureDrop 0.14.0 was released on July 9, 2019. It added support for full journalist names, a kernel update, and changes to the way keys were retrieved/refreshed.
 
-See the [release notes](https://securedrop.org/news/securedrop-0131-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/0.13.1/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
-
-### SecureDrop 0.14.0
-
-This is a planned regular release that will:
-
-- Add support for first names and last names to be configured for journalist users ([#4425](https://github.com/freedomofpress/securedrop/issues/4425))
-- Convert functional tests to use pytest/fixtures ([#3836](https://github.com/freedomofpress/securedrop/issues/3836)) 
-- **Stretch goal:** Parallelize application test suite ([#2535](https://github.com/freedomofpress/securedrop/issues/2535))
-
-**QA, feature and string freeze:** Tuesday, June 25, 2019 (EOD PDT)
-
-**Translation Freeze (new):** Sunday, July 7, 2019 (EOD PDT)
-
-**Release:** Tuesday, July 9, 2019 (EOD PDT)
+See the [release notes](https://securedrop.org/news/securedrop-0140-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/0.14.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
 
 ### SecureDrop 1.0.0
 
