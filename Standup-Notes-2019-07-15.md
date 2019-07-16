@@ -1,4 +1,4 @@
-Participants (alphabetical): Allie, Erik, John, Kevin, Mickael, Nina, Ro
+Participants (alphabetical): Allie, Erik, John, Kevin, Mickael, Ro
 
 # Topics and Call-outs
 
