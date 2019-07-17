@@ -1,4 +1,4 @@
-Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal, Mickael (async), Nina, Ro
+Participants (alphabetical): Erik, John, Kevin, Mickael (async)
 
 # Topics and Call-outs
 
