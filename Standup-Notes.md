@@ -8,6 +8,7 @@ The 15 minute meeting generally takes place in the following Jitsi meeting room 
 
 https://meet.google.com/ekb-kkhf-mrk
 # July 2019
+- [[Standup Notes/2019-08-08]]
 - [[Standup Notes/2019-08-06]]
 - [[Standup Notes/2019-08-05]]
 - [[Standup Notes/2019-08-01]]
