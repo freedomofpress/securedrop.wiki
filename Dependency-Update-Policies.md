@@ -21,3 +21,68 @@ When updating a dependency, one should:
 These same processes should be followed for the dependencies of the dependency highlighted in the diff. For Pipenv-based projects, they will appear in the updated `Pipfile.lock`.
 
 Recall that updating packages on FPF’s PyPI will be done at release time, not at the time of PR merge. Also note that FPF’s PyPI is currently used for Python projects built from the [debian packaging repository](https://github.com/freedomofpress/securedrop-debian-packaging), namely `securedrop-proxy` and `securedrop-client`. 
+
+## Step by Step Procedure
+
+1. Download the source tarball from pypi.org for both the version from which you are starting your diff review and the target version, example here for the diff review for `cryptography` 2.3 to 2.7:
+
+```
+$ pip download --no-binary :all: --no-deps cryptography==2.3
+$ pip download --no-binary :all: --no-deps cryptography==2.7
+```
+
+2. Compute the sha256 hashes:
+
+```
+$ shasum -a 256 cryptography-{2.3,2.7}.tar.gz
+c132bab45d4bd0fff1d3fe294d92b0a6eb8404e93337b3127bdec9f21de117e6  cryptography-2.3.tar.gz
+e6347742ac8f35ded4a46ff835c60e68c22a536a8ae5c4422966d06946b6d4c6  cryptography-2.7.tar.gz
+```
+
+Verify that these hashes match what's in the requirements file (before and after).
+
+3. Now perform a timeboxed review of the diff using diffoscope or your tool of choice, e.g.:
+
+```
+$ tar xvzf cryptography-2.3.tar.gz
+$ tar xvzf cryptography-2.7.tar.gz
+$ diff -r cryptography-2.3 cryptography-2.7 | more
+```
+
+If you find issues, discuss with other team members and escalate upstream where necessary.
+
+4. Else, make a signed document containing the source tarball hashes before/after, and sign it:
+
+```
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Diff reviewed from:
+
+c132bab45d4bd0fff1d3fe294d92b0a6eb8404e93337b3127bdec9f21de117e6  cryptography-2.3.tar.gz
+e6347742ac8f35ded4a46ff835c60e68c22a536a8ae5c4422966d06946b6d4c6  cryptography-2.7.tar.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEntsmvkbGwko38nhRsH6AZWrNlQEFAl1a9swACgkQsH6AZWrN
+lQGwbQ/+OwKgNKJuU44+zW8kBQ7l08oiLKf02kxBaGZYMBamd2/LMjATQGdQ8ocp
+sIQ4YXq+ybInv3ZNP8Ok9tuFP3o+3PsXU1Mc0A3FZnH4wwxFUGckWV57drFIWuSR
+pNOAO3M8VaggMP7FaDFgSRa1BmjBIYGW/FL+nUUSQtkFwOmGJEmVBo0Uxf8WXztP
+lnio4BYYsQbhjGSlm1jXjNyrMkHefYluKQBsjcgecU/dngTtOAD3GgAC6wczBztX
+k7Afzmv9vJVRIecZGkzfNNuJC5WCQjoH3y6DiyQYiIk9sIG0TbFnvqNIG2azWY5b
+AdlHgbsZqRO1tIMzjpn5fiiXHekJ8L8Y6tRTYGgkN9IIUAwwUhFkd0ExPB3OGOWz
+4CItkwyrfUC6RtwH0oGhHNUaDeGWrh3TyHwjHE9kFQDDz+RXvlSpBkLmZof/UK0V
+mK8TSs5LsA+WPTP8zbgjORcMmOZL44HdnrxnOpfM+YhBDKp8bUC2wB9Rasew74y6
+sM07lHyQQzDuPGvV/SrCVGJF8hDDA1OVLXK3QasEdHnvlU5w4lM8uLb+rX2sC8Im
++HSpm3f4N7dbPTTft352+uSgD0vXGqzqwcOrovtEJcgb1T/IpN40QvnsrLQyMZ7O
+xPA9YoeZOlHsgAazDPXfHRqsPmJslZp80uZqbfp56OZPBBJKbuw=
+=T0MH
+-----END PGP SIGNATURE-----
+```
+
+Note that you generate an inline signature like this via: `gpg --clear-sign crypto-diff.txt`
+
+5. At this point, create a wiki page e.g. https://github.com/freedomofpress/securedrop-debian-packaging/wiki/cryptography-2.3-to-2.7 containing the hashes before/after. 
+
+6. Comment on the PR indicating that the diff review is approved.
+
+7. Send the same content from the wiki to diff-review@python.org.
