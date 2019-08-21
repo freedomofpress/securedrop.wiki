@@ -16,6 +16,7 @@ This is a planned regular release that will:
 
 - Support Tor v3 onion services (#2951)
 - Migrate SecureDrop webapps to Python 3
+- Include a UI refresh for the Journalist Interface and Source Interface, including an updated SecureDrop logo
 
 **QA, feature and string freeze:** August 29, 2019 (EOD PDT)
 
