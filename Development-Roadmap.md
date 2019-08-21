@@ -17,7 +17,11 @@ This is a planned regular release that will:
 - Support Tor v3 onion services (#2951)
 - Migrate SecureDrop webapps to Python 3
 
-**QA, feature and string freeze:** August 27, 2019 (EOD PDT)
+**QA, feature and string freeze:** August 29, 2019 (EOD PDT)
+
+**Comment period on string changes:** August 29, 2019 (EOD PDT) - September 2, 2019 (EOD PDT)
+
+**Translation period:** September 3, 2019 (EOD PDT) - September 15, 2019 (EOD PDT)
 
 **Translation Freeze (new):** September 15, 2019 (EOD PDT)
 
