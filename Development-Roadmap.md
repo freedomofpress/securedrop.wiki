@@ -20,7 +20,7 @@ This is a planned regular release that will:
 
 **QA, feature and string freeze:** August 29, 2019 (EOD PDT)
 
-**Comment period on string changes:** August 29, 2019 (EOD PDT) - September 2, 2019 (EOD PDT)
+**Comment period on string changes (new):** August 29, 2019 (EOD PDT) - September 2, 2019 (EOD PDT)
 
 **Translation period:** September 3, 2019 (EOD PDT) - September 15, 2019 (EOD PDT)
 
