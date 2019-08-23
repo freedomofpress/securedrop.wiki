@@ -28,7 +28,7 @@ This is a planned regular release that will:
 
 **Release:** September 17, 2019 (EOD PDT)
 
-### SecureDrop 1.1.0 and beyond
+### SecureDrop 1.1.0
 
 - Python 3 migration for `securedrop-admin` CLI (#3489)
 
