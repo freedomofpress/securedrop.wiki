@@ -30,10 +30,15 @@ This is a planned regular release that will:
 
 ### SecureDrop 1.1.0 and beyond
 
+- Python 3 migration for `securedrop-admin` CLI (#3489)
+
+**Release:** December 10, 2019
+
+### SecureDrop 1.2.0 and beyond
+
 - Migrate to a static configuration file format (#1966, PR #3850)
 - Begin work on Ansible pull to enforce state on running servers (#3136)
 - Nightly upgrade in CI (#3018, #1689)
-- Python 3 migration for `securedrop-admin` CLI (#3489)
 
 ## Next Generation SecureDrop: Prototyping
 
