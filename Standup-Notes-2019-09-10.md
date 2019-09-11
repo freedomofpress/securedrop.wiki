@@ -2,11 +2,10 @@ Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal, Micka
 
 # Topics and Call-outs
 
-Release points:
-    
-    - https://github.com/freedomofpress/securedrop/issues/4774 we found another tailsconfig missing variable issue, the PR is ready at https://github.com/freedomofpress/securedrop/pull/4775, backport open at https://github.com/freedomofpress/securedrop/pull/4784
-    - Another new bug: disabling SSH over Tor and moving to `ssh over lan` will cause failure and probable lock out of the admin https://github.com/freedomofpress/securedrop/issues/4779 and related https://github.com/freedomofpress/securedrop/issues/4780
-    - Possible bug on restoring v2 backups into v2+v3 
+Release updates:    
+- https://github.com/freedomofpress/securedrop/issues/4774 we found another tailsconfig missing variable issue, the PR is ready at https://github.com/freedomofpress/securedrop/pull/4775, backport open at https://github.com/freedomofpress/securedrop/pull/4784
+- Another new bug: disabling SSH over Tor and moving to `ssh over lan` will cause failure and probable lock out of the admin https://github.com/freedomofpress/securedrop/issues/4779 and related https://github.com/freedomofpress/securedrop/issues/4780
+- Possible bug on restoring v2 backups into v2+v3 
 
 # Allie
 
