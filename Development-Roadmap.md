@@ -6,27 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 0.14.0 was released on July 9, 2019. It added support for full journalist names, a kernel update, and changes to the way keys were retrieved/refreshed.
+SecureDrop 1.0.0 was released on September 17, 2019. This release includes support for v3 onion services, faster and more reliable deletion, migration of the application code to Python 3, a UI and default logo update, and several other changes.
 
-See the [release notes](https://securedrop.org/news/securedrop-0140-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/0.14.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
-
-### SecureDrop 1.0.0
-
-This is a planned regular release that will:
-
-- Support Tor v3 onion services (#2951)
-- Migrate SecureDrop webapps to Python 3
-- Include a UI refresh for the Journalist Interface and Source Interface, including an updated SecureDrop logo
-
-**QA, feature and string freeze:** August 29, 2019 (EOD PDT)
-
-**Comment period on string changes (new):** August 29, 2019 (EOD PDT) - September 2, 2019 (EOD PDT)
-
-**Translation period:** September 3, 2019 (EOD PDT) - September 15, 2019 (EOD PDT)
-
-**Translation Freeze (new):** September 15, 2019 (EOD PDT)
-
-**Release:** September 17, 2019 (EOD PDT)
+See the [release notes](https://securedrop.org/news/securedrop-100-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.0.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
 
 ### SecureDrop 1.1.0
 
