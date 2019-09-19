@@ -118,7 +118,7 @@ What's still a puzzle:
 - I think we should send contributors stickers or shirts. +1 if Ryan has bandwidth
 - What happens when a supported language isn't getting attention, and it's not being used? (Romanian)
 
-Quality Assurance
+**Quality Assurance**
 What went well:
 - Really good co-ordination from kev (+1)
 What can be improved:
@@ -127,22 +127,26 @@ What can be improved:
 
 What's still a puzzle:
 
-1) Review important dates and time commitments
+### 1) Review important dates and time commitments
 
 There are 9 working days in this sprint.
 
+```
 2019-09-19              : Conor OOO
 2019-09-24 to 2019-09-27: Conference: Jen @ Global Investigative Journalism Conference (Germany)
 2019-09-30 to 2019-10-04: SecureDrop Retreat and FPF All-Staff
 2019-10-07 to 1019-10-08: Holiday (India): Kushal
 2019-10-07              : QA/Feature & String Freeze for SecureDrop 1.1.0
+```
 
 After sprint period:
 
+```
 2019-10-11 to 2019-10-13 (Friday-Sunday) PyCon India
 2019-10-14 to 2019-10-18: Kev at on-site
 2019-10-21              : SecureDrop 1.1.0 Release
 2019-10-22              : Tails 4.0 release
+```
 
 Time check:
 https://docs.google.com/spreadsheets/d/1aSLV6kMN8hhX_R64O3zruC0BmUKaF8lhBA3Ys9UsCFQ/edit#gid=0
@@ -152,24 +156,22 @@ https://docs.google.com/spreadsheets/d/1aSLV6kMN8hhX_R64O3zruC0BmUKaF8lhBA3Ys9Us
 Proposed:
 
 1) SecureDrop Core: Tails 4.0 support 
-   - rigorous testing of all Tails-based workflows and Tails upgrade paths, including password databases;
-   - resolve all discovered compatibility issues;
-   - test on all workstations, including the SVS;
-   - provide additional documentation where warranted, update screenshots.
+- rigorous testing of all Tails-based workflows and Tails upgrade paths, including password databases;
+- resolve all discovered compatibility issues;
+- test on all workstations, including the SVS;
+- provide additional documentation where warranted, update screenshots.
 
 2) SecureDrop Core: Complete Python3 transition: 
-   - migrate securedrop-admin to Python 3
-   - supervisor and any other Python2 deps
-   - removal of all remaining Python2 code paths.
+- migrate securedrop-admin to Python 3
+- supervisor and any other Python2 deps
+- removal of all remaining Python2 code paths.
 
 3) SecureDrop Workstation: Complete basic export and print integration
-   - land basic export integration PR and round of polish/fixes.
+- land basic export integration PR and round of polish/fixes.
 
 Proposed to keep off the table for now:
-   - SecureDrop Workstation Debian Buster transition (except for unbreak-now tasks to fix provisioning)
+- SecureDrop Workstation Debian Buster transition (except for unbreak-now tasks to fix provisioning)
 
-3) Task selection and estimation
+### 3) Task selection and estimation
 
 https://docs.google.com/spreadsheets/d/1K9EaaXjVeXkdZvv2mg_k9exj-4M_j4EjIYOd4Ipunyc/edit#gid=0
-
-4) Board review
