@@ -124,8 +124,7 @@ What went well:
 What can be improved:
 - test plan didn't keep pace with changes to spec during QA process
 - moar automation especially of onion service migration cases.
-
-What's still a puzzle:
+- maybe add dedicated "QA Lead" role for future releases, to take certain tasks (e.g. test plan prep) explicitly off the RM's shoulders (under the RM's direction)
 
 ### 1) Review important dates and time commitments
 
