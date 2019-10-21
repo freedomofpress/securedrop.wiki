@@ -7,7 +7,7 @@ Release update: 1.1.0
 - Tested RC5 on 3.16 and 4.0rc1
 - Translation backport PR is ready
 - Going to release commit after translations
-- Release notes: moving to more complete credits
+- Release notes: moving to more complete credits (including for FPF staff)
 
 # Allie
 
