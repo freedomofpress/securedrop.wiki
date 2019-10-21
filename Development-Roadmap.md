@@ -6,15 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 1.0.0 was released on September 17, 2019. This release includes support for v3 onion services, faster and more reliable deletion, migration of the application code to Python 3, a UI and default logo update, and several other changes.
+SecureDrop 1.1.0 was released on October 21, 2019. This release includes migration of the admin code to Python 3.
 
-See the [release notes](https://securedrop.org/news/securedrop-100-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.0.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
-
-### SecureDrop 1.1.0
-
-- Python 3 migration for `securedrop-admin` CLI (#3489)
-
-**Release:** October 21, 2019
+See the [release notes](https://securedrop.org/news/securedrop-110-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.1.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
 
 ### SecureDrop 1.2.0
 
