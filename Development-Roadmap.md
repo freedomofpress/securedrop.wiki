@@ -6,7 +6,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 1.1.0 was released on October 21, 2019. This release includes migration of the admin code to Python 3.
+SecureDrop 1.1.0 was released on October 21, 2019. This release includes migration of the admin code to Python 3 and support for Tails 4.
 
 See the [release notes](https://securedrop.org/news/securedrop-110-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.1.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
 
