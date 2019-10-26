@@ -44,55 +44,6 @@ Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal, Micka
 
 - None other than check out my PRs!
 
-# John
-
-*Yesterday:*
-
-*Today:*
-
-*Blockers or Asks:*
-
-# Kev
-
-*Yesterday:*
-
-*Today:*
-
-*Blockers or Asks:*
-
-# Kushal
- 
-*Today:*
-
- 
-*Tomorrow:*
- 
-*Blockers or Asks:*
-
-# Mickael
- 
-*Yesterday:*
- 
-*Today:*
-    
-*Blockers or Asks:*
-
-# Nina
-
-*Yesterday:*
- 
-*Today:*
-    
-*Blockers or Asks:*
- 
-# Ro
-
-*Yesterday:*
- 
-*Today:*
-    
-*Blockers or Asks:*
-
 # Deeplow
 
 * Today*
