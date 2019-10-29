@@ -11,6 +11,7 @@ https://meet.google.com/ekb-kkhf-mrk
 Friday updates are provided asynchronously. 
 
 # October 2019
+- [[Standup Notes/2019-10-29]]
 - [[Standup Notes/2019-10-28]]
 - [[Standup Notes/2019-10-25]]
 - [[Standup Notes/2019-10-24]]
