@@ -12,7 +12,7 @@ See the [release notes](https://securedrop.org/news/securedrop-110-released/) fo
 
 ### SecureDrop 1.2.0
 
-**Release:** December 10, 2019
+**Release:** December 3, 2019
 
 
 ## Next Generation SecureDrop: Prototyping
