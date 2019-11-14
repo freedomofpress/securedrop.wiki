@@ -18,15 +18,15 @@ Intel Advisory next steps
 - Began working on https://github.com/freedomofpress/securedrop-export/issues/23
 - Met with Nina to talk about next steps with print/export, prep for in-person meeting on Thursday
 - Developed a list of issues that need to happen in order of priority (generally speaking):
-    • https://github.com/freedomofpress/securedrop-client/issues/610 (intermittent errors)
-    • https://github.com/freedomofpress/securedrop-export/issues/23 (add printer preflight check)
-    • https://github.com/freedomofpress/securedrop-client/issues/477 (add printer support in client)
-    • https://github.com/freedomofpress/securedrop-client/issues/31 (disappearing sourcelist item - deeplow on the case)
-    • https://github.com/freedomofpress/securedrop-export/issues/25 (status code for multiple devices attached)
-    • https://github.com/freedomofpress/securedrop-export/issues/26 (add support for different export device names)
-    • https://github.com/freedomofpress/securedrop-client/issues/557 (make export overlay -> modal)
-    • https://github.com/freedomofpress/securedrop-client/issues/549 (finalize export messaging)
-    • https://github.com/freedomofpress/securedrop-client/issues/560 (UI updates for Export)
+    - https://github.com/freedomofpress/securedrop-client/issues/610 (intermittent errors)
+    - https://github.com/freedomofpress/securedrop-export/issues/23 (add printer preflight check)
+    - https://github.com/freedomofpress/securedrop-client/issues/477 (add printer support in client)
+    - https://github.com/freedomofpress/securedrop-client/issues/31 (disappearing sourcelist item - deeplow on the case)
+    - https://github.com/freedomofpress/securedrop-export/issues/25 (status code for multiple devices attached)
+    - https://github.com/freedomofpress/securedrop-export/issues/26 (add support for different export device names)
+    - https://github.com/freedomofpress/securedrop-client/issues/557 (make export overlay -> modal)
+    - https://github.com/freedomofpress/securedrop-client/issues/549 (finalize export messaging)
+    - https://github.com/freedomofpress/securedrop-client/issues/560 (UI updates for Export)
 
 *Today:*
 - Test deeplow's idea for fixing the border-decoration issue: https://github.com/freedomofpress/securedrop-client/issues/331
