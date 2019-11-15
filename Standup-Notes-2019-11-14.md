@@ -8,10 +8,7 @@ Discussion topics:
 - Advisory:
 - USB auto-attach (dev story) 
    - As long as devs can detach/re-attach, we should be OK (they can)
-
-- SDW Updater story
-- Docs i18n
-- YubiKey support
+   - We'll stick w/ udev approach for now
 
 # Allie
 
