@@ -25,4 +25,4 @@ Finally, they should sign the entire document and place into the wiki with a lin
 
 # Build Logs
 
-* TK
+* Stored in: https://github.com/freedomofpress/build-logs
