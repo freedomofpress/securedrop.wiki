@@ -1,20 +1,3 @@
-SecureDrop Daily Standup
-
-This pad is initialized daily from a template: https://pad.riseup.net/p/SecureDropDailyStandupTemplate
-All notes are posted here by EOD pacific time: https://github.com/freedomofpress/securedrop/wiki/Standup-Notes
-
-Timebox: 15 minutes
-Three questions:
-
-    What did you do yesterday / most recent work day?
-
-    What are you planning to do today?
-
-    What blockers, if any, do you anticipate?
-
-
-Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal, Mickael, Nina, Ro
-
 # Topics and Call-outs
 
 Release status: RC2 debs are available, please grab a hardware or VM scenario. Feel free to skip the Acceptance testing stage for this RC, focusing on 1.2.0-specific testing.
@@ -87,7 +70,14 @@ None
 # Ro
 
 *Yesterday:*
- 
+ - QA, in particular https://github.com/freedomofpress/securedrop/issues/5040  (thanks mickael for patience!)
+ - light support comms
+ - review and add changes to https://github.com/freedomofpress/securedrop/pull/5012 (thanks erik!)
+
 *Today:*
+    - 2 DST calls
+    - finish #5012
+    - start QA rc2 
     
 *Blockers or Asks:*
+ - none
