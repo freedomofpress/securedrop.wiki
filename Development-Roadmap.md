@@ -29,7 +29,7 @@ Currently SecureDrop journalist users must use two devices, the Journalist Works
 
 To address these concerns, this prototyping project is a dedicated Qubes-based SecureDrop workstation for journalists to use to decrypt, read, and work with SecureDrop documents. This workstation would consolidate the Journalist Workstation and Secure Viewing Station into one device, with Xen-based compartmentalization replacing the airgap. 
 
-As of the beginning of 2019, the SecureDrop Workstation is in an alpha state, has [been audited by a third party firm with no major security issues found](https://securedrop.org/news/third-party-audit-integrated-securedrop-workstation-completed/), and we are proceeding with a beta release in Q2/Q3 of 2019. 
+As of the beginning of 2019, the SecureDrop Workstation is in an alpha state, has [been audited by a third party firm with no major security issues found](https://securedrop.org/news/third-party-audit-integrated-securedrop-workstation-completed/), and we are proceeding with a beta release in early 2020.
 
 ### Containerize SecureDrop
 
