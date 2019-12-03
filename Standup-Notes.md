@@ -231,3 +231,6 @@ Friday updates are provided asynchronously.
 - [[Standup Notes/2019-01-07]]
 - [[Standup Notes/2019-01-03]]
 - [[Standup Notes/2019-01-02]]
+
+# Archive
+- [[Standup Notes/2018]]
