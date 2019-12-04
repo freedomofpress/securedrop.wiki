@@ -19,6 +19,7 @@ Friday updates are provided asynchronously.
 - [[Standup Notes/2019-12-02]]
 
 # November 2019
+- [[Standup Notes/2019-12-03]]
 - [[Standup Notes/2019-11-27]]
 - [[Standup Notes/2019-11-26]]
 - [[Standup Notes/2019-11-25]]
