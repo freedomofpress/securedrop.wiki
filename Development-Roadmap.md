@@ -6,14 +6,13 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 1.1.0 was released on October 21, 2019. This release includes migration of the admin code to Python 3 and support for Tails 4.
+SecureDrop 1.2.0 was released on December 3, 2019. This release includes an update from the 4.4 series to the 4.14 series of SecureDrop’s custom grsecurity-patched kernel, and a feature to disable file uploads by sources.
 
-See the [release notes](https://securedrop.org/news/securedrop-110-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.1.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
+See the [release notes](https://securedrop.org/news/securedrop-120-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.2.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
 
-### SecureDrop 1.2.0
+### SecureDrop 1.3.0
 
-**Release:** December 3, 2019
-
+**Release:** TBD
 
 ## Next Generation SecureDrop: Prototyping
 
