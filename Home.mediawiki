@@ -6,7 +6,8 @@ You will find here:
 * [[Sprint Planning Notes]] - capturing agendas/outputs of sprint planing meetings every two weeks
 * [[Code Reviews]] - capturing suggested topics for our code review sessions (jointly learning a section of the codebase/dev environment), every two weeks
 * [[Architecture Meetings]] - notes from intermittent discussions about major architectural questions
-* [[Test plans]] - test plans for pre-release QA
+- [[QA Procedures]] - Documentation for pre-release QA
+* [[Test plans]] - Test plans for pre-release QA for specific releases
 * [[Retrospectives]] - learning from history :)
 * [[Dependency Update Policies]] - policies for updating dependencies
 * [[Build-logs]] - policies for saving build logs, links to build logs
