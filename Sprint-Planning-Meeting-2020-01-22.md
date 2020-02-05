@@ -124,18 +124,12 @@ Time check: https://docs.google.com/spreadsheets/d/1kHGCB-qvu7UMOi9wDKWW-6dut0NJ
 
 #### 2) Agree on must-achieve sprint goals
 
-Proposed:
-
-1. Finish work-in-progress and critical bug fixes for pilot. That includes:
+Finish work-in-progress and critical bug fixes for pilot. That includes:
     - continuous sync
     - updater follow-up, removal of cron job
     - logging
     - Makefile refactor
     - Test plan
-
-2. Release a very tightly scoped SecureDrop 1.3.0 or 1.2.1. That includes:
-    - Tor version update (only if we do 1.3.0)
-    - API performance improvements needed for client
 
 #### 3) Task selection and estimation
 
