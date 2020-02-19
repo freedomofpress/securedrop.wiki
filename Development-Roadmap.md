@@ -6,9 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 1.2.0 was released on December 3, 2019. This release includes an update from the 4.4 series to the 4.14 series of SecureDrop’s custom grsecurity-patched kernel, and a feature to disable file uploads by sources.
+SecureDrop 1.2.1 was released on February 19, 2020. This release updated Tor Browser user agent detection, added caching of source keys, and removed the ability to change source codenames/designations.
 
-See the [release notes](https://securedrop.org/news/securedrop-120-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.2.0/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
+See the [release notes](https://securedrop.org/news/securedrop-121-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.2.1/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
 
 ### SecureDrop 1.3.0
 
