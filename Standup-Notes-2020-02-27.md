@@ -1,4 +1,4 @@
-Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Mickael, Nina, Ro
+Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Mickael
  
 # Topics and Call-outs
  
