@@ -6,9 +6,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 1.2.1 was released on February 19, 2020. This release updated Tor Browser user agent detection, added caching of source keys, and removed the ability to change source codenames/designations.
+SecureDrop 1.2.2 was released on March 16, 2020. This release contained dependency updates to address a security vulnerability in psutil (CVE-2019-18874) and fix a bug preventing updates to the Admin and Journalist Workstation virtualenv.
 
-See the [release notes](https://securedrop.org/news/securedrop-121-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.2.1/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
+See the [release notes](https://securedrop.org/news/securedrop-122-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.2.2/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
 
 ### SecureDrop 1.3.0
 
