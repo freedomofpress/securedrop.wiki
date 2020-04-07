@@ -1,3 +1,5 @@
+Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal, Mickael, Ro
+ 
 # Topics and Call-outs
 
 - SecureDrop Client (0.2.0)/SDK/Proxy Releases
