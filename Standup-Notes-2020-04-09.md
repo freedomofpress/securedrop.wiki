@@ -55,12 +55,11 @@ Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal, Micka
   - Allie: Was using VirtualBox when I started, then switched over to libvirt for upgrade testing.
   
 
-ACTION: More create-dev-data/QA loader consolidation (ongoing, Kev/John)
-
-Potential ACTION: Add Tor to Docker dev env (Erik to track, add to near-term backlog)
-Potential ACTION (individual): Try using VirtualBox instead of libvirt to reduce errors
-Potential ACTION (individual): Try staging env in Qubes
-Potential ACTION: Investigate if we can switch to VirtualBox-only workflow outside CI (including for Tails; upgrade scenario testing) -- assuming devs confirm VirtualBox is more reliable ( https://github.com/freedomofpress/securedrop/issues/3240 )
+- ACTION: More create-dev-data/QA loader consolidation (ongoing, Kev/John)
+- Potential ACTION: Add Tor to Docker dev env (Erik to track, add to near-term backlog)
+- Potential ACTION (individual): Try using VirtualBox instead of libvirt to reduce errors
+- Potential ACTION (individual): Try staging env in Qubes
+- Potential ACTION: Investigate if we can switch to VirtualBox-only workflow outside CI (including for Tails; upgrade scenario testing) -- assuming devs confirm VirtualBox is more reliable ( https://github.com/freedomofpress/securedrop/issues/3240 )
 
 
 # Allie
