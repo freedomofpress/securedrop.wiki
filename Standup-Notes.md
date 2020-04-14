@@ -17,6 +17,7 @@ https://meet.google.com/ekb-kkhf-mrk
 Friday updates are provided asynchronously. 
 
 # April 2020
+- [[Standup Notes/2019-04-13]]
 - [[Standup Notes/2020-04-09]] - includes notes on discussion re: staging/dev env improvements
 - [[Standup Notes/2020-04-08]]
 - [[Standup Notes/2020-04-07]]
