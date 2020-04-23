@@ -62,7 +62,7 @@ What's still a puzzle:
 - ACTION: Include questions about functional testing approaches in our outreach to expert communities
 - ACTION: In sprint n+1 do exploratory investigation of GUI automation / integration testing of Qubes (probably Kushal/Kev collaboration)
 
-####1) Review important dates and time commitments
+#### 1) Review important dates and time commitments
 
 ```
 2020-04-27              : PTO: John
@@ -74,7 +74,7 @@ Time check:
 https://docs.google.com/spreadsheets/d/1FkODYnG3vVrRhwZckRtx1bB-vox1Y_6agcuCdBnYrDI/edit#gid=0
 ```
 
-####2) Agree on goals for this sprint
+#### 2) Agree on goals for this sprint
 
 1) QA & release SecureDrop 1.3.0 including all agreed upon changes.
 
