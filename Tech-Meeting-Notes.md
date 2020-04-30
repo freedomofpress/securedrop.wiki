@@ -1,0 +1,15 @@
+This page holds notes from our bi-weekly (every other week) tech meetings on Thursdays (9:30 PM PDT / 12:30 PM EDT / 4:30 PM UTC), introduced in May 2020. It also holds topic suggestions -- the meeting owner (@redshiftzero or someone she deputizes) will prioritize these topics and select a facilitator for each meeting.
+
+## Suggested topics
+
+- Follow-up on code style discussion / standardization towards use of `black` etc.
+- Bionic / server OS discussion; strategy for updating dependencies
+- CSS and stylesheets in Qt applications -- maybe style as a retrospective, why do we get crashers?
+- Qubes security settings and customizations
+- Qubes provisioning story
+
+## Next meeting
+- Topic:
+- Facilitator:
+
+## Past meetings
