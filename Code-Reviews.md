@@ -2,10 +2,9 @@ Next code review meeting: 2019-06-06, [10:15 AM PDT / 5:15 PM UTC](https://www.t
 
 Join via Google Meet: https://meet.google.com/ekb-kkhf-mrk
 
-Next topic:
-- Understanding the SecureDrop localization process 
-
 Past topics:
+
+- Understanding the SecureDrop localization process 
 - Debian Packaging Guidelines - @kushaldas
 - From Vagrantfile to Molecule scenarios in the SecureDrop dev env -- @conorsch
 - [Python Client for SecureDrop](https://github.com/freedomofpress/sdclientapi) - @kushaldas
