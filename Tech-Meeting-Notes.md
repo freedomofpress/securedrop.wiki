@@ -1,5 +1,7 @@
 This page holds notes from our bi-weekly (every other week) tech meetings on Thursdays (9:30 PM PDT / 12:30 PM EDT / 4:30 PM UTC), introduced in May 2020. It also holds topic suggestions -- the meeting owner (@redshiftzero or someone she deputizes) will prioritize these topics and select a facilitator for each meeting.
 
+The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
+
 ## Suggested topics
 
 - Follow-up on code style discussion / standardization towards use of `black` etc.
