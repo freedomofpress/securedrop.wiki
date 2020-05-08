@@ -12,7 +12,7 @@ See the [release notes](https://securedrop.org/news/securedrop-122-released/) fo
 
 ### SecureDrop 1.3.0
 
-**Release:** TBD
+SecureDrop 1.3.0 is scheduled to be released on May 12, 2020. This release will include UI updates to the Source Interface, a new version of OSSEC, a kernel update, and many smaller changes and bugfixes. See our [pre-release announcement](https://securedrop.org/news/securedrop-130-pre-release-announcement/) for details.
 
 ## Next Generation SecureDrop: Prototyping
 
