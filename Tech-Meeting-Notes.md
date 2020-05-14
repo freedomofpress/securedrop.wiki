@@ -15,4 +15,4 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 - Facilitator:
 
 ## Past meetings
-- [[Tech Meeting Notes/2020-05-014]] - used for SecureDrop 1.3.0 Retrospective
+- [[Tech Meeting Notes/2020-05-14]] - used for SecureDrop 1.3.0 Retrospective
