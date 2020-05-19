@@ -6,13 +6,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 1.2.2 was released on March 16, 2020. This release contained dependency updates to address a security vulnerability in psutil (CVE-2019-18874) and fix a bug preventing updates to the Admin and Journalist Workstation virtualenv.
-
-See the [release notes](https://securedrop.org/news/securedrop-122-released/) for a summary, and the [changelog](https://github.com/freedomofpress/securedrop/blob/release/1.2.2/changelog.md) for a complete list of changes (including developer-focused and documentation changes).
-
-### SecureDrop 1.3.0
-
-SecureDrop 1.3.0 is scheduled to be released on May 12, 2020. This release will include UI updates to the Source Interface, a new version of OSSEC, a kernel update, and many smaller changes and bugfixes. See our [pre-release announcement](https://securedrop.org/news/securedrop-130-pre-release-announcement/) for details.
+SecureDrop 1.3.0 was released on May 13, 2020. This release included UI and behavior updates to the Source Interface, a new version of OSSEC, a kernel update, and many smaller changes and bugfixes. See our [release announcement](https://securedrop.org/news/securedrop-1_3_0-released/) for details.
 
 ## Next Generation SecureDrop: Prototyping
 
