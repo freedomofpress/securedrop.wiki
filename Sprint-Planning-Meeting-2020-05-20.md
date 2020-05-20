@@ -1,5 +1,5 @@
 ## Sprint Planning Meeting, SecureDrop, May 20, 2020
-###Sprint timeframe: Beginning of Day (PDT) 2020-05-20 to Beginning of Day (PDT) 2020-06-03
+### Sprint timeframe: Beginning of Day (PDT) 2020-05-20 to Beginning of Day (PDT) 2020-06-03
 
 #### 0) Retrospective
 
