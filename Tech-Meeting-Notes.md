@@ -11,7 +11,7 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 - Qubes provisioning story
 
 ## Next meeting
-- Topic:
+- Topic: Code Style Standardization
 - Facilitator:
 
 ## Past meetings
