@@ -16,3 +16,4 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 
 ## Past meetings
 - [[Tech Meeting Notes/2020-05-14]] - used for SecureDrop 1.3.0 Retrospective
+- [[Tech Meeting Notes/2020-05-28]] - used for code style standardization discussion
