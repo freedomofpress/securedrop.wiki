@@ -11,9 +11,9 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 - Qubes provisioning story
 
 ## Next meeting
-- Topic: Server OS migration due to Xenial end-of-life on April 30, 2021
-- Facilitator: Erik
+- Topic: TBD
 
 ## Past meetings
-- [[Tech Meeting Notes/2020-05-14]] - used for SecureDrop 1.3.0 Retrospective
-- [[Tech Meeting Notes/2020-05-28]] - used for code style standardization discussion
+- [[Tech Meeting Notes/2020-06-04]] - Ubuntu 16.04 -> 18.04/20.04 upgrade planning
+- [[Tech Meeting Notes/2020-05-28]] - code style standardization discussion
+- [[Tech Meeting Notes/2020-05-14]] - SecureDrop 1.3.0 Retrospective
