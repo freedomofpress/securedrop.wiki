@@ -67,7 +67,7 @@ LTS schedule for Ubuntu: https://ubuntu.com/about/release-cycle
 - Early notifications regarding v2/v3, potentially as part of 1.5.0
 - Let's do some data gathering re: current v3 adoption :)
 
-STILL TBD:
+**STILL TBD:**
 - An early release that deprecates v2, or remove v2 support + Ubuntu 16.04 support with the same release
 
 ## What are the specific experimental spikes we want to plan for the Ubuntu 20.04 upgrade?
