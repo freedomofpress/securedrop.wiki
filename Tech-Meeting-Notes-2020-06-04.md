@@ -50,18 +50,18 @@ LTS schedule for Ubuntu: https://ubuntu.com/about/release-cycle
 
 ## Do we want to enforce v3 migration as part of this upgrade?
 
-(Kev) Would increase complexity for admins -- will have to work with journalist teams/web teams
-(Conor) We can start advocating move to v3 independently
-(Kev) Are there security concerns re: v2?
-(Conor) Yes, but should do fresh write-up
-(Ro) We've made a little push there, but we don't really get a response
-(Conor) Crypto is much stronger - v2 uses crypto that is not state of the art both in terms of key length & primitives. One of the best changes we can make for source protection.
-(Ro) Perhaps v2 EOL could be 2-3 months later
-(Mickael) There are also implications for comms with existing sources. Note that with HTTPSE rulesets, onion address can be replaced transparently, which could reduce comms burden.
-(Conor) Important to get folks to do Tails upgrades for v3 migration
-(Kev) We could push for two major updates, end-of-life for v2 services(John) seconded, because v2+v3 QA was painful, and because as Conor pointed out v3 helps sources -- why wait a year?
-(Erik) In favor of early notification in JI, but a single release that deprecates v2 & Ubuntu 16.04
-(Ro) Could add notice to Tails graphical updater for deprecation warning
+- (Kev) Would increase complexity for admins -- will have to work with journalist teams/web teams
+- (Conor) We can start advocating move to v3 independently
+- (Kev) Are there security concerns re: v2?
+- (Conor) Yes, but should do fresh write-up
+- (Ro) We've made a little push there, but we don't really get a response
+- (Conor) Crypto is much stronger - v2 uses crypto that is not state of the art both in terms of key length & primitives. One of the best changes we can make for source protection.
+- (Ro) Perhaps v2 EOL could be 2-3 months later
+- (Mickael) There are also implications for comms with existing sources. Note that with HTTPSE rulesets, onion address can be replaced transparently, which could reduce comms burden.
+- (Conor) Important to get folks to do Tails upgrades for v3 migration
+- (Kev) We could push for two major updates, end-of-life for v2 services(John) seconded, because v2+v3 QA was painful, and because as Conor pointed out v3 helps sources -- why wait a year?
+- (Erik) In favor of early notification in JI, but a single release that deprecates v2 & Ubuntu 16.04
+- (Ro) Could add notice to Tails graphical updater for deprecation warning
 
 **CONSENSUS:**
 - Early notifications regarding v2/v3, potentially as part of 1.5.0
