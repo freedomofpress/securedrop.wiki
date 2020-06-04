@@ -91,13 +91,13 @@ LTS schedule for Ubuntu: https://ubuntu.com/about/release-cycle
 
 ## Anything we need to change about system config?
 
-(John) Switching to unattended upgrades?
-(Conor) Yes, this is a wonderful opportunity to do it -- support a spike around that. Helps us to get to a distro-standard way.
-(Kev) Need to ensure that nightly reboot doesn't step on unattended upgrades
-(Mickael) unattended upgrades support automatic rebooting https://help.ubuntu.com/community/AutomaticSecurityUpdates
-(Conor) Recommend that we eliminate universe channel, but upgrade everything that is allowed on the system. This would allow us to ditch the logic described in https://github.com/freedomofpress/securedrop/issues/3376
-(Mickael) Note that this will cause more packages to be upgraded -- not necessarily problem, but may increase the risk of breakage
-(Ro) I'd like to figure out what our long term path is for OSSEC
+- (John) Switching to unattended upgrades?
+- (Conor) Yes, this is a wonderful opportunity to do it -- support a spike around that. Helps us to get to a distro-standard way.
+- (Kev) Need to ensure that nightly reboot doesn't step on unattended upgrades
+- (Mickael) unattended upgrades support automatic rebooting https://help.ubuntu.com/community/AutomaticSecurityUpdates
+- (Conor) Recommend that we eliminate universe channel, but upgrade everything that is allowed on the system. This would allow us to ditch the logic described in https://github.com/freedomofpress/securedrop/issues/3376
+- (Mickael) Note that this will cause more packages to be upgraded -- not necessarily problem, but may increase the risk of breakage
+- (Ro) I'd like to figure out what our long term path is for OSSEC
 
 **CONSENSUS:**
 - Let's investigate improving channel logic (resolving #3376) / removing universe channel as part of Ubuntu 20.04 transition
