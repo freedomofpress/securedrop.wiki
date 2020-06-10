@@ -9,6 +9,7 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 - CSS and stylesheets in Qt applications -- maybe style as a retrospective, why do we get crashers?
 - Qubes security settings and customizations
 - Qubes provisioning story
+- SecureDrop Admin Story (Qubes vs. Tails vs. ???): Do we want to transition to Qubes for SecureDrop administration in the long run, stay on Tails, or do something different altogether?
 
 ## Next meeting
 - Topic: TBD
