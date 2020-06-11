@@ -1,3 +1,5 @@
+Participants (alphabetical): Allie, Conor, Erik, Jen, John, Kevin, Kushal (async), Ro
+
 # Topics and Call-outs
 
 - SecureDrop 1.4.0
