@@ -6,7 +6,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ## Most recent release
 
-SecureDrop 1.3.0 was released on May 13, 2020. This release included UI and behavior updates to the Source Interface, a new version of OSSEC, a kernel update, and many smaller changes and bugfixes. See our [release announcement](https://securedrop.org/news/securedrop-1_3_0-released/) for details.
+SecureDrop 1.4.0 was released on June 17, 2020. This release included: version update to Tor 0.4.3.5; improved validation of server configuration changes and detection of misconfigurations; update to the SecureDrop release signing key expiration date; and several additions to documentation. See the [release notes](https://securedrop.org/news/securedrop-1_4_0-released/0 for details.
 
 ## Next Generation SecureDrop: Prototyping
 
