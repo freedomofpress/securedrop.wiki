@@ -15,6 +15,7 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 - Facilitator: Rowen
 
 ## Past meetings
+- [[Tech Meeting Notes/2020-06-18]] - SecureDrop admin story - Tails vs. Qubes vs. ???
 - [[Tech Meeting Notes/2020-06-04]] - Ubuntu 16.04 -> 18.04/20.04 upgrade planning
 - [[Tech Meeting Notes/2020-05-28]] - code style standardization discussion
 - [[Tech Meeting Notes/2020-05-14]] - SecureDrop 1.3.0 Retrospective
