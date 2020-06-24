@@ -50,6 +50,7 @@ What could be improved:
 
 
 **Learning time debrief**
+
 Kuahal (Rust): 1 byte can cause too much trouble: instead of the righting the actual full sdstatus in rust, I spent a lot of time figuring out why the rust code was sending out DNS queries for .onion addresses over normal network.
 - socks5://127.0.0.1:9050 -- means DNS over normal system, and then use socks proxy
 - socks5h://127.0.0.1:9050 means DNS is also on the proxy
