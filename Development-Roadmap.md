@@ -28,7 +28,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 ### Q2 2020 - April to June
 
-- **Workstation:**
+- **SecureDrop Workstation:**
   - **Releases/Key Dates:**
     - **⋯** Opportunistic component releases
     - **✔** **(April 2020)** Pilot begins
@@ -51,7 +51,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - **✔** Design/research options for “Export to VM” workflow in the SecureDrop Client
     - **⋯** Design/research options for read/unread in the SecureDrop Client
     - **⋯** Research interviews with pilot participants
-- **Core:**
+- **SecureDrop Core:**
   - **Releases/Key Dates:**
     - **✔** **(May 13)** SecureDrop 1.3.0
     - **✔** **(June 17)** SecureDrop 1.4.0
@@ -86,7 +86,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Reproducible build spike to support improvements to build automation
     - Tipline integration (Signal) support
     - Exploration on redaction and sanitization workflows
-- **Core:**
+- **SecureDrop Core:**
   - **Releases/Key Dates:**
     - **(July 28)** SecureDrop1.5.0: 
     - **(August 25)** SecureDrop 1.6.0
