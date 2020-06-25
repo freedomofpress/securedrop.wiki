@@ -8,6 +8,10 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 SecureDrop 1.4.0 was released on June 17, 2020. This release included: version update to Tor 0.4.3.5; improved validation of server configuration changes and detection of misconfigurations; update to the SecureDrop release signing key expiration date; and several additions to documentation. See the [release notes](https://securedrop.org/news/securedrop-1_4_0-released/) for details.
 
+## SecureDrop Workstation
+
+A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information.
+
 ## Quarterly roadmap
 
 **⋯ = ongoing**\
