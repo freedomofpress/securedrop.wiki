@@ -8,26 +8,106 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 SecureDrop 1.4.0 was released on June 17, 2020. This release included: version update to Tor 0.4.3.5; improved validation of server configuration changes and detection of misconfigurations; update to the SecureDrop release signing key expiration date; and several additions to documentation. See the [release notes](https://securedrop.org/news/securedrop-1_4_0-released/) for details.
 
-## Next Generation SecureDrop: Prototyping
+## Quarterly roadmap
 
-In order to evolve the SecureDrop architecture, as time permits, we are exploring some prototyping projects. As the prototypes mature, we will bring them into mainline SecureDrop. Prototyping projects include:
+**⋯ = ongoing**\
+**✔ = completed**\
+**✘ = not completed**
 
-### SecureDrop Workstation
+Related upstream calendar: https://tails.boum.org/contribute/calendar/ 
 
-Workstation repository: https://github.com/freedomofpress/securedrop-workstation
+## Q2 2020 - April to June
 
-Journalist reading room GUI repository: https://github.com/freedomofpress/securedrop-client
+- **Workstation:**
+  - **Releases/Key Dates:**
+    - **⋯** Opportunistic component releases
+    - **✔** **(April 2020)** Pilot begins
+    - **✔** **(before June 30)** SecureDrop keyring update
+    - **✔** **(before May 26)** fedora-31 update
+  - **Development:**
+    - **✔** Support for RPC policy changes for copy/paste & logs export
+    - **✔** Misc. stability and performance improvements
+    - **⋯** Make preflight updater single-stage, improve UX
+    - **⋯** SecureDrop Client stability improvements around source deletion
+    - **⋯** Support multiple resolutions in the SecureDrop Client 
+  - **Developer-Focused Changes:**
+    - SecureDrop Client Functional testing improvements
+    - **✔** Add SecureDrop Client Integration testing to test styling throughout the client UI
+    - **✔** SecureDrop Client CSS refactoring
+    - **⋯** Add developer documentation around debugging and building Qt
+  - **Support/outreach:**
+    - **⋯** Support pilot participants
+  - **Research/prototyping:**
+    - **✔** Design/research options for “Export to VM” workflow in the SecureDrop Client
+    - **⋯** Design/research options for read/unread in the SecureDrop Client
+    - **⋯** Research interviews with pilot participants
+- **Core:**
+  - **Releases/Key Dates:**
+    - **✔** **(May 13)** SecureDrop 1.3.0
+    - **✔** **(June 17)** SecureDrop 1.4.0
+    - **✔** **(before June 30)** SecureDrop keyring update
+  - **Development:**
+  - - **✔** Small improvements to Source UI
+    - **✔** Security/maintenance focus
+  - **Support/outreach:**
+    - **✔** Promote HTTPSE Rulesets for opt-in pilot
+  - **Research/prototyping**
+    - **✔** Collaboration with Tor Project on Onion Names via HTTPSEverywhere
+    - First exploratory spikes for Ubuntu 18.04/20.04 upgrade
 
-Currently SecureDrop journalist users must use two devices, the Journalist Workstation and the Secure Viewing Station, and transfer documents between them manually via USB. This produces a very clunky and error-prone experience for journalists. The Secure Viewing Station is air-gapped and may not receive timely updates. Managing SecureDrop-specific configuration is difficult due to the amnesiac nature of Tails. 
+## Q3 2020 - July to September
 
-To address these concerns, this prototyping project is a dedicated Qubes-based SecureDrop workstation for journalists to use to decrypt, read, and work with SecureDrop documents. This workstation would consolidate the Journalist Workstation and Secure Viewing Station into one device, with Xen-based compartmentalization replacing the airgap. 
+- **SecureDrop Workstation:**
+  - **Releases/Key Dates**
+    - Opportunistic component releases
+    - **(~August)** Pilot ends
+  - **Development:**
+    - P1: Template consolidation
+    - P2: Read/unread support
+    - P3: Export to VMs
+    - Smaller opportunistic improvements
+  - **Developer-Focused Changes:**
+    - Build automation for workstation subprojects (reduce developer time consumed with preparing releases)
+    - Integration testing for workstation components
+  - **Support/outreach:**
+    - v2 Onion service deprecation announcement
+    - Decommission pilot users or support long-term production usage
+  - **Research/prototyping:**
+    - Reproducible build spike to support improvements to build automation
+    - Tipline integration (Signal) support
+    - Exploration on redaction and sanitization workflows
+- **Core:**
+  - **Releases/Key Dates:**
+    - **(July 28)** SecureDrop1.5.0: 
+    - **(August 25)** SecureDrop 1.6.0
+    - **(September 22)** SecureDrop 1.7.0
+  - **Development:**
+    - Deprecation warning for v2 onion services
+  - **Support/outreach:**
+    - Migration to v3 onion services (with HTTPS Everywhere?)
+  - **Research/prototyping:**
+    - Deeper investigation of first findings from Ubuntu 18.04/20.04 spikes
+    - Decision on HTTPSEverywhere pilot, SecureDrop.org integration
+    - Journalist API v2 improvements
+    - Source Interface user research: codename UX
 
-As of the beginning of 2019, the SecureDrop Workstation is in an alpha state, has [been audited by a third party firm with no major security issues found](https://securedrop.org/news/third-party-audit-integrated-securedrop-workstation-completed/), and we are proceeding with a beta release in early 2020.
+## Q4 2020 - October to December
 
-### Containerize SecureDrop
+- **Workstation**
+  - **Research/Prototyping:**
+    - Workstation i18n
+- **Core**: 
+  - **Releases/Key Dates**:
+    - **(November 3)** SecureDrop 1.8.0
+    - **(December 15)** SecureDrop 1.9.0 
+- **Research/Prototyping**
+  - Investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
+  - Investigate reproducible builds for core packages
 
-SecureDrop deployments currently require two physical servers: the application and monitoring servers, as well as a hardware firewall. While the application and monitoring servers receive automatic updates via apt, the hardware firewall does not. We will explore migrating SecureDrop to a container-based deployment. The long-term goal is to consolidate these three physical components into one physical machine and enable automatic updates across all these containers. 
+## Q1 2021
 
-### Alternatives to OSSEC for SecureDrop Logging
+- Tentative: Release SecureDrop 2.0.0 (Ubuntu 18/20.04 + v3 onion services only)
 
-SecureDrop currently uses OSSEC for alerts. We should determine if this is still the best tool for the task or if other alternatives, e.g. the Elasticsearch, Logstash, and Kibana (ELK) stack might be a better. The logging solution we choose should also work well in a context where a subset of alerts are sent to FPF for review.
+## Q2 2021
+
+- 2021-04-30 - Ubuntu 16.04 Xenial is end-of life
