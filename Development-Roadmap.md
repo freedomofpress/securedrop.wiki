@@ -3,24 +3,30 @@
 This document describes the current priorities for the SecureDrop project. If you have thoughts, you are welcome to [file an issue](https://github.com/freedomofpress/securedrop/issues/new) on GitHub or drop by our [Gitter chatroom](https://gitter.im/freedomofpress/securedrop) to talk with us. 
 
 Please note that this is a tentative roadmap. As releases approach, tickets will become more fine grained. Items may be added, removed or modified. The versioning here may also change - e.g. if bugfixes need to be pushed out, there may be some deviation from this roadmap. 
+## Current project status
 
-## Most recent release
+### Most recent release
 
 SecureDrop 1.4.0 was released on June 17, 2020. This release included: version update to Tor 0.4.3.5; improved validation of server configuration changes and detection of misconfigurations; update to the SecureDrop release signing key expiration date; and several additions to documentation. See the [release notes](https://securedrop.org/news/securedrop-1_4_0-released/) for details.
 
-## SecureDrop Workstation
+### SecureDrop Workstation Pilot
 
 A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information.
 
-## Quarterly roadmap
+## Roadmap
+
+### Legend
+
+**SecureDrop Core:** the SecureDrop server code, and any other code required to operate a traditional SecureDrop installation. See the [securedrop](https://github.com/freedomofpress/securedrop) repository for more information.  SecureDrop Core releases are coupled to the [Tails release calendar](https://tails.boum.org/contribute/calendar/) where possible.
+
+**SecureDrop Workstation:** an inte(grated workstation environment that can connect to a SecureDrop server. See the [securedrop-workstation](https://github.com/freedomofpress/securedrop-workstation) repository for more information.
 
 **⋯ = ongoing**\
 **✔ = completed**\
 **✘ = not completed**
 
-Related upstream calendar: https://tails.boum.org/contribute/calendar/ 
 
-## Q2 2020 - April to June
+### Q2 2020 - April to June
 
 - **Workstation:**
   - **Releases/Key Dates:**
@@ -59,7 +65,7 @@ Related upstream calendar: https://tails.boum.org/contribute/calendar/
     - **✔** Collaboration with Tor Project on Onion Names via HTTPSEverywhere
     - First exploratory spikes for Ubuntu 18.04/20.04 upgrade
 
-## Q3 2020 - July to September
+### Q3 2020 - July to September
 
 - **SecureDrop Workstation:**
   - **Releases/Key Dates**
@@ -95,7 +101,7 @@ Related upstream calendar: https://tails.boum.org/contribute/calendar/
     - Journalist API v2 improvements
     - Source Interface user research: codename UX
 
-## Q4 2020 - October to December
+### Q4 2020 - October to December
 
 - **Workstation**
   - **Research/Prototyping:**
@@ -108,10 +114,10 @@ Related upstream calendar: https://tails.boum.org/contribute/calendar/
   - Investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
   - Investigate reproducible builds for core packages
 
-## Q1 2021
+### Q1 2021
 
 - Tentative: Release SecureDrop 2.0.0 (Ubuntu 18/20.04 + v3 onion services only)
 
-## Q2 2021
+### Q2 2021
 
 - 2021-04-30 - Ubuntu 16.04 Xenial is end-of life
