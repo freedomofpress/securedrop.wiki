@@ -7,6 +7,8 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
+A bugfix release, SecureDrop 1.4.1, was released on June 25, 2020.This release included a fix for the `securedrop-admin` utility, to correctly validate the instance configuration when v3 onion services are disabled. See the [release notes](https://securedrop.org/news/securedrop-1_4_1-released/) for details.
+
 SecureDrop 1.4.0 was released on June 17, 2020. This release included: version update to Tor 0.4.3.5; improved validation of server configuration changes and detection of misconfigurations; update to the SecureDrop release signing key expiration date; and several additions to documentation. See the [release notes](https://securedrop.org/news/securedrop-1_4_0-released/) for details.
 
 ### SecureDrop Workstation Pilot
