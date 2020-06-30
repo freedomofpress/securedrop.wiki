@@ -1,3 +1,5 @@
+Participants (alphabetical): Allie, Conor, Erik, John, Kevin, Kushal, Mickael, Nina, Ro
+ 
 # Topics and Call-outs
 
 - Happy 9th birthday, SecureDrop! <3
