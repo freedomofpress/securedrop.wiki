@@ -42,7 +42,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Smaller opportunistic improvements
     - ✔ Support multiple resolutions in the SecureDrop Client
   - **Developer-Focused Changes:**
-    - ⋯ Add developer documentation around debugging and building Qt [ongoing, sliding into Q3]
+    - ⋯ Add developer documentation around debugging and building Qt
     - Build automation for workstation subprojects (reduce developer time consumed with preparing releases)
     - Integration testing for workstation components
   - **Support/outreach:**
