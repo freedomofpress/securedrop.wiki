@@ -26,6 +26,7 @@
   - **Releases/Key Dates:**
     - **✔** **(May 13)** SecureDrop 1.3.0
     - **✔** **(June 17)** SecureDrop 1.4.0
+    - **✔** **(June 25)** SecureDrop 1.4.1
     - **✔** **(before June 30)** SecureDrop keyring update
   - **Development:**
   - - **✔** Small improvements to Source UI
