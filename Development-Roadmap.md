@@ -27,45 +27,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 **✔ = completed**\
 **✘ = not completed**
 
-
-### Q2 2020 - April to June
-
-- **SecureDrop Workstation:**
-  - **Releases/Key Dates:**
-    - **⋯** Opportunistic component releases
-    - **✔** **(April 2020)** Pilot begins
-    - **✔** **(before June 30)** SecureDrop keyring update
-    - **✔** **(before May 26)** fedora-31 update
-  - **Development:**
-    - **✔** Support for RPC policy changes for copy/paste & logs export
-    - **✔** Misc. stability and performance improvements
-    - **⋯** Make preflight updater single-stage, improve UX
-    - **⋯** SecureDrop Client stability improvements around source deletion
-    - **⋯** Support multiple resolutions in the SecureDrop Client 
-  - **Developer-Focused Changes:**
-    - SecureDrop Client Functional testing improvements
-    - **✔** Add SecureDrop Client Integration testing to test styling throughout the client UI
-    - **✔** SecureDrop Client CSS refactoring
-    - **⋯** Add developer documentation around debugging and building Qt
-  - **Support/outreach:**
-    - **⋯** Support pilot participants
-  - **Research/prototyping:**
-    - **✔** Design/research options for “Export to VM” workflow in the SecureDrop Client
-    - **⋯** Design/research options for read/unread in the SecureDrop Client
-    - **⋯** Research interviews with pilot participants
-- **SecureDrop Core:**
-  - **Releases/Key Dates:**
-    - **✔** **(May 13)** SecureDrop 1.3.0
-    - **✔** **(June 17)** SecureDrop 1.4.0
-    - **✔** **(before June 30)** SecureDrop keyring update
-  - **Development:**
-  - - **✔** Small improvements to Source UI
-    - **✔** Security/maintenance focus
-  - **Support/outreach:**
-    - **✔** Promote HTTPSE Rulesets for opt-in pilot
-  - **Research/prototyping**
-    - **✔** Collaboration with Tor Project on Onion Names via HTTPSEverywhere
-    - First exploratory spikes for Ubuntu 18.04/20.04 upgrade
+[[Roadmap/Archive]]
 
 ### Q3 2020 - July to September
 
@@ -78,13 +40,16 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - P2: Read/unread support
     - P3: Export to VMs
     - Smaller opportunistic improvements
+    - ✔ Support multiple resolutions in the SecureDrop Client
   - **Developer-Focused Changes:**
+    - ⋯ Add developer documentation around debugging and building Qt [ongoing, sliding into Q3]
     - Build automation for workstation subprojects (reduce developer time consumed with preparing releases)
     - Integration testing for workstation components
   - **Support/outreach:**
     - v2 Onion service deprecation announcement
     - Decommission pilot users or support long-term production usage
   - **Research/prototyping:**
+    - ⋯ Design/research options for read/unread in the SecureDrop Client
     - Reproducible build spike to support improvements to build automation
     - Tipline integration (Signal) support
     - Exploration on redaction and sanitization workflows
