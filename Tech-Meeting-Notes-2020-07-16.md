@@ -87,3 +87,4 @@ Background:
 ### Next steps
 
 - Kushal will facilitate the next SecureDrop Tech meeting on how to move forward on creating reproducible builds for securedrop
+- Allie creates a facilitator guide: https://docs.google.com/document/d/1YcYbf0CKabryLDcuxmQCJcs4UI4MlCWgXXw_ZsiZoIs
