@@ -23,7 +23,7 @@ apt_repo_pubkey_files:
 
    a. install paxtest (available via apt) and run `paxtest blackhat`
       The desired results are:
-      - `strcpy` and `strcpy, PIE` should be `paxtest: paxtest: return address contains a NULL byte`
+      - `strcpy` and `strcpy, PIE` should be `paxtest: return address contains a NULL byte`
       - Randomization tests: bit guesses in the high 20s or higher (there may be one or two in the mid-20s, this is still okay).
       - Everything else: "Killed" 
 
