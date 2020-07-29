@@ -12,6 +12,8 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 
 ## Next meeting
 
+- [[Tech Meeting Notes/2020-07-30]] - Reproducible builds at SecureDrop
+
 ## Past meetings
 - [[Tech Meeting Notes/2020-07-07]] - SecureDrop Workstation template consolidation
 - [[Tech Meeting Notes/2020-06-18]] - SecureDrop admin story - Tails vs. Qubes vs. ???
