@@ -11,8 +11,6 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 - Qubes provisioning story
 
 ## Next meeting
-- SecureDrop Admin Story (Qubes vs. Tails vs. ???): Do we want to transition to Qubes for SecureDrop administration in the long run, stay on Tails, or do something different altogether?
-- Facilitator: Rowen
 
 ## Past meetings
 - [[Tech Meeting Notes/2020-07-07]] - SecureDrop Workstation template consolidation
