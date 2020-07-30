@@ -1,6 +1,9 @@
 Reproducible builds and SecureDrop
 ===================================
 
+Agenda
+-------
+
 Points to talk/demo at the beginning
 
 - What is reproducible builds?
