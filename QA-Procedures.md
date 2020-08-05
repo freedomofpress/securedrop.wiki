@@ -17,7 +17,14 @@ apt_repo_pubkey_files:
     - apt-test-signing-key.pub
 ```
 
-5. `./securedrop-admin setup, `then` ./securedrop-admin sdconfig`, then `./securedrop-admin install`
+5. To configure and install SecureDrop, run the following:
+```
+cd ~/Persistent/securedrop
+./securedrop-admin setup
+./securedrop-admin sdconfig
+./securedrop-admin install
+./securedrop-admin tailsconfig
+```
 
 6. Kernel Testing. On app server:
 
@@ -27,7 +34,7 @@ apt_repo_pubkey_files:
       - Randomization tests: bit guesses in the high 20s or higher (there may be one or two in the mid-20s, this is still okay).
       - Everything else: "Killed" 
 
-   b. `torify curl -L https://meltdown.ovh -o meltdown.sh` on the Admin workstation. Then `scp meltdown.sh app:~` so that you have the script on the app server. Make `meltdown.sh` executable, and run the script as sudo. Note: this should never be done on production hardware--this is for QA-only hardware. You should not see any tests that come back as `STATUS:VULNERABLE`. 
+   b. `curl -L https://meltdown.ovh -o meltdown.sh`. Then run `sudo bash meltdown.sh` so that you have the script on the app server. Note: this should never be done on production hardware--this is for QA-only hardware. You should not see any tests that come back as `STATUS:VULNERABLE`. 
 
 The NUC7i5BNH and NUC7i7DNHEs generate a false-positive on one particular test (Foreshadow L1TF). This has been noted by our Security Engineer. See https://github.com/freedomofpress/securedrop/issues/5040#issuecomment-559597643
       
@@ -39,13 +46,15 @@ The NUC7i5BNH and NUC7i7DNHEs generate a false-positive on one particular test (
 
 1. Take a backup of your existing SecureDrop installation using the `securedrop-admin backup` command. You will need enough free space on your Admin Workstation USB to complete this backup.
 
-2. Modify `/etc/apt/sources.list.d/apt_freedom_press.list` and `/etc/apt/security.list` on the Admin workstation to use the `apt-test.freedom.press` repo instead of the `apt.freedom.press` repo, ensures the `apt-test` public key is present, and update the apt cache.  
+2. On each of the application and monitor servers:
+   1. Modify `/etc/apt/sources.list.d/apt_freedom_press.list` and `/etc/apt/security.list` on the application and monitor servers to use the `apt-test.freedom.press` repo instead of the `apt.freedom.press` repo, ensure the `apt-test` public key is present, and update the apt cache.  
 
-**Note**: @conorsch has an ansible playbook that accomplishes steps two and three, which has been forked by various FPFers: https://gist.github.com/conorsch/e7556624df59b2a0f8b81f7c0c4f9b7d 
+   **Note**: @conorsch has an ansible playbook that accomplishes steps two and three, which has been forked by various FPFers:    
+  https://gist.github.com/conorsch/e7556624df59b2a0f8b81f7c0c4f9b7d 
 
-3. SSH to each server, and run `sudo cron-apt -i -s` to upgrade your instance. You may use `apt-cache policy <packagename>` on each server to check a given package's version.
+   2. `sudo cron-apt -i -s` to upgrade your instance. You may use `apt-cache policy <packagename>` on each server to check a given package's version.
 
-4. Complete steps 6 and 7 (kernel testing, QA Matrix and Github release ticket testing).
+3. Complete steps 6 and 7 (kernel testing, QA Matrix and Github release ticket testing).
 
 ### More tips
 - Save a folder in your Tails `Persistent` directory called something like `sdconf` that contains: `install_files/ansible_base/group_vars/all/site-specific`, your Submission Public Key, and your admin/journalist email public key, and copy those into place (the latter two just to the `ansible_base` directory) on a new QA run to avoid retyping everything during `sdconfig`.     
