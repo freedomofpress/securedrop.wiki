@@ -46,13 +46,13 @@ The NUC7i5BNH and NUC7i7DNHEs generate a false-positive on one particular test (
 
 1. Take a backup of your existing SecureDrop installation using the `securedrop-admin backup` command. You will need enough free space on your Admin Workstation USB to complete this backup.
 
-2. On each of the application and monitor servers:
-   1. Modify `/etc/apt/sources.list.d/apt_freedom_press.list` and `/etc/apt/security.list` on the application and monitor servers to use the `apt-test.freedom.press` repo instead of the `apt.freedom.press` repo, ensure the `apt-test` public key is present, and update the apt cache.  
+2. Connect to each of the application and monitor servers via SSH and follow these steps:
+   1. Modify `/etc/apt/sources.list.d/apt_freedom_press.list` and `/etc/apt/security.list` to use the `apt-test.freedom.press` repo instead of the `apt.freedom.press` repo, ensure the `apt-test` public key is present, and update the apt cache.  
 
-   **Note**: @conorsch has an ansible playbook that accomplishes steps two and three, which has been forked by various FPFers:    
+      **Note**: @conorsch has an ansible playbook that accomplishes steps two and three, which has been forked by various FPFers:    
   https://gist.github.com/conorsch/e7556624df59b2a0f8b81f7c0c4f9b7d 
 
-   2. `sudo cron-apt -i -s` to upgrade your instance. You may use `apt-cache policy <packagename>` on each server to check a given package's version.
+   2. Run `sudo cron-apt -i -s` to upgrade your instance. Your SSH session may freeze or drop, but you should be able to reconnect thanks to `tmux`. You may use `apt-cache policy <packagename>` to check a given package's version.
 
 3. Complete steps 6 and 7 (kernel testing, QA Matrix and Github release ticket testing).
 
