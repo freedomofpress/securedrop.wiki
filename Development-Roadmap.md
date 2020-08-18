@@ -54,8 +54,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **SecureDrop Core:**
   - **Releases/Key Dates:**
     - **(July 28)** SecureDrop 1.5.0
-    - **(August 25)** SecureDrop 1.6.0
-    - **(September 22)** SecureDrop 1.7.0
+    - **(September 22)** SecureDrop 1.6.0
   - **Development:**
     - Deprecation warning for v2 onion services
   - **Support/outreach:**
