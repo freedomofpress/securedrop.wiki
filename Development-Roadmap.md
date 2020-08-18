@@ -71,7 +71,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Research/Prototyping:**
     - Workstation i18n
     - Potentially SecureDrop Workstation Audit 2
-- **SecureDrop Core:**: 
+- **SecureDrop Core:**
   - **Releases/Key Dates**:
     - **(November 17 / TBD)** SecureDrop 1.7.0
   - **Research/Prototyping**
