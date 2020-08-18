@@ -37,7 +37,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - P1: Template consolidation
     - P2: Read/unread support
     - P3: Export to VMs
-    - Smaller opportunistic improvements
+    - Reply badges
     - ✔ Support multiple resolutions in the SecureDrop Client
   - **Developer-Focused Changes:**
     - ⋯ Add developer documentation around debugging and building Qt
