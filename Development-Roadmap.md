@@ -36,8 +36,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Development:**
     - P1: Template consolidation
     - P2: Read/unread support
-    - P3: Export to VMs
-    - Reply badges (attribution of journalist authors to each other)
+    - P3: Reply badges (attribution of journalist authors to each other)
     - ✔ Support multiple resolutions in the SecureDrop Client
   - **Developer-Focused Changes:**
     - ⋯ Add developer documentation around debugging and building Qt
@@ -71,6 +70,8 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Research/Prototyping:**
     - Workstation i18n
     - Potentially SecureDrop Workstation Audit 2
+  - **Development:**
+    - Export to VMs
 - **SecureDrop Core:**
   - **Releases/Key Dates**:
     - **(November 17 / TBD)** SecureDrop 1.7.0
