@@ -70,10 +70,10 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
     - Workstation i18n
+    - Potentially SecureDrop Workstation Audit 2
 - **SecureDrop Core:**: 
   - **Releases/Key Dates**:
-    - **(November 3)** SecureDrop 1.8.0
-    - **(December 15)** SecureDrop 1.9.0 
+    - **(November 17 / TBD)** SecureDrop 1.7.0
   - **Research/Prototyping**
     - Investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
     - Investigate reproducible builds for core packages
