@@ -67,10 +67,10 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
-    - Workstation i18n
+    - Workstation i18n [will likely move to Q1 2021]
     - Potentially SecureDrop Workstation Audit 2
   - **Development:**
-    - Export to VMs
+    - Export to VMs [will likely move to Q1 2021]
 - **SecureDrop Core:**
   - **Releases/Key Dates**:
     - **(October 6)** SecureDrop 1.6.0
