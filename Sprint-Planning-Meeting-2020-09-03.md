@@ -62,7 +62,7 @@ What's still a puzzle:
 - (mickael) large changes to workstation provisioning are very complex and hard to test, due to configuration managed by salt and also packages
 - Open Source projects work by pure luck and work of a few selected people. X)
 
-Learning time debrief
+**Learning time debrief**
 
 (Erik) Didn't really use LT for it, but made progress on Qt PR for securedrop-client and should have something up later today.
 
