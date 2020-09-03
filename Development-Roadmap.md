@@ -53,7 +53,6 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **SecureDrop Core:**
   - **Releases/Key Dates:**
     - **(July 28)** SecureDrop 1.5.0
-    - **(September 22)** SecureDrop 1.6.0
   - **Development:**
     - Deprecation warning for v2 onion services
   - **Support/outreach:**
@@ -74,7 +73,8 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Export to VMs
 - **SecureDrop Core:**
   - **Releases/Key Dates**:
-    - **(November 17 / TBD)** SecureDrop 1.7.0
+    - **(October 6)** SecureDrop 1.6.0
+    - **(TBD)** SecureDrop 1.7.0
   - **Research/Prototyping**
     - Investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
     - Investigate reproducible builds for core packages
