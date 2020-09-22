@@ -73,7 +73,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Export to VMs [will likely move to Q1 2021]
 - **SecureDrop Core:**
   - **Releases/Key Dates**:
-    - **(October 6)** SecureDrop 1.6.0
+    - **(October 7)** SecureDrop 1.6.0
     - **(TBD)** SecureDrop 1.7.0
   - **Research/Prototyping**
     - Investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
