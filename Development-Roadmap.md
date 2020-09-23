@@ -84,8 +84,8 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Support:**
     - Ramp up v3 migration & LTS messaging (Twitter, Support Portal)
   - **Research/Prototyping**
-    - Potentially investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
     - Investigate reproducible builds for core packages
+    - Begin research into paths off python-gnupg (consider AGE, x25519), opportunistic end-to-end encryption
 
 ### Q1 2021
 
