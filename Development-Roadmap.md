@@ -69,10 +69,10 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Research/Prototyping:**
     - SecureDrop Workstation Audit 2
   - **Development:**
-    - Highlight sources with unseen submissions in the SecureDrop Client (pending SecureDrop 1.6.0)
-    - Complete journalist badges
-    - Finalize template consolidation
-    - Build automation for SecureDrop Workstation release artifacts
+    - P1: Finalize template consolidation
+    - P2: Highlight sources with unseen submissions in the SecureDrop Client (pending SecureDrop 1.6.0)
+    - P3: Complete work on reply badges
+    - P4: Build automation for SecureDrop Workstation release artifacts
   - **Support:**
     - Onboard new pilot orgs
 - **SecureDrop Core:**
@@ -84,7 +84,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Support:**
     - Ramp up v3 migration & LTS messaging (Twitter, Support Portal)
   - **Research/Prototyping**
-    - Investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
+    - Potentially investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
     - Investigate reproducible builds for core packages
 
 ### Q1 2021
