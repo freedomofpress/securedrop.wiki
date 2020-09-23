@@ -67,22 +67,35 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
-    - Workstation i18n [will likely move to Q1 2021]
-    - Potentially SecureDrop Workstation Audit 2
+    - SecureDrop Workstation Audit 2
   - **Development:**
-    - Export to VMs [will likely move to Q1 2021]
+    - Build automation for SecureDrop Workstation release artifacts
 - **SecureDrop Core:**
   - **Releases/Key Dates**:
     - **(October 7)** SecureDrop 1.6.0
     - **(TBD)** SecureDrop 1.7.0
+  - **Development:**
+    - Dual support for Ubuntu 16.04 and Ubuntu 20.04
+  - **Support:**
+    - Ramp up v3 migration & LTS messaging (Twitter, Support Portal)
   - **Research/Prototyping**
     - Investigate the path off python-gnupg (consider AGE, x25519), opportunistic end-to-end
     - Investigate reproducible builds for core packages
 
 ### Q1 2021
 
-- Tentative: Release SecureDrop 2.0.0 (Ubuntu 18/20.04 + v3 onion services only)
+- **SecureDrop Workstation:**
+  - **Research/Prototyping:**
+    - Workstation i18n
+  - **Development:**
+    - Export to VMs
+- **SecureDrop Core:**
+  - **Development:**
+    - SecureDrop 1.8.0 or 1.9.0: Focal support, built-in end-of-life for Xenial support; disable v2 support for fresh installs or Focal installs
 
 ### Q2 2021
 
 - 2021-04-30 - Ubuntu 16.04 Xenial is end-of life
+- **SecureDrop Core:**
+  - **Development:**
+    - SecureDrop 2.0.0: Focal/v3-only
