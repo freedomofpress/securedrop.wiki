@@ -69,7 +69,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Research/Prototyping:**
     - SecureDrop Workstation Audit 2
   - **Development:**
-    - Highlight sources with unseen submissions in the SecureDrop Client (pending 1.6.0 release)
+    - Highlight sources with unseen submissions in the SecureDrop Client (pending SecureDrop 1.6.0)
     - Complete journalist badges
     - Finalize template consolidation
     - Build automation for SecureDrop Workstation release artifacts
