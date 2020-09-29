@@ -18,6 +18,7 @@ Friday updates are provided asynchronously.
 
 # September 2020
 
+- [[Standup Notes/2020-09-28]]
 - [[Standup Notes/2020-09-24]]
 - [[Standup Notes/2020-09-23]]
 - [[Standup Notes/2020-09-22]]
