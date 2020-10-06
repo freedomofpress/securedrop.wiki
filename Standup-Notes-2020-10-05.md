@@ -11,7 +11,8 @@ Participants (alphabetical): Allie, Conor, Erik, John, Kevin, Kushal, Mickael, R
 - Kev and Mickael to do some QA today (only application-level changes)
 - Ro/Erik to collab on docs change for 1.5.0 -> 1.6.0
 
-## Update requirements for proxy, client and sdk, new wheels needed (see https://github.com/freedomofpress/securedrop-proxy/pull/76 )
+## Update requirements for proxy, client and sdk, new wheels needed 
+See https://github.com/freedomofpress/securedrop-proxy/pull/76 )
 
 
 # Allie
