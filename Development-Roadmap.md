@@ -7,7 +7,8 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 1.5.0 was released on July 28, 2020. This release included a kernel update, deprecation warnings for v2 onion services, improved error-handling in the API, and a number of community contributions.
+SecureDrop 1.6.0 was released on October 7, 2020. This release included a Tor update, various bugfixes, improved error-handling, and a number of community contributions.
+
 
 ### SecureDrop Workstation Pilot
 
