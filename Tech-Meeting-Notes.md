@@ -15,6 +15,7 @@ The meeting is public at this URL: https://meet.google.com/ekb-kkhf-mrk
 TBD
 
 ## Past meetings
+- [[Tech Meeting Notes/2020-10-08]] - Preservation of UUIDs for deleted users; Focal kernels; smaller issues
 - [[Tech Meeting Notes/2020-09-24]] - UUIDs vs. IDs in SecureDrop
 - [[Tech Meeting Notes/2020-07-30]] - Reproducible builds at SecureDrop
 - [[Tech Meeting Notes/2020-07-07]] - SecureDrop Workstation template consolidation
