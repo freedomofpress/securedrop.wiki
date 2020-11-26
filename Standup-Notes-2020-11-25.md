@@ -5,7 +5,7 @@ Participants (alphabetical): Allie, Conor, Erik, John, Kevin, Kushal, Mickael, N
 ## SecureDrop Client / Qt issue
 (Allie) This is similar to issue we saw previously w/ widget creation in repolish event. We don't know root cause yet. The previous one would cause segfault; this one doesn't. Poking at debug logs. Seems like other versions of PyQt don't have this bug, specific to OS build of this package. 
 
-    - Investigating workaround vs. installing a different version. Want to avoid unverified wheels; may have to build our own wheel.
+- Investigating workaround vs. installing a different version. Want to avoid unverified wheels; may have to build our own wheel.
 
 
 (Kushal) I started poking at it as well. Note that https://github.com/freedomofpress/securedrop-client/issues/273 _no longer_ segfaults on Debian Buster. After fighting with Qt/PyQt, I'm at a step where we can set a breakpoint in any C++ part of the code. Rebuilding Debian Buster's Qt so we can install that & see the specific backtrace/error. Aiming to write a blog post describing this in more detail.
