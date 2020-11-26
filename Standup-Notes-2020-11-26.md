@@ -46,6 +46,7 @@ Participants (alphabetical): Kevin, Kushal, Mickael, Ro
 *Yesterday:*
  - Found root cause for https://github.com/freedomofpress/securedrop/issues/5642
  - Reviewed/merged https://github.com/freedomofpress/securedrop-client/pull/1165 (seen in client)
+
 *Today:*
  - Fix for https://github.com/freedomofpress/securedrop/issues/5642 (will open infra ticket)
 - Review https://github.com/freedomofpress/securedrop-client/pull/1191 (UI polish)
