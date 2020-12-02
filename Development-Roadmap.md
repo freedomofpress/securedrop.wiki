@@ -79,7 +79,6 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **SecureDrop Core:**
   - **Releases/Key Dates**:
     - **(October 7)** SecureDrop 1.6.0
-    - **(TBD)** SecureDrop 1.7.0
   - **Development:**
     - Dual support for Ubuntu 16.04 and Ubuntu 20.04
   - **Support:**
@@ -97,7 +96,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Export to VMs
 - **SecureDrop Core:**
   - **Development:**
-    - SecureDrop 1.8.0 or 1.9.0: Focal support, built-in end-of-life for Xenial support; disable v2 support for fresh installs or Focal installs
+    - SecureDrop 1.7.0 and/or 1.8.0: Focal support, built-in end-of-life for Xenial support; require v3 for fresh installs on Focal
 
 ### Q2 2021
 
