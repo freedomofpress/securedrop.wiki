@@ -94,6 +94,9 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Workstation i18n
   - **Development:**
     - Export to VMs
+    - Flexible grid system for the Client to allow for smaller window sizes and screen resolutions
+    - Filter by codename feature
+    - Synchronize users via `/users` endpoint to resolve attribution issues when relying on replies
 - **SecureDrop Core:**
   - **Development:**
     - SecureDrop 1.7.0 and/or 1.8.0: Focal support, built-in end-of-life for Xenial support; require v3 for fresh installs on Focal
