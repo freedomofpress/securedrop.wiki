@@ -78,6 +78,8 @@ Path; `install_files/ansible-base/roles/build-ossec-deb-pkg`
 
 ## Building securedrop-ossec-server and securedrop-ossec-agent
 
+Path: `install_files/ansible-base/roles/build-generic-pkg/tasks/main.yml`
+
 ```YAML
 - role: build-generic-pkg
   tags: securedrop-ossec-server
