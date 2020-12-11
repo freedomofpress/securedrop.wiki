@@ -42,3 +42,37 @@ Let us dig into the files in the scenario.
 <dt>push.sh</dt>
 <dd>To push the container image.</dd>
 <dl>
+
+
+## Building the main app-code package
+
+Path: `install_files/ansible-base/roles/build-securedrop-app-code-deb-pkg/`
+
+All steps are in the `tasks/main.yml`.
+
+## Building ossec-server and ossec-agent package
+
+Path; `install_files/ansible-base/roles/build-ossec-deb-pkg`
+
+- Using python requests package, it first downloads the ossec source tarball.
+- We use our own systemd service (two different files) for both server and agent on **Focal**. On **Xenial** we are still using the old [`sysv` script](https://github.com/freedomofpress/securedrop/blob/42c8eba442d436f7536e6bc71c8ed1d1ee99f7fd/install_files/ossec-agent/etc/init.d/ossec#L1).
+- Remember that the same role is being used to build both agent and server, configuration changes dynamically based on conditions.
+
+```YAML
+- name: Copy our systemd based service file for ossec-server
+  copy:
+    src: ossec.service
+    dest: "{{ ossec_build_dir }}/etc/systemd/system/ossec.service"
+  when:
+    - ansible_host.endswith("-sd-generic-ossec-server")
+    - ansible_distribution_release == "focal"
+
+- name: Copy our systemd based service file for ossec-agent
+  copy:
+    src: ossec-agent.service
+    dest: "{{ ossec_build_dir }}/etc/systemd/system/ossec.service"
+  when:
+    - ansible_host.endswith("-sd-generic-ossec-agent")
+    - ansible_distribution_release == "focal"
+```
+
