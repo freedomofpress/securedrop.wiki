@@ -76,3 +76,16 @@ Path; `install_files/ansible-base/roles/build-ossec-deb-pkg`
     - ansible_distribution_release == "focal"
 ```
 
+## Building securedrop-ossec-server and securedrop-ossec-agent
+
+```YAML
+- role: build-generic-pkg
+  tags: securedrop-ossec-server
+  package_name: securedrop-ossec-server
+  when: ansible_host.endswith("-sd-generic-ossec-server2") or ansible_host == "localhost"
+
+- role: build-generic-pkg
+  tags: securedrop-ossec-agent
+  package_name: securedrop-ossec-agent
+  when: ansible_host.endswith("-sd-generic-ossec-agent2") or ansible_host == "localhost"
+```
