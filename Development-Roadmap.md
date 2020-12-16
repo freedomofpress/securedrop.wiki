@@ -73,7 +73,6 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - P1: Finalize template consolidation
     - P2: Highlight sources with unseen submissions in the SecureDrop Client (pending SecureDrop 1.6.0)
     - P3: Complete work on reply badges
-    - P4: Build automation for SecureDrop Workstation release artifacts
   - **Support:**
     - Onboard new pilot orgs
 - **SecureDrop Core:**
@@ -91,19 +90,33 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
-    - Workstation i18n
+    - Additional research & prototyping re: export to VMs; begin researching user needs around redaction
+    - UX design exploration around consolidated update experience
   - **Development:**
-    - Export to VMs
-    - Flexible grid system for the Client to allow for smaller window sizes and screen resolutions
-    - Filter by codename feature
-    - Synchronize users via `/users` endpoint to resolve attribution issues when relying on replies
+    - P1: Synchronize users via `/users` endpoint to resolve attribution issues when relying on replies
+    - P2: Improvements to deletion UI in SecureDrop Client
+    - P3: Qubes 4.1 related improvements, e.g., RPC policy format
+    - P4: Build automation for SecureDrop Workstation release artifacts
+    - P5: Flexible grid system for the Client to allow for smaller window sizes and screen resolutions
 - **SecureDrop Core:**
   - **Development:**
-    - SecureDrop 1.7.0 and/or 1.8.0: Focal support, built-in end-of-life for Xenial support; require v3 for fresh installs on Focal
+    - Improvements to source account deletion UX in Journalist Interface
+    - 2021-01-26: SecureDrop 1.7.0: Org name support; improved v2/v3 warnings; switch to PNGs for Journalist Interface; expanded langauge support; misc. developer-focused changes
+    - 2021-02-23: SecureDrop 1.8.0: Focal support (and associated docs/migration tooling); built-in end-of-life for Xenial support; require v3 for fresh installs on Focal; expanded hardware support via new kernel
 
 ### Q2 2021
 
 - 2021-04-30 - Ubuntu 16.04 Xenial is end-of life
+- **SecureDrop Workstation:**
+  - **Research/Prototyping:**
+    - Workstation i18n
+  - **Development**
+    - Updater stability improvements
+    - Export to VM
+    - Filter by codename feature
 - **SecureDrop Core:**
   - **Development:**
-    - SecureDrop 2.0.0: Focal/v3-only
+    - SecureDrop 2.0.0: Focal/v3-only release
+    - Ramp up v3 migration & LTS messaging (Twitter, Support Portal)
+  - **Research/Prototyping:**
+    - Decide on future use of python-gnupg in SecureDrop / potential mid-term replacement
