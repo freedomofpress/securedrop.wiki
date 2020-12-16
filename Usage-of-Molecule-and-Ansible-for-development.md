@@ -116,3 +116,10 @@ This is being done via `fetch-tor-packages` scenario. The following things happe
 - Sync them back into host machine
 
 
+# Building Focal staging
+
+This scenario assumes that you already built the packages for the `Focal` and they are available in `./build/focal/` directory.
+
+As a first step, `create.yml` creates two vms based on the configuration from `molecule.yml` file.
+
+For the converge, we should look at `./install_files/ansible-base/securedrop-staging.yml` playbook.
