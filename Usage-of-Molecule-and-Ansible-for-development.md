@@ -91,3 +91,9 @@ Path: `install_files/ansible-base/roles/build-generic-pkg/tasks/main.yml`
   package_name: securedrop-ossec-agent
   when: ansible_host.endswith("-sd-generic-ossec-agent2") or ansible_host == "localhost"
 ```
+
+## Building of other 3 generic packages
+
+The same `build-generic-pkg` also builds next 3 packages, **securedrop-keyring**, **securedrop-grsec**, **securedrop-config**.
+
+
