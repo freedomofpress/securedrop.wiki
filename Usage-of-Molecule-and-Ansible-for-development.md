@@ -97,3 +97,13 @@ Path: `install_files/ansible-base/roles/build-generic-pkg/tasks/main.yml`
 The same `build-generic-pkg` also builds next 3 packages, **securedrop-keyring**, **securedrop-grsec**, **securedrop-config**.
 
 
+## Copying the packages into tester container for verification
+
+As part of the task: `Give dpkg verify container access to debs` we copy over the fresh debian packages into the tester container. This is in the `playbook.yml` file.
+
+## Actual verification of the packages
+
+This is defined in the `verifier` section of the `molecule.yml` file. The **testinfra** runs `../builder-xenial/tests/` tests for the same.
+
+
+
