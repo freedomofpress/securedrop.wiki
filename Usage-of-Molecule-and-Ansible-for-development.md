@@ -106,4 +106,13 @@ As part of the task: `Give dpkg verify container access to debs` we copy over th
 This is defined in the `verifier` section of the `molecule.yml` file. The **testinfra** runs `../builder-xenial/tests/` tests for the same.
 
 
+# Fetching latest Tor packages
+
+This is being done via `fetch-tor-packages` scenario. The following things happen in this:
+
+- 2 containers started for `Xenial` and `Focal` (molecule/fetch-tor-packages/molecule.yml)
+- Then the `playbook.yml` sets up Tor Apt repository
+- Download the Tor debs via `apt-get download` command
+- Sync them back into host machine
+
 
