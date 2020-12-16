@@ -93,7 +93,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Additional research & prototyping re: export to VMs; begin researching user needs around redaction
     - UX design exploration around consolidated update experience
   - **Development:**
-    - P1: Synchronize users via `/users` endpoint to resolve attribution issues when relying on replies
+    - P1: [Depending on implementation] Synchronize users via `/users` endpoint to resolve attribution issues when relying on replies
     - P2: Improvements to deletion UI in SecureDrop Client
     - P3: Qubes 4.1 related improvements, e.g., RPC policy format
     - P4: Build automation for SecureDrop Workstation release artifacts
