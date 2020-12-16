@@ -97,7 +97,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - P2: Improvements to deletion UI in SecureDrop Client
     - P3: Qubes 4.1 related improvements, e.g., RPC policy format
     - P4: Build automation for SecureDrop Workstation release artifacts
-    - P5: Flexible grid system for the Client to allow for smaller window sizes and screen resolutions
+    - P5: Iterative towards flexible grid system for the Client to allow for smaller window sizes and screen resolutions
 - **SecureDrop Core:**
   - **Development:**
     - Improvements to source account deletion UX in Journalist Interface
