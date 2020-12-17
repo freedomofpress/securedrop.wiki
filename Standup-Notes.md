@@ -18,6 +18,7 @@ Friday updates are provided asynchronously.
 
 
 # December 2020
+- [[Standup Notes/2020-12-16]]
 - [[Standup Notes/2020-12-15]]
 - [[Standup Notes/2020-12-14]]
 - [[Standup Notes/2020-12-10]]
