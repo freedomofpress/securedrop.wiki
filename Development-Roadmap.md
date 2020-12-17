@@ -95,9 +95,8 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Development:**
     - P1: [Depending on implementation] Synchronize users via `/users` endpoint to resolve attribution issues when relying on replies
     - P2: Improvements to deletion UI in SecureDrop Client
-    - P3: Qubes 4.1 related improvements, e.g., RPC policy format
-    - P4: Build automation for SecureDrop Workstation release artifacts
-    - P5: Iterative towards flexible grid system for the Client to allow for smaller window sizes and screen resolutions
+    - P3: Build automation for SecureDrop Workstation release artifacts
+    - P4: Iterative towards flexible grid system for the Client to allow for smaller window sizes and screen resolutions
 - **SecureDrop Core:**
   - **Development:**
     - Improvements to source account deletion UX in Journalist Interface
@@ -110,6 +109,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
     - Workstation i18n
+    - Qubes 4.1 compatibility/support
   - **Development**
     - Updater stability improvements
     - Export to VM
