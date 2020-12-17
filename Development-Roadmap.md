@@ -92,6 +92,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Research/Prototyping:**
     - Additional research & prototyping re: export to VMs; begin researching user needs around redaction
     - UX design exploration around consolidated update experience
+    - Investigate static code analysis tools
   - **Development:**
     - P1: [Depending on implementation] Synchronize users via `/users` endpoint to resolve attribution issues when relying on replies
     - P2: Improvements to deletion UI in SecureDrop Client
