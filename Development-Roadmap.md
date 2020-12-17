@@ -100,6 +100,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - P4: Iterative towards flexible grid system for the Client to allow for smaller window sizes and screen resolutions
 - **SecureDrop Core:**
   - **Development:**
+    - Migration plan/docs for Focal upgrade (may require code changes)
     - Improvements to source account deletion UX in Journalist Interface
     - 2021-01-26: SecureDrop 1.7.0: Org name support; improved v2/v3 warnings; switch to PNGs for Journalist Interface; expanded langauge support; misc. developer-focused changes
     - 2021-02-23: SecureDrop 1.8.0: Focal support (and associated docs/migration tooling); built-in end-of-life for Xenial support; require v3 for fresh installs on Focal; expanded hardware support via new kernel
