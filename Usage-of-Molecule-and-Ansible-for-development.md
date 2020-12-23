@@ -123,3 +123,8 @@ This scenario assumes that you already built the packages for the `Focal` and th
 As a first step, `create.yml` creates two vms based on the configuration from `molecule.yml` file.
 
 For the converge, we should look at `./install_files/ansible-base/securedrop-staging.yml` playbook.
+
+# Server provisioning
+
+When running against a staging or production host, the following playbooks will be applied to the host (generated with ansible-playbook-grapher)
+[[images/securedrop-prod.svg]]
