@@ -36,3 +36,62 @@
   - **Research/prototyping**
     - **✔** Collaboration with Tor Project on Onion Names via HTTPSEverywhere
     - **✔** First exploratory spikes for Ubuntu 18.04/20.04 upgrade
+
+
+### Q3 2020 - July to September
+
+- **SecureDrop Workstation:**
+  - **Releases/Key Dates**
+    - **✔** Opportunistic component releases
+    - **✗** **(~August)** Pilot ends [extended into 2021 w/ additional participants]
+  - **Development:**
+    - **✗** P1: Template consolidation [sliding into Q4] 
+    - **✗** P2: Read/unread support  [sliding into Q4]
+    - **✗** P3: Reply badges (attribution of journalist authors to each other)  [sliding into Q4]
+    - **✔** Support multiple resolutions in the SecureDrop Client
+  - **Developer-Focused Changes:**
+    - **✗** Add developer documentation around debugging and building Qt [small, ongoing progress]
+    - **✗** Build automation for workstation subprojects (reduce developer time consumed with preparing releases) [small, ongoing progress]
+    - **✗** Integration testing for workstation components [deferred for now]
+  - **Support/outreach:**
+    - **✔** v2 Onion service deprecation announcement
+    - **✗** Decommission pilot users or support long-term production usage [extended pilot w/ additional participants]
+  - **Research/prototyping:**
+    - **✔** Design/research options for read/unread in the SecureDrop Client
+    - **✔** Reproducible build spike to support improvements to build automation
+    - **✗** Tipline integration (Signal) support
+    - **✗** Exploration on redaction and sanitization workflows
+- **SecureDrop Core:**
+  - **Releases/Key Dates:**
+    - **✔** **(July 28)** SecureDrop 1.5.0
+  - **Development:**
+    - **✔** Deprecation warning for v2 onion services
+  - **Support/outreach:**
+    - **✔** Migration to v3 onion services (with HTTPS Everywhere?) [ongoing]
+  - **Research/prototyping:**
+    - **✔** Deeper investigation of first findings from Ubuntu 18.04/20.04 spikes
+    - **✗** Decision on HTTPSEverywhere pilot, SecureDrop.org integration [sliding into Q4]
+    - **✗** Journalist API v2 improvements [deferred for now]
+    - **✗** Source Interface user research: codename UX [deferred for now]
+
+### Q4 2020 - October to December
+
+- **SecureDrop Workstation:**
+  - **Research/Prototyping:**
+    - **✔** SecureDrop Workstation Audit 2
+  - **Development:**
+    - **✔** P1: Finalize template consolidation
+    - **✔** P2: Highlight sources with unseen submissions in the SecureDrop Client (pending SecureDrop 1.6.0)
+    - **✔** P3: Complete work on reply badges
+  - **Support:**
+    - **✗** Onboard new pilot orgs [ongoing but no new participants on-boarded yet]
+- **SecureDrop Core:**
+  - **Releases/Key Dates**:
+    - **✔** (October 7)** SecureDrop 1.6.0
+  - **Development:**
+    - **✗** Dual support for Ubuntu 16.04 and Ubuntu 20.04 [a lot of progress, but completion still pending in Q1 2021]
+  - **Support:**
+    - **✗**  Ramp up v3 migration & LTS messaging (Twitter, Support Portal) [deferred to Q1 2021]
+  - **Research/Prototyping**
+    - **✔** Investigate reproducible builds for core packages
+    - **✔** Begin research into paths off python-gnupg (consider AGE, x25519), opportunistic end-to-end encryption
