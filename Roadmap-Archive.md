@@ -87,7 +87,7 @@
     - **✗** Onboard new pilot orgs [ongoing but no new participants on-boarded yet]
 - **SecureDrop Core:**
   - **Releases/Key Dates**:
-    - **✔** (October 7)** SecureDrop 1.6.0
+    - **✔** **(October 7)** SecureDrop 1.6.0
   - **Development:**
     - **✗** Dual support for Ubuntu 16.04 and Ubuntu 20.04 [a lot of progress, but completion still pending in Q1 2021]
   - **Support:**
