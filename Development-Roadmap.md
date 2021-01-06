@@ -58,6 +58,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Updater stability improvements
     - Export to VM
     - Filter by codename feature
+    - Continued improvements to database integrity
 - **SecureDrop Core:**
   - **Development:**
     - SecureDrop 2.0.0: Focal/v3-only release
