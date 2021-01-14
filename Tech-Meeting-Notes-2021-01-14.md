@@ -66,12 +66,12 @@ John: Also formatting for specific string types, like timestamps, or filesizes. 
 Erik: Let's clean up the docs. As written they're potentially confusing both to maintainers and contributors. 
     
 Conor: Please dump any high quality resources that you find re: i18n vs. l10n
-    - https://www.w3.org/International/questions/qa-i18n
-    - https://wiki.localizationlab.org/index.php/Developer_Resources
+* https://www.w3.org/International/questions/qa-i18n
+* https://wiki.localizationlab.org/index.php/Developer_Resources
 
 Erik: How useful are the translation "checks" in weblate?
 
-John: Useful! It can detect situations like untranslated interpolated variables. We've seen those be flaky, in fact the problem went away but it's back now, I'll look into it. Despite the false alarms, they're pretty handy to have, because the brace check will prevent someone from translating the variable name (a translator for Yoruba, for example, made this mistake). 
+John: Useful! It can detect situations like translated interpolated variables. We've seen those checks be flaky, in fact the problem went away but it's back now, I'll look into it. Despite the false alarms, they're pretty handy to have, because the brace check will prevent someone from translating the variable name (which has happened). 
 
 Erik: Here's an example: `HOTP secrets are 40 characters long - you have entered {num}.` The variable name "num" should _not_ be translated! Weblate can detect that now, which is handy. 
     
