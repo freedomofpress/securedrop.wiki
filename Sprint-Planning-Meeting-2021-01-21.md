@@ -1,4 +1,4 @@
-##Sprint Check-In, SecureDrop, 2021-01-202
+## Sprint Check-In, SecureDrop, 2021-01-202
 ### Sprint timeframe: Beginning of Day (PST) 2021-01-21 to Beginning of Day (PST) 2021-02-03
 
 #### 0) 1.7.0 check-in
