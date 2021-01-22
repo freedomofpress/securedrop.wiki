@@ -34,9 +34,9 @@ cd ~/Persistent/securedrop
       - Randomization tests: bit guesses in the high 20s or higher (there may be one or two in the mid-20s, this is still okay).
       - Everything else: "Killed" 
 
-   b. `curl -L https://meltdown.ovh -o meltdown.sh`. Then run `sudo bash meltdown.sh` so that you have the script on the app server. Note: this should never be done on production hardware--this is for QA-only hardware. You should not see any tests that come back as `STATUS:VULNERABLE`. 
+   b. `curl -L https://meltdown.ovh -o meltdown.sh` to make sure you have the latest meltdown script. Then run `sudo bash meltdown.sh` so that you have the script on the app server. Note: this should never be done on production hardware--this is for QA-only hardware. You should not see any tests that come back as `STATUS:VULNERABLE`. 
 
-The NUC7i5BNH and NUC7i7DNHEs generate a false-positive on one particular test (Foreshadow L1TF). This has been noted by our Security Engineer. See https://github.com/freedomofpress/securedrop/issues/5040#issuecomment-559597643
+**ATTENTION:** The NUC7i5BNH and NUC7i7DNHEs generate a false-positive on one particular test (Foreshadow L1TF). This has been noted by our Security Engineer. See https://github.com/freedomofpress/securedrop/issues/5040#issuecomment-559597643. You can install bintools
       
 **Note**: you will generate OSSEC alerts about grsec when you run these two tests--this is normal/expected. 
       
