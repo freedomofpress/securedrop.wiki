@@ -36,9 +36,9 @@ cd ~/Persistent/securedrop
 
    b. `curl -L https://meltdown.ovh -o meltdown.sh` to make sure you have the latest meltdown script. Then run `sudo bash meltdown.sh` so that you have the script on the app server. Note: this should never be done on production hardware--this is for QA-only hardware. You should not see any tests that come back as `STATUS:VULNERABLE`. 
 
-**ATTENTION:** The NUC7i5BNH and NUC7i7DNHEs generate a false-positive on one particular test (Foreshadow L1TF). This has been noted by our Security Engineer. See https://github.com/freedomofpress/securedrop/issues/5040#issuecomment-559597643.
+   **ATTENTION:** The NUC7i5BNH and NUC7i7DNHEs generate a false-positive on one particular test (Foreshadow L1TF). This has been noted by our Security Engineer. See https://github.com/freedomofpress/securedrop/issues/5040#issuecomment-559597643.
       
-**Note**: you will generate OSSEC alerts about grsec when you run these two tests--this is normal/expected. 
+   **Note**: you will generate OSSEC alerts about grsec when you run these two tests--this is normal/expected. 
       
 7. Follow the QA matrix and the Github release ticket for further tests (end-to-end, acceptance tests, release-specific tests, etc).
 
