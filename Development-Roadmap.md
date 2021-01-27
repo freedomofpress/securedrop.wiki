@@ -7,8 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 1.6.0 was released on October 7, 2020. This release included a Tor update, various bugfixes, improved error-handling, and a number of community contributions.
-
+SecureDrop 1.7.0 was released on January 26, 2021. This release allows you to configure your organization's name. It also includes support for Simplified Chinese, a Tor version update, and several bugfixes.
 
 ### SecureDrop Workstation Pilot
 
