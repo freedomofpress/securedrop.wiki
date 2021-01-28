@@ -9,6 +9,8 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 SecureDrop 1.7.1 was released on January 27, 2021. This is a bugfix release, resolving an issue affecting availability of Source and Journalist Interfaces for a subset of instances.
 
+Prior to that, SecureDrop 1.7.0 was released on January 26, 2021. This release allows you to configure your organization's name. It also includes support for Simplified Chinese, a Tor version update, and several bugfixes.
+
 ### SecureDrop Workstation Pilot
 
 A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information.
