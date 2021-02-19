@@ -1,7 +1,7 @@
-###Sprint Check-In, SecureDrop, 2021-02-18
+### Sprint Check-In, SecureDrop, 2021-02-18
 #### Sprint timeframe: Beginning of Day (PST) 2021-02-18 to Beginning of Day (PST) 2021-03-03
 
-1) Sprint review
+##### 1) Sprint review
 
 What we said:
 
@@ -23,7 +23,7 @@ Goal largely met: test plans & one additional improvement pending
 
 Goal largely met: PR close to merge
 
-2) Timeline review
+##### 2) Timeline review
 
 ```
 2021-02-18 to 2021-02-19: PTO: Conor
@@ -45,13 +45,13 @@ PTO:
 - Kev - week of March 16 - 1-2 days
 - Mickael - 1 day week of March 8
 
-3) Priorities for the next two weeks
+##### 3) Priorities for the next two weeks
 
 - Land pending PRs milestoned to SecureDrop 1.8.0 and begin QA
    - Pending PRs: https://github.com/freedomofpress/securedrop/pulls?q=is%3Aopen+is%3Apr+milestone%3A1.8.0
 - Release SecureDrop Workstation components with significant unreleased changes
 - Finalize UX specification for SecureDrop Client implementation of Safe Deletion
 
-4) Reviewing tasks and team allocations
+##### 4) Reviewing tasks and team allocations
 
 https://docs.google.com/spreadsheets/d/11pNWIM9QWPS2WvyVVYoh_duUiN4JdPxj2DidvPcHIzU/edit#gid=0
