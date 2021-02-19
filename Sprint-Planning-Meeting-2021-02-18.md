@@ -5,7 +5,7 @@
 
 What we said:
 
-- Complete support for Ubuntu 20.04 with the goal of focusing fully on QA in the subsequent sprint.
+**Complete support for Ubuntu 20.04 with the goal of focusing fully on QA in the subsequent sprint.**
 
 Goal largely met:
 -  Two Focal PRs pending:
@@ -15,11 +15,11 @@ Goal largely met:
 - Additional configuration cleanup pending
 
 
-- Finalize high priority SecureDrop Workstation improvements
+**Finalize high priority SecureDrop Workstation improvements**
 
 Goal largely met: test plans & one additional improvement pending
 
-- Stretch goal: Deliver first iteration of Safe Deletion functionality, pending UX discussions
+**Stretch goal: Deliver first iteration of Safe Deletion functionality, pending UX discussions**
 
 Goal largely met: PR close to merge
 
