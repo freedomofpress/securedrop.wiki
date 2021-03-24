@@ -37,7 +37,6 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Development:**
     - P1: Reliably synchronize user database in anticipation of features that require attribution (e.g., seen at message level)
     - P2: Improvements to deletion UI in SecureDrop Client
-    - P3: Build automation for SecureDrop Workstation release artifacts
     - P4: Iterative towards flexible grid system for the Client to allow for smaller window sizes and screen resolutions
 - **SecureDrop Core:**
   - **Development:**
@@ -53,15 +52,23 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
     - Workstation i18n
-    - Qubes 4.1 compatibility/support
+    - User research (redaction tooling, journalist workflows, other)
   - **Development**
     - Updater stability improvements
     - Export to VM
-    - Filter by codename feature
     - Continued improvements to database integrity
+    - Build automation for SecureDrop Workstation release artifacts
 - **SecureDrop Core:**
   - **Development:**
     - SecureDrop 2.0.0: Focal/v3-only release
     - Ramp up v3 migration & LTS messaging (Twitter, Support Portal)
   - **Research/Prototyping:**
-    - Decide on future use of python-gnupg in SecureDrop / potential mid-term replacement
+    - Decide on future approach to file/message encryption (including python-gnupg in securedrop / potential mid-term replacement)
+    - Reproducible builds for securedrop-app-code
+    - Investigate full-disk encryption options
+
+### Q3 2021
+- **SecureDrop Workstation:**
+  - **Research/Prototyping:**
+    - Filter by codename feature
+    - Qubes 4.1 compatibility/support
