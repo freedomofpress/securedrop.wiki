@@ -47,7 +47,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 ### Q2 2021
 
-- 2021-04-20 - Potential SecureDrop 1.9.0 release date
+- 2021-04-13 - Potential SecureDrop 1.8.0 release date
 - 2021-04-30 - Ubuntu 16.04 Xenial is end-of life
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
