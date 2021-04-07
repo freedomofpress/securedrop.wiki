@@ -56,3 +56,12 @@ We decided to use the above mentioned `decoder` along with a group of rules. Her
 </group>
 
 ```
+
+## Verify the configuration change
+
+On the monitor server you can use the following command as `root` to verify the changes.
+
+```
+/var/ossec/bin/ossec-analysisd -t
+```
+
