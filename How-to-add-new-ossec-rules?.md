@@ -65,3 +65,8 @@ On the monitor server you can use the following command as `root` to verify the 
 /var/ossec/bin/ossec-analysisd -t
 ```
 
+## Adding an automated test for staging
+
+You can then add a test for the `molecule/testinfra/mon/test_ossec_ruleset.py` file. Here the test loops over different log lines mentioned
+in `log_events_without_ossec_alerts` variable in `molecule/testinfra/vars/staging.yml`, and makes sure that the `rule_id` and `level` matches. 
+
