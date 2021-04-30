@@ -116,8 +116,11 @@ Thank you to @rmol.
   ```
   ./securedrop-admin install
   ```
+  Once the `install` command completes successfully, your upgrade process is complete.
+  
+  We still recommend reinstalling from scratch using our official documentation when it is possible to obtain physical access to your servers.   
 
-To test upgraded systems from your Admin Workstation Terminal
+  **To test upgraded systems from your Admin Workstation Terminal**:
 
   ```
   git checkout develop
