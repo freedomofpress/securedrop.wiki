@@ -9,7 +9,7 @@ These steps are meant for experienced administrators only.
 Thank you to @rmol.
 
 ## Prerequisites
-- Admin Workstation is on Tails 4.18 and latest SecureDrop app code (as of 2021/04/30, SecureDrop 1.8.1)
+- Admin Workstation is on latest Tails and latest SecureDrop app code (as of 2021/04/30, Tails 4.18 and SecureDrop 1.8.1)
 - SecureDrop servers are on latest SecureDrop app code  
 - SSH access to the servers is working (test with `ssh app hostname` and `ssh mon hostname`)
 
