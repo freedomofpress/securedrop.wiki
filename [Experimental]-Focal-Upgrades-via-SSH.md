@@ -65,14 +65,16 @@ Thank you to @rmol.
 
 - Install Focal-specific packages on the Application Server:
   ```
-  apt install -y --allow-downgrades ossec-agent=3.6.0+focal securedrop-app-code=1.8.1+focal securedrop-config=0.1.4+1.8.1+focal  \
-  securedrop-keyring=0.1.4+1.8.1+focal securedrop-ossec-agent=3.6.0+1.8.1+focal tor=0.4.5.7-1~focal+1
+  apt install -y --allow-downgrades ossec-agent=3.6.0+focal securedrop-app-code=1.8.1+focal \ 
+  securedrop-config=0.1.4+1.8.1+focal securedrop-keyring=0.1.4+1.8.1+focal  \
+  securedrop-ossec-agent=3.6.0+1.8.1+focal tor=0.4.5.7-1~focal+1
   ```
   The Tor restart will mean you need to disconnect and reconnect your SSH session when the terminal appears unresponsive.
 
 - Install Focal-specific packages on the Monitor server:
   ```
-  apt install -y --allow-downgrades ossec-server=3.6.0+focal securedrop-config=0.1.4+1.8.1+focal securedrop-keyring=0.1.4+1.8.1+focal \
+  apt install -y --allow-downgrades ossec-server=3.6.0+focal \ 
+  securedrop-config=0.1.4+1.8.1+focal securedrop-keyring=0.1.4+1.8.1+focal \
   securedrop-ossec-server=3.6.0+1.8.1+focal tor=0.4.5.7-1~focal+1
   ```
 
