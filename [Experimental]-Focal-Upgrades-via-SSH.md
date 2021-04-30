@@ -1,4 +1,4 @@
-# [Experimental] In-place upgrade to Ubuntu 20.04 via ssh
+# In-place upgrade to Ubuntu 20.04 via ssh
 
 ## Disclaimer
 These are not officially-recommended steps. These steps are error-prone and could lead to breakage if performed incorrectly. Please double-check all commands carefully. We strongly recommend you follow our [official upgrade guide](https://docs.securedrop.org/en/latest/upgrade/focal_migration.html) instead. Please contact us before attempting these steps to discuss your migration scenario. If you do not contact us first, we may not be able to provide you with assistance.  
