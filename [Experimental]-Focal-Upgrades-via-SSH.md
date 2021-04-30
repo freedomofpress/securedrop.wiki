@@ -3,7 +3,7 @@
 ## Disclaimer
 These are not officially-recommended steps. These steps are error-prone and could lead to breakage if performed incorrectly. Please double-check all commands carefully. We strongly recommend you follow our [official upgrade guide](https://docs.securedrop.org/en/latest/upgrade/focal_migration.html) instead. Please contact us before attempting these steps to discuss your migration scenario. If you do not contact us first, we may not be able to provide you with assistance.  
 
-These steps are meant for experienced administrators only.
+These steps are meant for experienced administrators only. We still recommend reinstalling from a clean version of Ubuntu 20.04 once physical access to your servers is possible again, to ensure your system is in a clean state. 
 
 ## Acknowledgments
 Thank you to @rmol.
@@ -118,7 +118,7 @@ Thank you to @rmol.
   ```
   Once the `install` command completes successfully, your upgrade process is complete.
   
-  We still recommend reinstalling from scratch using our official documentation when it is possible to obtain physical access to your servers.   
+  We still recommend reinstalling cleanly on Ubuntu 20.04 when it is possible to obtain physical access to your servers.   
 
   **To test upgraded systems from your Admin Workstation Terminal**:
 
@@ -130,9 +130,10 @@ Thank you to @rmol.
    ./securedrop-admin setup -t
   USE_FOCAL=1 ./securedrop-admin --force verify
   ```
- Our test suite will run. You should see only 1 failure: `app/test_apparmor.py::test/apparmor_enforced[paramiko:/app-/usr/sbin/tcpdump]. This is   expected since tcpdump is not installed.
+ Our test suite will run. You should see only 1 failure: `app/test_apparmor.py::test/apparmor_enforced[paramiko:/app-/usr/sbin/tcpdump]`. 
+ This is expected since tcpdump is not installed.
 
-Then, to return to a regular production setup,
+ Then, to return to a regular production setup,
 
   ```
   rm -r ~/Persistent/securedrop/admin/.venv3
