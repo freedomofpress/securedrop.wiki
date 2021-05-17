@@ -1,21 +1,3 @@
-      
-SecureDrop Daily Standup
- 
-This pad is initialized daily from a template: https://pad.riseup.net/p/SecureDropDailyStandupTemplate
-All notes are posted here by EOD pacific time: https://github.com/freedomofpress/securedrop/wiki/Standup-Notes
- 
-Timebox: 30 minutes
-Three questions:
-
-    What did you do yesterday / most recent work day?
-
-    What are you planning to do today?
-
-    What blockers, if any, do you anticipate?
-
- 
-Participants (alphabetical): Allie, Conor, Erik, John, Kevin, Mickael, Ro
-
 # Top priorities
 
 1) Complete first iteration of Safe Deletion for SecureDrop Client 
