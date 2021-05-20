@@ -59,7 +59,7 @@ Learning time debrief
 - Conor: Some Rust learning https://github.com/conorsch/innisfree
 - KOG: Nothing learned :/
 
-## 2) Review key dates and time commitments
+####  2) Review key dates and time commitments
 
 ```
 2021-05-21              : @emkll's last day
