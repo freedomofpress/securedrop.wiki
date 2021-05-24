@@ -83,14 +83,7 @@ Online later today
  * read about babel thing 
 *Blockers or Asks:*
  None
-# Mickael
- 
-*Yesterday:*
 
-*Today:*
- 
-*Blockers or Asks:*
- 
 # Nina
  
 *Yesterday:*
