@@ -1,9 +1,6 @@
-Next code review meeting: 2019-06-06, [10:15 AM PDT / 5:15 PM UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Code+Review+Meeting&year=&month=&day=&hour=10&min=30&sec=00&p1=224&am=15)
-
-Join via Google Meet: https://meet.google.com/ekb-kkhf-mrk
-
 Past topics:
 
+- [[Qubes update and verification story]]] - 2021-06-07
 - Understanding the SecureDrop localization process 
 - Debian Packaging Guidelines - @kushaldas
 - From Vagrantfile to Molecule scenarios in the SecureDrop dev env -- @conorsch
