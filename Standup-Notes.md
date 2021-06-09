@@ -18,6 +18,7 @@ Friday updates are provided asynchronously.
 
 # June 2021
 - [[Standup Notes/2021-06-08]]
+- [[Standup Notes/2021-06-07]]
 - [[Standup Notes/2021-06-02]]
 - [[Standup Notes/2021-06-01]]
 
