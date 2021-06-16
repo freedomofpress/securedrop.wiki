@@ -52,7 +52,7 @@ cd ~/Persistent/securedrop
       **Note**: @conorsch has an ansible playbook that accomplishes steps two and three, which has been forked by various FPFers:    
   https://gist.github.com/conorsch/e7556624df59b2a0f8b81f7c0c4f9b7d 
 
-   2. Run `sudo cron-apt -i -s` to upgrade your instance. Your SSH session may freeze or drop, but you should be able to reconnect thanks to `tmux`. You may use `apt-cache policy <packagename>` to check a given package's version.
+   2. Run `sudo unattended-upgrades -d` to upgrade your instance. Your SSH session may freeze or drop, but you should be able to reconnect thanks to `tmux`. You may use `apt-cache policy <packagename>` to check a given package's version.
 
 3. Complete steps 6 and 7 (kernel testing, QA Matrix and Github release ticket testing).
 
