@@ -7,9 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 1.8.0 was released on March 11th 2021. This release includes support for Ubuntu 20.04 (Focal Fossa), and several other improvements. It was followed by two bugfix releases: 
-- SecureDrop 1.8.1 on April 14, 2021 to provide a smoother migration experience to Ubuntu 20.04.
-- SecureDrop 1.8.2 on May 18, 2021 to fix an issue with OSSEC email deliverability, improve large restores, and provide a new signing key for future releases.
+SecureDrop 2.0.0 was released on June 23rd 2021. It removes support for installation on Ubuntu 16.04, removes support for v2 onion services, updates the logic for reply key generation, and includes many other fixes.
 
 ### SecureDrop Workstation Pilot
 
