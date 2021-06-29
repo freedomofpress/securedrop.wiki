@@ -86,6 +86,6 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - [CI performance and reliability fixes](https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3A%22goals%3A+sick+CI%22)
     - RC build automation
     - Achieve fully reproducible package builds for securedrop-app-code
-    - Switch SD Server to `black`
+    - Enable `black` code formatting on SD server repo
 
 
