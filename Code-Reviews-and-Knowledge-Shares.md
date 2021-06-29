@@ -1,5 +1,6 @@
 Past topics:
 
+- [[Knowledge share: SecureDrop Continuous Integration]]
 - [[Code reviews: Qubes update and verification story]] - 2021-06-07
 - Understanding the SecureDrop localization process 
 - Debian Packaging Guidelines - @kushaldas
