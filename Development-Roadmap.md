@@ -70,7 +70,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Reproducible builds for securedrop-app-code. Progress towards reproducible wheels for Focal.
 
 ### Q3 2021
-- **Cross-project:*
+- **Cross-project:**
   - **Research/Prototyping:**
    - Broaden team understanding of E2E encryption options, esp. Signal Protocol, through continued E2E workgroup
    - [Tentative] Initial research into SecureDrop alternatives
