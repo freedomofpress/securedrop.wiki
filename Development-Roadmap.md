@@ -72,8 +72,8 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 ### Q3 2021
 - **Cross-project:**
   - **Research/Prototyping:**
-   - Broaden team understanding of E2E encryption options, esp. Signal Protocol, through continued E2E workgroup
-   - [Tentative] Initial research into SecureDrop alternatives
+    - Broaden team understanding of E2E encryption options, esp. Signal Protocol, through continued E2E workgroup
+    - [Tentative] Initial research into SecureDrop alternatives
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
     - Filter by codename feature
