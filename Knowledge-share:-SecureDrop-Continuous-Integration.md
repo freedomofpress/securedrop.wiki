@@ -1,5 +1,5 @@
-Knowledge Share, 2021-06-28
-Notes primarily taken by @creviera
+## Knowledge Share, 2021-06-28
+### Notes primarily taken by @creviera
 
 the problem:
 1. ci has been a frequent pain point in terms of flakiness, reliability, and performance
