@@ -70,7 +70,22 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Reproducible builds for securedrop-app-code. Progress towards reproducible wheels for Focal.
 
 ### Q3 2021
+- **Cross-project:*
+  - **Research/Prototyping:**
+   - Broaden team understanding of E2E encryption options, esp. Signal Protocol, through continued E2E workgroup
+   - [Tentative] Initial research into SecureDrop alternatives
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
     - Filter by codename feature
     - Qubes 4.1 compatibility/support
+  - **Development:**
+    - Finish and ship Safe Deletion and other unreleased fixes
+    - Export to VM
+- **SecureDrop Server:**
+  - **Development:**
+    - [CI performance and reliability fixes](https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3A%22goals%3A+sick+CI%22)
+    - RC build automation
+    - Achieve fully reproducible package builds for securedrop-app-code
+    - Switch SD Server to `black`
+
+
