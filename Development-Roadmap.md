@@ -54,20 +54,20 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
     - Workstation i18n
-    - User research (redaction tooling, journalist workflows, other)
+    - User research, design iterations, technical research related to redaction tooling and journalist workflows
+    - Research into pyside2 as an alternative to pyqt, as part of improving dependency management story    
   - **Development**
     - Updater stability improvements
-    - Export to VM
-    - Continued improvements to database integrity
-    - Build automation for SecureDrop Workstation release artifacts
-- **SecureDrop Core:**
+    - Follow-up work from audit findings
+    - Begin work on Safe Deletion implementation for SecureDrop Client
+    - Begin documentation of backup/restore story
+- **SecureDrop Server:**
   - **Development:**
-    - SecureDrop 2.0.0: Focal/v3-only release
+    - SecureDrop 2.0.0: Focal/v3-only release; removal of Flag for Reply functionality
     - Ramp up v3 migration & LTS messaging (Twitter, Support Portal)
   - **Research/Prototyping:**
-    - Decide on future approach to file/message encryption (including python-gnupg in securedrop / potential mid-term replacement)
-    - Reproducible builds for securedrop-app-code
-    - Investigate full-disk encryption options
+    - Initial prototyping of e2e encryption using Signal Protocol, see https://github.com/freedomofpress/securedrop-e2e/
+    - Reproducible builds for securedrop-app-code. Progress towards reproducible wheels for Focal.
 
 ### Q3 2021
 - **SecureDrop Workstation:**
