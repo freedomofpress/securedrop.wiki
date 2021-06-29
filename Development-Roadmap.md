@@ -47,8 +47,10 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 ### Q2 2021
 
-- 2021-04-13 - Potential SecureDrop 1.8.0 release date
+- 2021-04-14 - SecureDrop 1.8.1: mainly fixes in support of Ubuntu 20.04 migrations
 - 2021-04-30 - Ubuntu 16.04 Xenial is end-of life
+- 2021-05-18 - SecureDrop 1.8.2: new keyring shipped to servers; bugfixes
+- 2021-06-30 - 2016 SecureDrop Release Key expires (key rotated to 2021 key)
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
     - Workstation i18n
