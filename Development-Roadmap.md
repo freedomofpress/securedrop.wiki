@@ -76,11 +76,11 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - [Tentative] Initial research into SecureDrop alternatives
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
-    - Filter by codename feature
+    - [Tentative] Filter by codename feature
     - Qubes 4.1 compatibility/support
   - **Development:**
     - Finish and ship Safe Deletion and other unreleased fixes
-    - Export to VM
+    - [Tentative] Export to VM / integration of sanitization tools
 - **SecureDrop Server:**
   - **Development:**
     - [CI performance and reliability fixes](https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3A%22goals%3A+sick+CI%22)
