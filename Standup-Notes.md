@@ -16,6 +16,7 @@ https://meet.google.com/ekb-kkhf-mrk
 
 Friday updates are provided asynchronously. 
 # July 2021
+- [[Standup Notes/2021-07-05]]
 - [[Standup Notes/2021-07-01]]
 
 # June 2021
