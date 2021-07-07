@@ -73,13 +73,13 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **Cross-project:**
   - **Research/Prototyping:**
     - Broaden team understanding of E2E encryption options, esp. Signal Protocol, through continued E2E workgroup
-    - [Tentative] Initial research into SecureDrop alternatives
+    - Evaluation of 1-3 SecureDrop alternatives (e.g., ease of setup, usability, security) to broaden team knowledge
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
-    - [Tentative] Filter by codename feature
     - Qubes 4.1 compatibility/support
   - **Development:**
     - Finish and ship Safe Deletion and other unreleased fixes
+    - "Export all" feature
     - [Tentative] Export to VM / integration of sanitization tools
 - **SecureDrop Server:**
   - **Development:**
