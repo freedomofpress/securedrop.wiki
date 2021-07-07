@@ -80,6 +80,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Development:**
     - Finish and ship Safe Deletion and other unreleased fixes
     - "Export all" feature
+    - Make SecureDrop Client translatable via Weblate
     - [Tentative] Export to VM / integration of sanitization tools
 - **SecureDrop Server:**
   - **Development:**
@@ -87,5 +88,6 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - RC build automation
     - Achieve fully reproducible package builds for securedrop-app-code
     - Enable `black` code formatting on SD server repo
+    - Improve screen reader support for Journalist Interface and Source Interface
 
 
