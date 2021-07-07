@@ -89,5 +89,6 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Achieve fully reproducible package builds for securedrop-app-code
     - Enable `black` code formatting on SD server repo
     - Improve screen reader support for Journalist Interface and Source Interface
+    - Improvements to database integrity and constraints
 
 
