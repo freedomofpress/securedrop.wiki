@@ -73,6 +73,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **Cross-project:**
   - **Research/Prototyping:**
     - Broaden team understanding of E2E encryption options, esp. Signal Protocol, through continued E2E workgroup
+    - Prototype a lightweight SecureDrop Server implementation in Rust
     - Evaluation of 1-3 SecureDrop alternatives (e.g., ease of setup, usability, security) to broaden team knowledge
 - **SecureDrop Workstation:**
   - **Research/Prototyping:**
@@ -89,6 +90,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - Achieve fully reproducible package builds for securedrop-app-code
     - Enable `black` code formatting on SD server repo
     - Improve screen reader support for Journalist Interface and Source Interface
+
+### Q4 2021
+- **SecureDrop Server:**
     - Improvements to database integrity and constraints
-
-
