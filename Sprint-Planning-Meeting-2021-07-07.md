@@ -58,9 +58,9 @@ https://github.com/orgs/freedomofpress/projects/1
 
 Estimation notes:
 
-https://github.com/freedomofpress/securedrop/pull/5988 - 4 / Kushal / Kev
-https://github.com/freedomofpress/qubes-template-securedrop-workstation/issues/20 - 4
-https://github.com/freedomofpress/securedrop-client/issues/1264 - 4 if only component setup
-https://github.com/freedomofpress/securedrop-client/issues/1265 - 8
-https://github.com/freedomofpress/securedrop-client/issues/1252 - 4
+- https://github.com/freedomofpress/securedrop/pull/5988 - 4 / Kushal / Kev
+- https://github.com/freedomofpress/qubes-template-securedrop-workstation/issues/20 - 4
+- https://github.com/freedomofpress/securedrop-client/issues/1264 - 4 if only component setup
+- https://github.com/freedomofpress/securedrop-client/issues/1265 - 8
+- https://github.com/freedomofpress/securedrop-client/issues/1252 - 4
 
