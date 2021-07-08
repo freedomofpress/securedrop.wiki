@@ -46,8 +46,6 @@ Learning time notes:
 
 #### 3) Agree upon top 3 priorities
 
-Proposed:
-
 - Ship SecureDrop 2.0.1 (RM: Kev, Comms: Ro, no LM needed)
 - Unbreak reproducible builds on SecureDrop Workstation
 - Land & begin testing Safe Deletion and other pending changes for SecureDrop Client (w/ updated SDK), SecureDrop Export
