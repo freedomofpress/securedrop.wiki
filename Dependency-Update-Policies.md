@@ -49,6 +49,8 @@ $ tar xvzf cryptography-2.7.tar.gz
 $ diff -r cryptography-2.3 cryptography-2.7 | more
 ```
 
+(Fun tip: use `script` to write `diffoscope` output to a file while preserving colors, and review at your leisure with `less -R`.)
+
 If you find issues, discuss with other team members and escalate upstream where necessary.
 
 4. Else, make a signed document containing the source tarball hashes before/after, and sign it:
