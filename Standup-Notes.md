@@ -15,6 +15,10 @@ The meeting generally takes place in the following Google meeting room Mondays, 
 https://meet.google.com/ekb-kkhf-mrk
 
 Friday updates are provided asynchronously. 
+
+# August 2021
+- [[Standup Notes/2021-08-02]]
+
 # July 2021
 - [[Standup Notes/2021-07-26]]
 - [[Standup Notes/2021-07-21]]
