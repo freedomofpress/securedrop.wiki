@@ -39,6 +39,8 @@ Proposal 2: Ping people as you feel, people can check those messages when they c
 
 Proposal 3: Consider porting DMs to group messaging where appropriate, to increase visibility and create an office-like environment. +1+1+1+1
 
+Next step: Emerging support for Proposal 1a; let's discuss at (synchronous) standup next week how this could work
+
 #### 2) July accomplishments
 
 - [x] SecureDrop 2.0.1 has been released
