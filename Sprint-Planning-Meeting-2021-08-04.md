@@ -103,3 +103,14 @@ Dependency management (managing an ignore list for safety and other errors, main
 #### 5) Task selection and estimation
 
 https://github.com/orgs/freedomofpress/projects/1
+
+We estimated the following tasks:
+- SecureDrop 2.0.2 (Kev/Conor/all) - ~32
+- Admin Rebuild Docs PR: 1-2  (Ro/Erik)
+- Accessibility PR: 2 (Cory/John)
+- Workstation kernel update: 2 (Allie /Conor)
+- Client i18n prep PR: 2 (Allie/John)
+- Latest Buster CI image - 2-4 (maybe John, timebox; otherwise Conor)
+- QA - SecureDrop Client 0.5.0 (Erik, Kushal, Allie)
+- Release SecureDrop Proxy / Export - 8 (Allie/Conor)
+
