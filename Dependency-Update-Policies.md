@@ -19,9 +19,9 @@ When updating a dependency, one should:
 
 ## Additional comments
 
-These same processes should be followed for the dependencies of the dependency highlighted in the diff. For Pipenv-based projects, they will appear in the updated `Pipfile.lock`.
+These same processes should be followed for the dependencies of the dependency highlighted in the diff.
 
-Recall that updating packages on FPF’s PyPI will be done at release time, not at the time of PR merge. Also note that FPF’s PyPI is currently used for Python projects built from the [debian packaging repository](https://github.com/freedomofpress/securedrop-debian-packaging), namely `securedrop-proxy` and `securedrop-client`. 
+Recall that updating packages on FPF’s PyPI will be done at release time, not at the time of PR merge. Also note that FPF’s PyPI is currently used for Python projects built from the [debian packaging repository](https://github.com/freedomofpress/securedrop-debian-packaging), which is the SecureDrop Workstation components, such as `securedrop-client`.
 
 ## Step by Step Procedure
 
