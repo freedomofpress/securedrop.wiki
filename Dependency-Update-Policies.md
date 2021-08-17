@@ -17,6 +17,20 @@ When updating a dependency, one should:
 2. **Review the diff:** Perform a timeboxed review of the diff. Are there any concerning areas (primarily in terms of security)?  One can use the diffoscope tool from https://try.diffoscope.org/ locally to view the diffs in the source code. 
 3. **Explain version specifiers:** Use comments in `.in` files to explain why you are specifying certain versions or ranges.
 
+## Specifying version constraints
+
+For certain high-risk dependencies, we carefully control when and how far they're updated. As a general rule, we don't want to accept major version changes without substantial testing. For some projects, like Ansible before it was semver-compatible, we only want to permit patch changes, not major or minor. For example, in a `requirements.in` file:
+    
+```
+# bad
+ansible>=2.9.13
+# good
+# v2.10.0 is a breaking change, requires custom update logic
+ansible>=2.9.13,<2.10.0
+```
+
+Make sure to provide a comment explaining the version constraints, so that future maintainers will have an easier time making sense of the controls. If no constraint is specified, then the latest version is assumed to be appropriate.
+
 ## Additional comments
 
 These same processes should be followed for the dependencies of the dependency highlighted in the diff.
