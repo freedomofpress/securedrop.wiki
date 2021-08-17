@@ -29,7 +29,13 @@ ansible>=2.9.13
 ansible>=2.9.13,<2.10.0
 ```
 
-Make sure to provide a comment explaining the version constraints, so that future maintainers will have an easier time making sense of the controls. If no constraint is specified, then the latest version is assumed to be appropriate.
+Make sure to provide a comment explaining the version constraints, so that future maintainers will have an easier time making sense of the controls. If no constraint is specified, then the latest version is assumed to be appropriate. Typically, you should set a lower bound on the target version you just upgraded to (for example, due to a `safety` alert):
+
+```
+Jinja2>=2.11.3
+```
+
+Doing so clearly indicates to other maintainers that no version less than `2.11.3` should be used. The next time the requirement is updated, the lower bound should be adjusted accordingly.
 
 ## Additional comments
 
