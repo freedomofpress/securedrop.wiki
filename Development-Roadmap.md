@@ -11,6 +11,8 @@ SecureDrop 2.0.0 was released on June 23rd 2021. It removes support for installa
 
 SecureDrop 2.0.1 was released on July 8, 2021. This is a maintenance release that updates dependencies and signs the SecureDrop release tag with our [updated signing key](https://securedrop.org/news/why-we-are-rotating-the-securedrop-release-key/). 
 
+SecureDrop 2.0.2 was released on August 12, 2021. It updated the Linux kernel version used by the SecureDrop servers from 5.4.97 to 5.4.136 to include patches for recently discovered security issues.
+
 ### SecureDrop Workstation Pilot
 
 A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information.

@@ -10,11 +10,16 @@ We additionally allow ourselves time for:
 
 In total, we hold up to 30 minutes per standup, but are often done more quickly.
 
-The meeting generally takes place in the following Google meeting room Mondays, Tuesdays, Wednesday and Thursdays at [9 AM pacific time (5 PM UTC)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+Daily+Standup&year=&month=&day=&hour=10&min=00&sec=00&p1=224&am=15) . You can join via this link (if you're prompted to identify yourself, please type your name or your GitHub username):
+The meeting generally takes place in the following Google meeting room Mondays and Wednesdays at [9 AM pacific time (5 PM UTC)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+Daily+Standup&year=&month=&day=&hour=10&min=00&sec=00&p1=224&am=15) . You can join via this link (if you're prompted to identify yourself, please type your name or your GitHub username):
 
 https://meet.google.com/ekb-kkhf-mrk
 
-Friday updates are provided asynchronously. 
+On Tuesday, Thursday, and Friday, updates are provided asynchronously. 
+
+# August 2021
+- [[Standup Notes/2021-08-09]]
+- [[Standup Notes/2021-08-02]]
+
 # July 2021
 - [[Standup Notes/2021-07-26]]
 - [[Standup Notes/2021-07-21]]

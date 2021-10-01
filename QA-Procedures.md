@@ -1,5 +1,14 @@
 ## Release QA
 
+### Preflight Testing
+
+Preflight scenarios can be done on either VMs or on hardware. [link to how to set up a prod VM]
+
+#### Hardware installation from scratch (clean install scenario)
+[tk]
+### Upgrade hardware installation (cron-apt scenario)
+[tk]
+
 ### Hardware installation from scratch (clean install scenario):
 
 1. Download and verify Ubuntu Server and perform a clean Ubuntu install (http://releases.ubuntu.com/16.04/); configure as per the standard SecureDrop install process.

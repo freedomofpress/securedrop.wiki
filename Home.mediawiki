@@ -10,7 +10,7 @@ You will find here:
 * [[QA Procedures]] - Documentation for pre-release QA, PR testing, etc.
 * [[Test plans]] - Test plans for pre-release QA for specific releases
 * [[Retrospectives]] - learning from history :)
-* [[Dependency Update Policies]] - policies for updating dependencies
+* [[Dependency specification and update policies]] - policies for updating dependencies
 * [[Build-logs]] - policies for saving build logs, links to build logs
 
 Please also see our [https://github.com/freedomofpress/securedrop-ux/wiki UX wiki] for our work in the area of user experience design and research.
