@@ -17,19 +17,24 @@ Preflight scenarios can be done on either VMs or on hardware.
 
 0. (Optional): Take a backup of your current instance. 
 
-1. (Optional, if reusing existing Admin workstation): Save config and pubkey files from your existing Admin Workstation setup:
+1. (Optional, if reusing existing Admin workstation): Copy the following config and pubkey files from your existing Admin Workstation setup to a new folder in `~/Persistent` (eg `~/Persistent/sdfiles`):
 - `~/Persistent/securedrop/install_files/ansible-base/SecureDrop.asc` (or your instance's Submission Public Key) 
 - `~/Persistent/securedrop/install_files/ansible-base/journalist.asc` (or your instance's journalist pubkey)
 - `~/Persistent/securedrop/install_files/ansible-base/alerts.asc` (or your instance's OSSEC alerts pubkey)
 - `~/Persistent/securedrop/install_files/ansible-base/group_vars/all/site-specific` 
 
 Then
-- delete the old `securedrop` repo from this Admin stick
-- move `~/.ssh` to ~/.ssh.bak`
+- Delete the old `securedrop` repo from this Admin USB 
+- Delete `~/.ssh/known_hosts` (assuming this Admin USB's SSH key is not being used for anything else)    
 
-2. Download and verify Ubuntu Server and perform a clean Ubuntu install (http://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso); configure Ubuntu Server as per the standard SecureDrop install process. 
+2. Download and verify Ubuntu Server and perform a clean Ubuntu install (http://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso) on hardware; configure Ubuntu Server as per the standard SecureDrop install process. 
 
-3. Once cloned, `git fetch --tags`, verify the tag for the release branch you are testing, and check out that tag.
+3. 
+```
+cd ~/Persistent
+git clone https://github.com/freedomofpress/securedrop
+```
+Once cloned, `git fetch --tags`, verify the tag for the release branch you are testing, and check out that tag.
 
 4. Either run the ansible QA playbook:   
 ```
