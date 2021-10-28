@@ -26,7 +26,7 @@ Other accomplishments since then:
 
 Release-related observations & other comments:
 
-What worked well:
+**What worked well:**
 - smooth adjustment of schedule based on projected workload/capacity
 - Unexpected pip update didn't break flow
 - Increased use of gitter.im (+1)
@@ -42,7 +42,7 @@ What worked well:
 - Good turn around from learning experiences, folding into documentation updates very quickly
 - "Cory's first QA" ;-)
 
-What can be improved:
+**What can be improved:**
 - Relationship with LL needs some investment. Some churn on both sides. We had a good start to rebuilding with a group call between SD & LL, and now have a dedicated channel on their chat system to coordinate more closely going forward.
 
     - +1; worth documenting this division of labor explicitly.
@@ -71,7 +71,7 @@ What can be improved:
 - Team can grow even more!
 - Figure out a way to block out consecutive hours on a weekday so that I can fix bugs and stuff
 
-What's still a mystery:
+**What's still a mystery:**
 - Process for managing languages that aren't yet supported (strings weren't updated in Weblate - should they be?)
 
     - Prioritization of *supported* languages now addressed here: https://github.com/freedomofpress/securedrop-docs/pull/265/files#diff-2c758825635525aabb31f86272ec285745aadf7ee4c9c16ea1683dc9b7c6967cR414-R419
