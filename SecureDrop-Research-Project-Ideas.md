@@ -1,5 +1,6 @@
 <details>
 <summary>fpf-epic-brainstorm.txt</summary>
+
 ```
 GSoC-alike/Thesis/Internship Project Ideas - Brainstorming
 
@@ -141,4 +142,5 @@ Next steps
 
 This meeting template is licensed by Creative Commons (CC BY 3.0) by OpenNews, and was created by Sisi Wei during her RJI Fellowship in support of the DEI Coalition.
 ```
+
 </details>
