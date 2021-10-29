@@ -9,8 +9,10 @@ Async meetings are a meeting pattern intended to support collaboration within te
 - after the set period ends, someone (usually the facilitator) 
   - saves the doc to the wiki,
   - links it here, 
-  - summarizes the result and schedules any required followups
+  - summarizes the result, 
+  - updates the team,
+  - and schedules any required followups.
 
 ## Async meeting notes:
 
-- [[SecureDrop Project Ideas]]
+- [[SecureDrop Research/Project Ideas]]
