@@ -1,5 +1,5 @@
 <details>
-<summary>fpf-epic-brainstorm.txt</summary>
+<summary>Original doc: fpf-epic-brainstorm.txt</summary>
 
 ```
 GSoC-alike/Thesis/Internship Project Ideas - Brainstorming
