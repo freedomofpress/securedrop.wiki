@@ -13,4 +13,4 @@ Async meetings are a meeting pattern intended to support collaboration within te
 
 ## Async meeting notes:
 
-- [[SecureDrop Project Ideas]] - [[SecureDrop Project Ideas - doc]]
+- [[SecureDrop Project Ideas]]
