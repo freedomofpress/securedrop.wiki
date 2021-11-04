@@ -1,5 +1,3 @@
-Riseup pad is here: https://pad.riseup.net/p/fpf-epic-brainstorm-1y-keep/timeslider#3550
-
 ## Context and strategy
 Securedrop-related project ideas suitable for short-term engagements are useful to have for programs like Google Summer of Code, as well as for students and researchers looking to engage with the project in an academic contest. FPF participated in GSoC in 2018, offering the following suggested areas of focus: https://github.com/freedomofpress/securedrop/wiki/Google-Summer-of-Code-2018-Ideas 
 
@@ -11,7 +9,8 @@ Some of the GSoC ideas have already seen some action, some may no longer be vali
 - Google Meet was used for the sync meeting.
 - A Riseup pad was used for both: https://pad.riseup.net/p/fpf-epic-brainstorm-1y-keep/timeslider#3550
 
-- <details> <summary>pad snapshot for posterity: fpf-epic-brainstorm.txt</summary>
+  <details>
+  <summary>(pad snapshot for posterity: fpf-epic-brainstorm.txt)</summary>
 
 ```
 GSoC-alike/Thesis/Internship Project Ideas - Brainstorming
@@ -155,4 +154,4 @@ Next steps
 This meeting template is licensed by Creative Commons (CC BY 3.0) by OpenNews, and was created by Sisi Wei during her RJI Fellowship in support of the DEI Coalition.
 ```
 
-</details>
+   </details>
