@@ -11,8 +11,7 @@ Some of the GSoC ideas have already seen some action, some may no longer be vali
 - Google Meet was used for the sync meeting.
 - A Riseup pad was used for both: https://pad.riseup.net/p/fpf-epic-brainstorm-1y-keep/timeslider#3550
 
-<details>
-<summary>pad snapshot for posterity: fpf-epic-brainstorm.txt</summary>
+- <details> <summary>pad snapshot for posterity: fpf-epic-brainstorm.txt</summary>
 
 ```
 GSoC-alike/Thesis/Internship Project Ideas - Brainstorming
