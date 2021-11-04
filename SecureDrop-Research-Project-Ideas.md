@@ -9,8 +9,24 @@ Some of the GSoC ideas have already seen some action, some may no longer be vali
 - Google Meet was used for the sync meeting.
 - A Riseup pad was used for both: https://pad.riseup.net/p/fpf-epic-brainstorm-1y-keep/timeslider#3550
 
-  <details>
-  <summary>(pad snapshot for posterity: fpf-epic-brainstorm.txt)</summary>
+## General findings:
+- It would be important to budget for mentoring time - this is more true for 
+  projects like GSoC and Outreachy than for thesis work, but it should be expected   
+  that all projects will require at least some team time
+- Projects like SecureDrop Workstation have a significant barrier to entry, mostly
+  due to Qubes and hardware requirements. Supporting simplified development 
+  environments that can run at least part of the system on typical systems (OS X,
+  WSL (maybe?), virtualized Debian boxes) should be a priority.
+- For short-term projects involving security-sensitive topics (addressing 
+  vulnerabilities, audits, etc), it would be helpful to have standardised processes
+  for creating private repos, working with 3rd parties, and integrating the results
+  back into the public codebase.
+
+## Project Ideas
+
+## Pad archive
+<details>
+<summary>(pad snapshot for posterity: fpf-epic-brainstorm.txt)</summary>
 
 ```
 GSoC-alike/Thesis/Internship Project Ideas - Brainstorming
