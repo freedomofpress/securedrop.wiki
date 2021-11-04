@@ -12,7 +12,7 @@ Some of the GSoC ideas have already seen some action, some may no longer be vali
 ## General findings:
 - It would be important to budget for mentoring time - this is more true for 
   projects like GSoC and Outreachy than for thesis work, but it should be expected   
-  that all projects will require at least some team time
+  that all projects will require at least some team time.
 - Projects like SecureDrop Workstation have a significant barrier to entry, mostly
   due to Qubes and hardware requirements. Supporting simplified development 
   environments that can run at least part of the system on typical systems (OS X,
@@ -23,6 +23,16 @@ Some of the GSoC ideas have already seen some action, some may no longer be vali
   back into the public codebase.
 
 ## Project Ideas
+
+Suggested ideas can be roughly categorized as follows:
+
+### SecureDrop Workstation Features:
+
+- **Add encrypted journalist-journalist conversations to the SecureDrop client.** Currently, the client supports conversations initiated by sources, with journalists having the ability to reply to sources and download/view submissions. A more general client would support journalist-to-journalist conversations as well, potentially including file sharing.
+- **Add Signal integration.** It is possible to set up a Qubes VM running Signal Desktop in order to share files and messages, but the sharing process is clunky, involving: exporting from the client to an encrypted USB; re-attaching the USB to the Signal VM; and importing from the USB. More direct integration would make it easier for journalists to communicate with other team members not using SecureDrop.
+- **Add Veracrypt integration.** The workstation's export-to-USB functionality currently supports LUKS-encrypted USB drives only. Adding Veracrypt as an option would make it easier to work with submitted documents on non-Linux OSes while preserving the encryption-at rest requirement
+- **Add a custom file-handling Qubes-RPC service.** TK
+ 
 
 ## Pad archive
 <details>
