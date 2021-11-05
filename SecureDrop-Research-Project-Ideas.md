@@ -31,6 +31,7 @@ Suggested ideas can be roughly categorized as follows:
 - **Add encrypted journalist-journalist conversations to the SecureDrop client.** Currently, the client supports conversations initiated by sources, with journalists having the ability to reply to sources and download/view submissions. A more general client would support journalist-to-journalist conversations as well, potentially including file sharing.
 - **Add Signal integration.** It is possible to set up a Qubes VM running Signal Desktop in order to share files and messages, but the sharing process is clunky, involving: exporting from the client to an encrypted USB; re-attaching the USB to the Signal VM; and importing from the USB. More direct integration would make it easier for journalists to communicate with other team members not using SecureDrop.
 - **Add Veracrypt integration.** The workstation's export-to-USB functionality currently supports LUKS-encrypted USB drives only. Adding Veracrypt as an option would make it easier to work with submitted documents on non-Linux OSes while preserving the encryption-at rest requirement
+- **Add per-source DispVMs.** Currently each submissions is viewed in a separate disposable VM, to protect against malware. This can get costly in terms of system resources in practice, as a full VM must be started for each submission. As per https://github.com/freedomofpress/securedrop-workstation/issues/333 one alternative would be to open all the submissions from a given source in a single disposable VM.
 - **Add a custom file-handling Qubes-RPC service.** TK (@conorsch it would be great to get some more info on this one)
 - **Set up full automated end-to-end testing for SecureDrop Workstation.**
 
@@ -41,8 +42,12 @@ Suggested ideas can be roughly categorized as follows:
 - **Investigate grsecurity alternatives.** SecureDrop uses grsec-patched kernels, offering protection against a wide range of attacks (buffer overflows in particular) but also complicating hardware support. This project would investigate alternative approaches (eg. hardened malloc implementations) to achieve the same security goals while reducing hardware compatibility issues.
 - **Add DDOS protection to SecureDrop.** SecureDrop is vulnerable to DDOS attacks against the Source Interface. This project would investigate anti-DDOS solutions suitable for use on the Tor Network (eg Endgame integration, adding an optional captcha, adding support for OnionBalance)
 
+### Research and Prototyping
 
- 
+- **E2EE support.** Work is ongoing (slowly!) on a prototype version of SecureDrop using the Signal protocol and Rust+WASM to replace GPG and get closer to a full e2ee workflow. This project would continue and extend this protoype, and could cover areas such as adding file uploads, disappearing messages, or adding signature verification of the client-side WASM code.
+- **Research: Is the 500MB upload limit still valid?** A limit was set on file upload sizes due to network observability/deanonymization concerns. Is this limit still valid given the current state of the Tor Network?
+- **Research: are HTTPS onion services riskier than HTTP?**: Some SecureDrop instances use TLS and EV/DV certs to prove their validity - does this increase circuit fingerprintability? (Note: This is more a Tor concern than a strictly SD concern.)
+- **Research: Are there compelling alternatives to Tor and GPG in the current SecureDrop architecture?** Alternative anonymization technologies to Tor include i2p and nym. GPG could also be replaced with other encryption technologies such as `age`. Do any of these alternatives offer significant improvements over the current choices?
 
 ## Pad archive
 <details>
