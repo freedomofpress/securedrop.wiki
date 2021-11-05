@@ -31,7 +31,17 @@ Suggested ideas can be roughly categorized as follows:
 - **Add encrypted journalist-journalist conversations to the SecureDrop client.** Currently, the client supports conversations initiated by sources, with journalists having the ability to reply to sources and download/view submissions. A more general client would support journalist-to-journalist conversations as well, potentially including file sharing.
 - **Add Signal integration.** It is possible to set up a Qubes VM running Signal Desktop in order to share files and messages, but the sharing process is clunky, involving: exporting from the client to an encrypted USB; re-attaching the USB to the Signal VM; and importing from the USB. More direct integration would make it easier for journalists to communicate with other team members not using SecureDrop.
 - **Add Veracrypt integration.** The workstation's export-to-USB functionality currently supports LUKS-encrypted USB drives only. Adding Veracrypt as an option would make it easier to work with submitted documents on non-Linux OSes while preserving the encryption-at rest requirement
-- **Add a custom file-handling Qubes-RPC service.** TK
+- **Add a custom file-handling Qubes-RPC service.** TK (@conorsch it would be great to get some more info on this one)
+- **Set up full automated end-to-end testing for SecureDrop Workstation.**
+
+### SecureDrop Server Features:
+- **Use Signal to deliver high-severity OSSEC alerts** - OSSEC alerts are currently delivered via GPG-encrypted email. While relatively secure, this is inconvenient, not least because the alert threshold is pretty low so the message signal-to-noise ratio is pretty high. Using Signal to deliver high-severity messages would provide admins with more immediate and useful information.
+- **Replace OSSEC with an app-server-hosted IDS and notification system.** The monitor server's sole purpose is to run OSSEC. While an intrusion detection system is an important SecureDrop component, it would be worth investigating replacing OSSEC specifically with a tailor-made system that could run on the application server, making OSSEC (and the monitor server) optional.
+- **Add FDE support to the servers.** SecureDrop servers are rebooted nightly as part of their update cycle, and also to ensure submissions are not stored in memory indefinitely (thanks, Python). This makes FDE with manually-entered passphrases impractical. A project to investigate alternative approaches (storing FDE credentials in a TPM, supporting remote entry of passphrases, etc) would help to improve the physical security of SecureDrop servers.
+- **Investigate grsecurity alternatives.** SecureDrop uses grsec-patched kernels, offering protection against a wide range of attacks (buffer overflows in particular) but also complicating hardware support. This project would investigate alternative approaches (eg. hardened malloc implementations) to achieve the same security goals while reducing hardware compatibility issues.
+- **Add DDOS protection to SecureDrop.** SecureDrop is vulnerable to DDOS attacks against the Source Interface. This project would investigate anti-DDOS solutions suitable for use on the Tor Network (eg Endgame integration, adding an optional captcha, adding support for OnionBalance)
+
+
  
 
 ## Pad archive
