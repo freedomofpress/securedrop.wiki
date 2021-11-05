@@ -4,10 +4,9 @@ Securedrop-related project ideas suitable for short-term engagements are useful 
 Some of the GSoC ideas have already seen some action, some may no longer be valid, and new ideas may have come up since. The purpose of this async meeting was to brainstorm on updated project ideas, with the assumption that said ideas should be achievable by an individual - with some level of mentoring support -  within a time frame of about 3 months. 
 
 ## Logistics:
-- Sync meeting took place on 20 Oct 2021 1330 Eastern.
-- The meeting was Asynchronously open for participation until 28 Oct 2021.
-- Google Meet was used for the sync meeting.
-- A Riseup pad was used for both: https://pad.riseup.net/p/fpf-epic-brainstorm-1y-keep/timeslider#3550
+- Sync meeting took place on 20 Oct 2021 1330 Eastern via Google Meet.
+- The meeting was asynchronously open for participation until 28 Oct 2021.
+- A Riseup pad was used for both phases: https://pad.riseup.net/p/fpf-epic-brainstorm-1y-keep/timeslider#3550
 
 ## General findings:
 - It would be important to budget for mentoring time - this is more true for projects like GSoC and Outreachy than for thesis work, but it should be expected  that all projects will require at least some team time.
