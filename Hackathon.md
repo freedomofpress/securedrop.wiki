@@ -49,14 +49,11 @@ Also feel free to make new tickets if you find anything confusing!
 
 ## How you can get help
 
-* Join our Gitter channel: https://gitter.im/freedomofpress/securedrop
-* Talk to a SecureDrop developer in the room but note most of us are on Gitter!
-* Join the SecureDrop discussion forum: https://forum.securedrop.org
-* Comment on a GitHub issue
+* Talk to the SecureDrop developers in our Gitter channel: https://gitter.im/freedomofpress/securedrop
+* Comment on the issue or pull request! We use Github to plan work together.
 
 ## Links to associated events
 
 * Aaron Swartz Day: https://www.aaronswartzday.org/
-* Ann Arbor Aaron Swartz Day hackathon: https://www.meetup.com/AllHandsActive/events/265831193/
 
 # Happy hacking!
