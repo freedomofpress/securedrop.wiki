@@ -7,6 +7,10 @@ Freedom of the Press Foundation. Dozens of news organizations including
 the New York Times, the Washington Post, the Intercept, and [many others](https://securedrop.org/directory)
 now use SecureDrop. 
 
+## When's the next hackathon?
+
+For Aaron Swartz Day, we invite contributors to hack on SecureDrop on Saturday, 2021-11-13 and Sunday, 2021-11-14. Read on for details on how to get familiar with the platform.
+
 ## How SecureDrop Works
 
 * Watch [SecureDrop: How it Works](https://www.youtube.com/watch?v=LkgN244ggzs) (1 minute YouTube video - sound not necessary) for a brief introduction to SecureDrop. 
@@ -26,7 +30,7 @@ SecureDrop welcomes contributions of all kinds. Read our [Getting Started Guide]
 Check out repos for the hackathon: 
 
 * [SecureDrop core repository](https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
-* [SecureDrop client repository](https://github.com/freedomofpress/securedrop-client/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) - Python + Qt
+* [SecureDrop client repository](https://github.com/freedomofpress/securedrop-client/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) - Python + Qt
 * [securedrop.org website](https://github.com/freedomofpress/securedrop.org/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) - Python/Django
 * [SecureDrop UX repository](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) - no coding necessary! 
 
