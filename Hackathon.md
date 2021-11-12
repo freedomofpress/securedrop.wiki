@@ -9,7 +9,7 @@ now use SecureDrop.
 
 ## When's the next hackathon?
 
-For Aaron Swartz Day, we invite contributors to hack on SecureDrop on Saturday, 2021-11-13. Read on for details on how to get familiar with the platform.
+For [Aaron Swartz Day](https://www.aaronswartzday.org/asd-2021/), we invite contributors to hack on SecureDrop on Saturday, 2021-11-13. Read on for details on how to get familiar with the platform.
 
 ## How SecureDrop Works
 
@@ -54,6 +54,6 @@ Also feel free to make new tickets if you find anything confusing!
 
 ## Links to associated events
 
-* Aaron Swartz Day: https://www.aaronswartzday.org/
+* Aaron Swartz Day: https://www.aaronswartzday.org/asd-2021/
 
 # Happy hacking!
