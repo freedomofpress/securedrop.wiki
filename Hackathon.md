@@ -30,7 +30,9 @@ SecureDrop welcomes contributions of all kinds. Read our [Getting Started Guide]
 Check out repos for the hackathon: 
 
 * [SecureDrop core repository](https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
+  - [Dev environment setup](https://docs.securedrop.org/en/stable/development/setup_development.html) - x68 OS with Docker support required
 * [SecureDrop client repository](https://github.com/freedomofpress/securedrop-client/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) - Python + Qt
+  - [Getting Started](https://github.com/freedomofpress/securedrop-client#getting-started) - x86 Linux or macOS required, Qubes is optional
 * [securedrop.org website](https://github.com/freedomofpress/securedrop.org/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) - Python/Django
 * [SecureDrop UX repository](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) - no coding necessary! 
 
