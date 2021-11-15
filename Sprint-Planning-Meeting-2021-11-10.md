@@ -97,7 +97,7 @@ Top 3 sprint priorities:
 #### 4) Select and estimate tasks
 
 Async-friendly reminders:
-    - Gonzalo cannot attend sprint-planning due to time, let's explicitly share with him
-    - Ro returns next week! Allie has some suggestions for assignments, we'll reshare this doc with her next week
+- Gonzalo cannot attend sprint-planning due to time, let's explicitly share with him
+- Ro returns next week! Allie has some suggestions for assignments, we'll reshare this doc with her next week
 
 https://github.com/orgs/freedomofpress/projects/1
