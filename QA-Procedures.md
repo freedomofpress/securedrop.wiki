@@ -1,19 +1,9 @@
-## Release QA
+# Release QA
 
-### Preflight Testing
 
-Preflight scenarios can be done on either VMs or on hardware.
-- [On VMs](https://docs.securedrop.org/en/stable/development/virtual_environments.html#production)
-- On hardware: see RC QA steps below
+## RC QA 
 
-#### Hardware installation from scratch (clean install scenario)
-[tk]
-### Upgrade hardware installation (cron-apt scenario)
-[tk]
-
-### RC QA 
-
-#### Hardware installation from scratch (clean install scenario):
+### Hardware installation from scratch (clean install scenario):
 
 0. (Optional): Take a backup of your current instance. 
 
@@ -84,7 +74,7 @@ cd ~/Persistent/securedrop
       
 7. Follow the QA matrix and the Github release ticket for further tests (end-to-end, acceptance tests, release-specific tests, etc).
 
-#### Upgrade hardware installation (unattended-upgrades scenario)
+### Upgrade hardware installation (unattended-upgrades scenario)
 
 1. Take a backup of your existing SecureDrop installation using the `securedrop-admin backup` command. You will need enough free space on your Admin Workstation USB to complete this backup.
 
@@ -112,7 +102,7 @@ Connect to each of the application and monitor servers via SSH and follow these 
 
 3. Follow the test plan as documented in the PR, and run the appropriate unit/functional/configuration/linting tests as relevant.
 
-### More tips
+## More tips
 - Save a folder in your Tails `Persistent` directory called something like `sdconf` that contains: `install_files/ansible_base/group_vars/all/site-specific`, your Submission Public Key, and your admin/journalist email public key, and copy those into place (the latter two just to the `ansible_base` directory) on a new QA run to avoid retyping everything during `sdconfig`.     
 - AppArmor can be checked with `sudo aa-status`
 - Kernel can be checked with` uname -r`
