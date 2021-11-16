@@ -108,3 +108,43 @@ Connect to each of the application and monitor servers via SSH and follow these 
 - Kernel can be checked with` uname -r`
 - The submissions table is at `/var/lib/securedrop/db.sqlite`. Use `sudo sqlite3 /var/lib/securedrop/db.sqlite` to open, `select * from submissions` to see submission hashes, and so on.
 - There are some utilities (such as `qa_loader.py`) that may help you with testing; if their use is required, they should be documented in the test plan
+
+
+## Preflight testing
+
+The goal of preflight testing is ensure that the release has been properly deployed, and is ready for final deployment to production instances. For preflight testing, we host the new packages at https://apt-qa.freedom.press/, rather than https://apt.freedom.press/. The exact same packages, Release file, and corresponding detached signature, generated with the prod key, are used. We deploy those artifacts to apt-qa to provide final verification that the release will function well for real-world prod instances.
+
+With more automation around the release process, we should be able to do away with the need to perform preflight testing. For now, it's done in support of the RM as one of the final steps in preparing a release.
+
+### Pre-release prep
+On release day, prepare either hardware or prod VMs suitable for installation. VMs are usually preferable, since any hardware-specific changes will have been tested thoroughly as part of normal QA. Choose whether you'll be performing a clean install, or testing an upgrade. 
+
+For upgrade, it's important to perform these steps ahead of time, because it can take ~1h to install SD before it's ready for preflight. Here are the steps:
+
+```
+# on dev workstation:
+molecule create -s libvirt-prod-focal
+# then log into Tails Admin VM, and run:
+./securedrop-admin install
+./securedrop-admin tailsconfig
+# then "ssh app" and make an account, log in, make sure it works
+```
+
+Now you're prepped. To test, log into both servers, and edit `/etc/apt/sources.list.d/apt_freedom_press.list`, replacing `apt.freedom.press` with `apt-qa.freedom.press`. No other changes are required.
+
+Once the release is available on apt-qa, run `sudo unattended-upgrades -d` to upgrade to the new release. Perform functional testing, and report any problems.
+
+For clean install preflight testing, the procedure is similar to the above:
+
+```
+# on dev workstation:
+molecule create -s libvirt-prod-focal
+# then log into Tails Admin VM
+# edit ~/Persistent/securedrop/install_files/ansible-base/roles/install-fpf-repo/defaults/main.yml 
+# and change "apt.freedom.press" to "apt-qa.freedom.press".
+# wait for the go-ahead from the RM, then proceed with install:
+./securedrop-admin install
+./securedrop-admin tailsconfig
+# then "ssh app" and make an account, log in, make sure it works
+```
+
