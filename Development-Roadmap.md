@@ -30,6 +30,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 ### Q4 2021
 - **Cross-project**
   - Onboard 2-3 new team members
+  - Onboard Outreachy intern
 - **SecureDrop Workstation:**
   - **Development:**
     - Ship Safe Deletion changes
