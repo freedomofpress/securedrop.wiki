@@ -34,11 +34,10 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **SecureDrop Workstation:**
   - **Development:**
     - Ship Safe Deletion changes
-    - Investigate pyqt -> pyside2 migration
+    - Add download-all feature
 - **SecureDrop Server:**
-    - Release SecureDrop 2.2.0
-    - Conclude accessibility improvements for JI/SI
-    - Support 11th-gen Intel chipsets for servers (kernel)
+    - Upgrade to Flask v2.0
+    - Update webserver config
 
 ### Q1 2022
 - **Cross-project**
