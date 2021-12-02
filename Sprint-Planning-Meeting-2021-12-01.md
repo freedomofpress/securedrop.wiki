@@ -64,7 +64,7 @@ What we're learning:
 - Work life balance (as always)
 - Reading about onion services atm
 
-2) Key dates and time commitments
+#### 2) Key dates and time commitments
 
 Work schedule notes:
 - Erik alternating 4*8+PTO / 4*10, always off Fridays
