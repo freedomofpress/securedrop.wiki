@@ -69,7 +69,7 @@ Support triage (first responder, escalating to others as warranted): Cory
 
 Release calendar: https://docs.google.com/document/d/1q9OUgrJIWstEr-OhewaWepiuS7X2ihqp4YZPvj0KZoM/edit#
 
-#### 4) Priorities for next sprint (proposed):
+#### 4) Priorities for next sprint
 
 1) Finalize spam mitgation changes for SecureDrop 2.3.0 and begin QA
 
