@@ -26,7 +26,7 @@ git clone https://github.com/freedomofpress/securedrop
 ```
 Once cloned, `git fetch --tags`, verify the tag for the release branch you are testing, and check out that tag.
 
-4. Manually edit `install_files/ansible_base/roles/install-fpf-repo/defaults/main.yml` to use:
+4. Manually edit `install_files/ansible-base/roles/install-fpf-repo/defaults/main.yml` to use:
 
 ```
 apt_repo_url: https://apt-test.freedom.press
