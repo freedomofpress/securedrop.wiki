@@ -26,17 +26,7 @@ git clone https://github.com/freedomofpress/securedrop
 ```
 Once cloned, `git fetch --tags`, verify the tag for the release branch you are testing, and check out that tag.
 
-4. Either run the ansible QA playbook:   
-```
-cd ~/Persistent/securedrop
-source admin/.venv3/bin/activate 
-cd install_files/ansible-base
-ansible-playbook -vv --diff securedrop-qa.yml
-```
-
-**OR**:
-
-Manually edit `install_files/ansible_base/roles/install-fpf-repo/defaults/main.yml` to use:
+4. Manually edit `install_files/ansible_base/roles/install-fpf-repo/defaults/main.yml` to use:
 
 ```
 apt_repo_url: https://apt-test.freedom.press
