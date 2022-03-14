@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.2.0 was released on February 17, 2022. It included accessibility and security improvements, expanded hardware support, and other bugfixes and enhancements.
+SecureDrop 2.2.1 was released on March 10, 2022. It was a bugfix release that included a Linux kernel update.
 
 ### SecureDrop Workstation Pilot
 
