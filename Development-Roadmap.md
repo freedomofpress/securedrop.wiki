@@ -27,13 +27,15 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 - **Cross-project**
   - Onboard new team members
 - **SecureDrop Workstation:**
-  - Seen/unseen
+  - Deleted user management improvements
+  - Read receipts for journalist replies
   - Make SecureDrop Client translatable via Weblate
-  - Ship Safe Deletion changes
-  - Add download-all feature
+  - Deletion performance improvements
+  - "Download conversation"
 - **SecureDrop Server:**
-  - Release SecureDrop 2.2.0
   - Upgrade to Flask v2.0
   - Update webserver config
   - Conclude accessibility improvements for JI/SI
   - Support 11th-gen Intel chipsets for servers (kernel)
+  - Release SecureDrop 2.2.0
+ 
