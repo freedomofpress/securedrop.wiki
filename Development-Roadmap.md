@@ -25,7 +25,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 ### Q1 2022
 - **Cross-project**
-  - Onboard 1-2 new team members
+  - Onboard new team members
 - **SecureDrop Workstation:**
   - **Development:**
     - Seen/unseen
