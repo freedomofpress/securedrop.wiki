@@ -69,8 +69,16 @@
     - ✔ Improve screen reader support for Journalist Interface and Source Interface
 
 ### Q4 2021
+- **Cross-project**
+  - ✔ Hire and onboard 2-3 new team members
+  - ✔ Onboard Outreachy intern
 - **SecureDrop Server:**
-    - ✘ Improvements to database integrity and constraints
+  - ✔ First round of accessibility improvements
+  - ✔ Increase robustness of Tails updates
+  - ✔ Improvements to session management
+  - ✔ Increase 2FA secret length
+  - ✔ Switch to TLSv1.3
+  - ✘ Improvements to database integrity and constraints
 
 
 ## 2020
