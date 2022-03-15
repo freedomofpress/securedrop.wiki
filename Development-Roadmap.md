@@ -21,23 +21,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 **SecureDrop Workstation:** an integrated workstation environment that can connect to a SecureDrop server. See the [securedrop-workstation](https://github.com/freedomofpress/securedrop-workstation) repository for more information.
 
-**⋯ = ongoing**\
-**✔ = completed**\
-**✘ = not completed**
-
 [[Roadmap/Archive]]
-
-### Q4 2021
-- **Cross-project**
-  - Onboard 2-3 new team members
-  - Onboard Outreachy intern
-- **SecureDrop Workstation:**
-  - **Development:**
-    - Ship Safe Deletion changes
-    - Add download-all feature
-- **SecureDrop Server:**
-    - Upgrade to Flask v2.0
-    - Update webserver config
 
 ### Q1 2022
 - **Cross-project**
@@ -46,7 +30,11 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - **Development:**
     - Seen/unseen
     - Make SecureDrop Client translatable via Weblate
+    - Ship Safe Deletion changes
+    - Add download-all feature
 - **SecureDrop Server:**
     - Release SecureDrop 2.2.0
+    - Upgrade to Flask v2.0
+    - Update webserver config
     - Conclude accessibility improvements for JI/SI
     - Support 11th-gen Intel chipsets for servers (kernel)
