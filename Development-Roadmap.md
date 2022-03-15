@@ -23,19 +23,23 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 [[Roadmap/Archive]]
 
+**⋯ = ongoing**\
+**✔ = completed**\
+**✘ = not completed**
+
 ### Q1 2022
 - **Cross-project**
-  - Onboard new team members
+  - ⋯ Onboard new team members
 - **SecureDrop Workstation:**
-  - Deleted user management improvements
-  - Read receipts for journalist replies
-  - Make SecureDrop Client translatable via Weblate
-  - Deletion performance improvements
-  - "Download conversation"
+  - ✔ Deleted user management improvements
+  - ⋯ Read receipts for journalist replies
+  - ⋯ Make SecureDrop Client translatable via Weblate
+  - ⋯ Deletion performance improvements
+  - ⋯ "Download conversation"
 - **SecureDrop Server:**
-  - Upgrade to Flask v2.0
-  - Update webserver config
-  - Conclude accessibility improvements for JI/SI
-  - Support 11th-gen Intel chipsets for servers (kernel)
-  - Release SecureDrop 2.2.0
+  - ✔ Deleted user management improvements
+  - ✔ Upgrade to Flask v2.0 
+  - ✔ Conclude accessibility improvements for JI/SI
+  - ✔ Support 11th-gen Intel chipsets for servers (kernel)
+  - ⋯ Spam management improvements
  
