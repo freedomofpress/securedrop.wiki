@@ -12,7 +12,7 @@ Unfortunately, QubesOS does not support booting VMs from external devices (rathe
 * When done, attach it to your Qubes machine, and spin up disposable VM, and attach the stick to that VM
 * Create a new HVM qube (a.k.a. "install your own OS"), deselect "install system from device" and select "launch settings after creation"
 * In the settings dialog, change the system storage size to match that of the USB stick you set up
-* Open a dom0 Terminal, and run `qvm-run -p $dispVM "sudo cat /dev/sda" | dd if=/dev/mapper/qubes_dom0-vm--$qubename-root`, replacing `$dispVM` with the name of your disposable VM and `$qubename` with the name of your qube. This will write the USB stick's contents to your qube's system disk
+* Open a dom0 Terminal, and run `qvm-run -p $dispVM "sudo cat /dev/sda" | sudo dd status=progress of=/dev/mapper/qubes_dom0-vm--$qubename-root`, replacing `$dispVM` with the name of your disposable VM and `$qubename` with the name of your qube. This will write the USB stick's contents to your qube's system disk
 * When the command finishes, you can shut down the disposable VM and remove the USB stick
 * Boot your new Tails qube
 * When the syslinux boot screen shows up, press tab to edit the boot parameters
