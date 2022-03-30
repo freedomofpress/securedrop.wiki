@@ -1,7 +1,7 @@
 ## Sprint Planning Meeting, SecureDrop, 2022-03-30
 ### Sprint timeframe: Mid-Day (PST) 2022-03-30 to Mid-Day (PST) 2022-04-13
 
-1) Review previous sprint priorities
+#### 1) Review previous sprint priorities
 
 - [x] Complete QA for SecureDrop 2.3.0 and release it
 
@@ -11,7 +11,7 @@ Current state: Released with one day delay to allow for additional translations
 
 Current state: PR is in great shape and ready for further testing
 
-2) Retrospective
+#### 2) Retrospective
 
 What worked well:
 - Server/Client hangouts, including focused architectural discussions on the agenda (+1+1+1)
@@ -37,7 +37,7 @@ What's still a mystery:
     - qubes in-place upgrade was pretty smooth for me, but haven't spent time testing https://github.com/freedomofpress/securedrop-workstation/pull/751 or troubleshooting sdw issues yet
 
 
-3) Key dates and time commitments
+#### 3) Key dates and time commitments
 
 - Erik alternating 4*8+PTO / 4*10, always off Fridays
 - Conor ~4*8 until April 30
@@ -60,23 +60,23 @@ What's still a mystery:
 - Vulnerabilities triage: Ro
 - Support triage: Kev
 
-4) Review top sprint priorities
+#### 4) Review top sprint priorities
 
 
-1) Get first round of Source Interface design updates to "Ready for Review"
+##### 1) Get first round of Source Interface design updates to "Ready for Review"
 
 Rationale: Precondition for the "flow inversion" work, which itself is expected to significantly simplify the user authentication story for sources.
 
 - Michael, Kev, Kunal
 - cfm available to chat about accessibility/screen-reader considerations
 
-2) Follow up with news organizations regarding spam mitigation and spam survey responses. That includes: encouraging folks to try new features & report results; clarifying questions re: survey.
+##### 2) Follow up with news organizations regarding spam mitigation and spam survey responses. That includes: encouraging folks to try new features & report results; clarifying questions re: survey.
 
 Rationale: Deletion performance continues to be a significant pain point for end users; faster deletion can help mitigate spam.
 
 - Kev, Abigail, Michael, (Erik - but don't schedule around me)
 
-3) QA and ship SecureDrop Workstation and SecureDrop Client releases
+##### 3) QA and ship SecureDrop Workstation and SecureDrop Client releases
 
 Prioritization for changes yet to land:
 - Highest: Deletion performance improvement
@@ -86,4 +86,4 @@ Allie, Ro, Cory, Erik (QA)
 
 Rationale: This will be our first set of releases following the new "release train" model, which will always take priority over non-critical ongoing work.
 
-4) Board review (if there is time)
+#### 4) Board review
