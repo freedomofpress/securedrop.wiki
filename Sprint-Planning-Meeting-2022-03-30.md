@@ -63,20 +63,20 @@ What's still a mystery:
 #### 4) Review top sprint priorities
 
 
-##### 1) Get first round of Source Interface design updates to "Ready for Review"
+##### Get first round of Source Interface design updates to "Ready for Review"
 
 Rationale: Precondition for the "flow inversion" work, which itself is expected to significantly simplify the user authentication story for sources.
 
 - Michael, Kev, Kunal
 - cfm available to chat about accessibility/screen-reader considerations
 
-##### 2) Follow up with news organizations regarding spam mitigation and spam survey responses. That includes: encouraging folks to try new features & report results; clarifying questions re: survey.
+##### Follow up with news organizations regarding spam mitigation and spam survey responses. That includes: encouraging folks to try new features & report results; clarifying questions re: survey.
 
 Rationale: Deletion performance continues to be a significant pain point for end users; faster deletion can help mitigate spam.
 
 - Kev, Abigail, Michael, (Erik - but don't schedule around me)
 
-##### 3) QA and ship SecureDrop Workstation and SecureDrop Client releases
+##### QA and ship SecureDrop Workstation and SecureDrop Client releases
 
 - Allie, Ro, Cory, Erik (QA)
 
