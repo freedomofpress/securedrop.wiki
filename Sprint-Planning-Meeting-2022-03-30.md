@@ -39,7 +39,7 @@ What's still a mystery:
 
 #### 3) Key dates and time commitments
 
-- Erik alternating 4*8+PTO / 4*10, always off Fridays
+- Erik alternating `4*8+PTO` / `4*10`, always off Fridays
 - Conor ~4*8 until April 30
 - Cory @ 4*10 Mon-Thu
 - Allie @ 3*10 Mon-Wed
