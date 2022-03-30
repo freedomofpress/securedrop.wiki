@@ -78,11 +78,12 @@ Rationale: Deletion performance continues to be a significant pain point for end
 
 ##### 3) QA and ship SecureDrop Workstation and SecureDrop Client releases
 
+- Allie, Ro, Cory, Erik (QA)
+
 Prioritization for changes yet to land:
 - Highest: Deletion performance improvement
 - High: Token reuse on logout/login
 
-Allie, Ro, Cory, Erik (QA)
 
 Rationale: This will be our first set of releases following the new "release train" model, which will always take priority over non-critical ongoing work.
 
