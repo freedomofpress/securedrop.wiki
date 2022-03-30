@@ -86,6 +86,6 @@ Allie, Ro, Cory, Erik (QA)
 
 Rationale: This will be our first set of releases following the new "release train" model, which will always take priority over non-critical ongoing work.
 
-#### 4) Board review
+#### 5) Board review
 
 https://github.com/orgs/freedomofpress/projects/1
