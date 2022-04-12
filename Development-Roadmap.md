@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.3.0 was released on March 29, 2022. In addition to other bugfixes and improvements, it included functionality to restrict the use of tor2web proxies, discourage automated submissions, and enable administrators to set simple message filters.
+SecureDrop 2.3.1 was released on April 11, 2022. It was a bugfix release, fixing performance issues for instances with large source keyrings and a bug in 2.3.0 preventing locale switching on the `/generate` page.
 
 ### SecureDrop Workstation Pilot
 
