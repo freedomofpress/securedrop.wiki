@@ -89,7 +89,7 @@ What's still a mystery:
 - Giulio ~20 hours/week 
 - Gonzalo on break, probably back in late April
 - Ro ? some PTO in May, TBD
-- Abigail's medical appointments: 4/25 10:30-12:30, 5/9 8am-11am, and a few more that are getting scheduled this week.
+- Abigail's OOO appointments: 4/25 10:30-12:30, 5/9 8am-11am, and a few more that are getting scheduled this week.
 - KOG offset 1/2 day of weekend QA time tmw (04/14)
 - Michael PTO tomorrow (04/14) for travel
 
