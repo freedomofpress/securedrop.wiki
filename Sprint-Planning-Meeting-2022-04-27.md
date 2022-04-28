@@ -57,7 +57,7 @@ What's still a mystery:
 ```
 2022-04-28   : Conor's last day :-(
 2022-05-03   : Tails 4.30 or 5.0 (see https://tails.boum.org/contribute/calendar/)
-            QA begins for SecureDrop 2.4.0
+               QA begins for SecureDrop 2.4.0
 
 After sprint:
 
