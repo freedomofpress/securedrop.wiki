@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.3.1 was released on April 11, 2022. It was a bugfix release, fixing performance issues for instances with large source keyrings and a bug in 2.3.0 preventing locale switching on the `/generate` page.
+SecureDrop 2.3.2 was released on May 5, 2022. It was a maintenance release, adding support for Tails 5.0-based journalist and admin workstations.
 
 ### SecureDrop Workstation Pilot
 
