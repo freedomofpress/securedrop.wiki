@@ -37,15 +37,22 @@ apt_repo_pubkey_files:
 
 5. `cd ~/Persistent/securedrop/install_files/ansible-base/` and copy in the required .asc files, and optionally, copy the `site-specific` file into `./group_vars/all/` (this will pre-populate your previous configuration during setup, and save you some time and typing).
  
-To configure and install SecureDrop, run:
+    To configure and install SecureDrop, run:
 
-```
-cd ~/Persistent/securedrop
-./securedrop-admin setup
-./securedrop-admin sdconfig
-./securedrop-admin install
-./securedrop-admin tailsconfig
-```
+
+    ```
+    cd ~/Persistent/securedrop
+    ./securedrop-admin setup
+    ./securedrop-admin sdconfig
+    ./securedrop-admin install
+    ./securedrop-admin tailsconfig
+    ```
+
+    During `install`, if `apt-get update` fails, you'll need to do something like this against each server to inject `apt-test`'s signing key manually:
+
+    ```
+    cat install_files/ansible-base/roles/install-fpf-repo/files/apt-test-signing-key.pub | ssh sdadmin@10.137.0.50 sudo apt-key add
+    ```
 
 6. Kernel Testing. On app server:
 
