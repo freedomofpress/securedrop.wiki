@@ -1,4 +1,4 @@
-## Sprint Planning Meeting, SecureDrop, 2022-05-24
+## Sprint Planning Meeting, SecureDrop, 2022-05-25
 ### Sprint Timeframe: Mid-Day (PST) 2022-05-25 to Mid-Day (PST) 2022-06-08
 
 #### 1) Review previous sprint priorities
