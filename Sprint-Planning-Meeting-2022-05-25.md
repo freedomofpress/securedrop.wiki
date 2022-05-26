@@ -77,6 +77,7 @@ What's still a mystery:
 
 ```
 2022-05-26/27           : Kunal PTO
+2022-05-30              : US holiday (Memorial Day)
 2022-05-31              : SecureDrop.org blog post: SecureDrop Client translation
 TBD                     : SDW RPM release (Fedora) and keyring update
 2022-05-31              : QA begins for SecureDrop Workstation releases
