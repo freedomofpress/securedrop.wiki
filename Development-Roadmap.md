@@ -25,13 +25,11 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 **⋯ = ongoing**\
 **✔ = completed**\
-**✘ = not completed**
 
 ### Q1 2022
 - **Cross-project**
   - ✔ Onboard new team members
 - **SecureDrop Workstation:**
-  - ✔ Deleted user management improvements
   - ⋯ Read receipts for journalist replies
   - ⋯ Make SecureDrop Client translatable via Weblate
   - ⋯ Deletion performance improvements
@@ -41,5 +39,25 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - ✔ Upgrade to Flask v2.0 
   - ✔ Conclude accessibility improvements for JI/SI
   - ✔ Support 11th-gen Intel chipsets for servers (kernel)
-  - ⋯ Spam management improvements
+  - ✔ Spam management improvements
  
+### Q2 2022
+- **Cross-project**
+  - ✔ Onboard new team members
+- **SecureDrop Workstation:**
+  - ✔ Read receipts for journalist replies 
+  - ✔ Make SecureDrop Client translatable via Weblate
+  - ✔ Deletion performance improvements
+  - ✔ "Download conversation"
+  - ✔ fedora-35
+  - ⋯ Qubes 4.1 compatibility
+  - ⋯ Signing key udpate
+- **SecureDrop Server:**
+  - ✔ Source Interface design standardization
+  - ✔ Allow removal of unsupported languages
+  - ✔ 2FA security fixes
+  - ✔ Signing key update
+  - ✔ demo.securedrop.org improvements (deployment branch; landing page contents in public repo)
+  - ⋯ Inverted sign-in flow for Source Interface
+  - ⋯ Unified sessions for Journalist Interface and API
+  - ⋯ Functional test refactoring (community contribution)
