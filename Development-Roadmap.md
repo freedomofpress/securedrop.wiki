@@ -24,7 +24,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 [[Roadmap/Archive]]
 
 **⋯ = ongoing**\
-**✔ = completed**\
+**✔ = completed**
 
 ### Q1 2022
 - **Cross-project**
