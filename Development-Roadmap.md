@@ -57,6 +57,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - ✔ Allow removal of unsupported languages
   - ✔ 2FA security fixes
   - ✔ Signing key update
+  - ✔ Source keyring management improvements
   - ✔ demo.securedrop.org improvements (deployment branch; landing page contents in public repo)
   - ⋯ Inverted sign-in flow for Source Interface
   - ⋯ Unified sessions for Journalist Interface and API
