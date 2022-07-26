@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.4.0 was released on May 24 2022. On top of several bugfixes and other improvements, the frontend of the source interface was refactored and its design updated, improving usability and accessibility. This release also introduces support for using SecureDrop in Portuguese (Portugal), thanks to a volunteer translator.
+SecureDrop 2.4.1 was released on July 20 2022. It included a fix for a bug that prevented initial messages with non-ASCII characters if the codename filter feature was enabled on the Source Interface.
 
 ### SecureDrop Workstation Pilot
 
