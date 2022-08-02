@@ -12,7 +12,8 @@ However, if the kernel does load but networking support is not available, it may
 - edit `/etc/apt/sources.list.d/apt_freedom_press.list`, adding `preview` after `main`, so that it looks as follows:
 
 ```
-deb [arch=amd64] https://apt.freedom.press/ focal main preview
+deb [arch=amd64] https://apt.freedom.press/ focal main
+deb [arch=amd64] https://apt.freedom.press/ focal preview
 ```
 
 - run `apt update`
