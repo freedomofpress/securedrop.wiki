@@ -35,7 +35,7 @@ deb [arch=amd64] https://apt.freedom.press/ focal main preview
 
 - reboot the server with `shutdown -r now`
 
-The server should come back up with the 5.15.57 kernel. If the kernel panics, the system will reboot after 5 seconds into the 5.15.26 kernel. Wait for the server to be available again, reconnect, and check the kernel version with `uname -r`. If you experience issues connecting to the server, or are connected locally, you can verify connectivity via a command such as `sudo host freedom.press`.
+The server should come back up with the 5.15.57 kernel, run `uname -r` to verify. If the kernel panics, the system will reboot after 5 seconds into the 5.15.26 kernel. Wait for the server to be available again, reconnect, and check the kernel version with `uname -r`. If you experience issues connecting to the server, or are connected locally, you can verify connectivity via a command such as `sudo host freedom.press`.
 
 To revert to the current non-preview kernel:
     
