@@ -17,7 +17,7 @@ Then
 - Delete the old `securedrop` repo from this Admin USB 
 - Delete `~/.ssh/known_hosts` and `.ssh/config` (assuming this Admin USB's SSH key is not being used for anything else)    
 
-2. Download and verify Ubuntu Server and perform a clean Ubuntu install (http://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso) on hardware; configure Ubuntu Server as per the standard SecureDrop install process. 
+2. Download and verify Ubuntu Server and perform a clean Ubuntu install (http://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso) on hardware; configure Ubuntu Server as per the standard SecureDrop install process, including copying over SSH keys. 
 
 3. 
 ```
