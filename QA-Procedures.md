@@ -35,6 +35,8 @@ apt_repo_pubkey_files:
     - apt-test-signing-key.pub
 ```
 
+5. Copy the apt-test signing key via `scp install_files/ansible-base/roles/install-fpf-repo/files/apt-test-signing-key.pub <sd admin>@<server ip>:` to both servers, ssh to the servers, and install it via `cat apt-test-signing-key.pub | sudo apt-key add -`.
+
 5. `cd ~/Persistent/securedrop/install_files/ansible-base/` and copy in the required .asc files, and optionally, copy the `site-specific` file into `./group_vars/all/` (this will pre-populate your previous configuration during setup, and save you some time and typing).
  
     To configure and install SecureDrop, run:
