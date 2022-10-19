@@ -48,10 +48,10 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - ✔ Read receipts for journalist replies 
   - ✔ Make SecureDrop Client translatable via Weblate
   - ✔ Deletion performance improvements
-  - ✔ "Download conversation"
+  - ⋯ "Download conversation"
   - ✔ fedora-35
-  - ⋯ Qubes 4.1 compatibility
-  - ⋯ Signing key udpate
+  - ✔ Qubes 4.1 compatibility
+  - ✔ Signing key udpate
 - **SecureDrop Server:**
   - ✔ Source Interface design standardization
   - ✔ Allow removal of unsupported languages
@@ -60,5 +60,5 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
   - ✔ Source keyring management improvements
   - ✔ demo.securedrop.org improvements (deployment branch; landing page contents in public repo)
   - ⋯ Inverted sign-in flow for Source Interface
-  - ⋯ Unified sessions for Journalist Interface and API
-  - ⋯ Functional test refactoring (community contribution)
+  - ✔ Unified sessions for Journalist Interface and API
+  - ✔ Functional test refactoring (community contribution)
