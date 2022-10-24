@@ -20,9 +20,9 @@ Please join us in our [Gitter chatroom](https://gitter.im/freedomofpress/secured
 * Also consider checking out the [Source Guide](https://docs.securedrop.org/en/latest/source.html) and [Journalist Guide](https://docs.securedrop.org/en/latest/journalist.html) to see how users interact with SecureDrop. 
 
 * Watch our previous presentations about the next generation of SecureDrop, the SecureDrop Workstation:
-** [Qubes Summit, September 2022: Building secure applications with Qubes OS](https://youtu.be/hkWWz3xGqS8?t=4722)
-** [FPF, August 2020: A virtual event with The Guardian's Head of Investigations](https://www.youtube.com/watch?v=1mI3uQnXPdM)
-** [USENIX Enigma, January 2020]: Next-Generation SecureDrop](https://www.youtube.com/watch?v=Z7BkdhO8P2I)
+  * [Qubes Summit, September 2022: Building secure applications with Qubes OS](https://youtu.be/hkWWz3xGqS8?t=4722)
+  * [FPF, August 2020: A virtual event with The Guardian's Head of Investigations](https://www.youtube.com/watch?v=1mI3uQnXPdM)
+  * [USENIX Enigma, January 2020: Next-Generation SecureDrop](https://www.youtube.com/watch?v=Z7BkdhO8P2I)
 
 ## How you can contribute to SecureDrop
  
