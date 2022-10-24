@@ -37,7 +37,6 @@ Check out repos for the hackathon:
 * [SecureDrop client repository](https://github.com/freedomofpress/securedrop-client/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) - Python + Qt
   - [Getting Started](https://github.com/freedomofpress/securedrop-client#getting-started) - x86 Linux or macOS required, Qubes is optional for development
 * [securedrop.org website](https://github.com/freedomofpress/securedrop.org/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) - Python/Django
-* [SecureDrop UX repository](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) - no coding necessary! 
 
 These tickets have been triaged to be relatively simple for the
 hackathon, but if there are other tickets you find interesting, comment in chat, on 
