@@ -1,5 +1,3 @@
-# reStructuredText & Sphinx Cheatsheet
-
 ## Styles
 
 ```
