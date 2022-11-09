@@ -1,6 +1,7 @@
 Welcome to the SecureDrop wiki! This wiki is used for public planning documents and meeting minutes primarily of interest to the developers. For documentation, see: https://docs.securedrop.org/
 
 You will find here:
+* [[Repository map]] - how to navigate this repository
 * [[Development Roadmap]] - for concise information about coming releases and prototyping work
 * [[Standup Notes]] - for notes from our daily standup Monday, Tuesday, Wednesday, Thursday, Friday. (Thursdays are extended to 30 minutes to allow for small updates and issue/PR triage; Fridays are asynchronous.)
 * [[Tech Meeting Notes]] - for notes from biweekly tech meetings
