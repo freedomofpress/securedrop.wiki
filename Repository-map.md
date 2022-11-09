@@ -64,7 +64,7 @@
 | `├── i18n.py` | Helper for determining which languages to offer and serve to users |
 | `├── i18n_tool.py` | Maintainer's tool for updating translations |
 | `├── journalist_app` | Journalist Interface (JI) web application code |
-| `├── journalist.py | Helper for serving the Journalist Interface |
+| `├── journalist.py` | Helper for serving the Journalist Interface |
 | `├── journalist_templates` | Journalist Interface (JI) Jinja2 templates |
 | `├── loaddata.py` | Load dummy test data into a development environment |
 | `├── management` | Custom commands available via `manage.py ` |
@@ -82,7 +82,7 @@
 | `├── server_os.py` | Server metadata returned by the API |
 | `├── setup.py` | Setuptools config file |
 | `├── source_app` | Source Interface (SI) web application code |
-| `├── source.py | Helper for serving the Source Interface |
+| `├── source.py` | Helper for serving the Source Interface |
 | `├── source_templates` | Source Interface (SI) Jinja2 templates |
 | `├── source_user.py` | Source authentication |
 | `├── specialstrings.py` | Dummy data for `loaddata.py` |
