@@ -6,8 +6,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 ## Current project status
 
 ### Most recent release
-
-SecureDrop 2.5.0 was released on Oct 18 2022.  In addition to other fixes and improvements, it included new server-side session handling for the Journalist Interface and API, updates to production dependencies, and miscellaneous improvements in the Source and Journalist interfaces. For more information, see the [full list of SecureDrop releases](https://github.com/freedomofpress/securedrop/releases).
+SecureDrop 2.5.1 was released on December 8, 2022. It included user and permissions-related changes. For more information, see the [full list of SecureDrop releases](https://github.com/freedomofpress/securedrop/releases).
 
 ### SecureDrop Workstation Pilot
 
