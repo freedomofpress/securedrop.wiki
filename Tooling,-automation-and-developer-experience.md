@@ -7,3 +7,27 @@
 - We should use tool-specific configuration (e.g. Black, pytest) rather than committing complex command invocations to Make targets.
     - Makes it easier for new developers who already have experience using the tool to also use the tool here.
     - Helps with other tooling, e.g. IDEs that know how to use the tool in the standard way (e.g. PyCharm can run `black` to autoformat every time you save a file), but won't know about our wrapper that contains our configuration arguments.
+
+## CI overview
+
+Across projects/repositories, we use CI to accomplish the following tasks in the following ways (including the following exceptions/gaps):
+
+| Repository | `securedrop` | `securedrop-client` | ... |
+| --- | --- | --- | --- |
+| CI image |
+| Python version
+| Runs ShellCheck |
+| ...on any and all shell files present, or passes if none |
+| Runs mypy |
+| ...in strict mode, including Qt |
+| Runs Black |
+| Runs isort |
+| Runs flake8 |
+| Runs safety |
+| Extracts source strings for localization |
+| ...if `babel.cfg` is present, otherwise passes |
+| Caches CI jobs |
+| CI jobs are grouped in workflows |
+| CI jobs are parameterized in matrices |
+
+## Tooling overview
