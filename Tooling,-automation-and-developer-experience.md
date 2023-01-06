@@ -5,6 +5,9 @@ This page serves two purposes:
     * This is in contrast to any given repository's readme, which describes *concretely* how to use these tools in that context.
 2. Track (a) inconsistencies to resolve across repositories and (b) new features, goals, or principles to implement.
 
+While some of this material may eventually be reflected in the [developer documentation](https://github.com/freedomofpress/securedrop-dev-docs), for now it is a (public) "living document" rather than a releasable documentation artifact.
+
+
 ## Goals and principles
 - It should be easy to run the same thing that CI is running.  Conversely, CI runs what you're running locally.
 - Standard tooling (e.g. ShellCheck) should be available opportunistically: even if a project has no shell scripts *yet*, ShellCheck should kick in automatically if it acquires one.
