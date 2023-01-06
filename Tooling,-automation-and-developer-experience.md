@@ -52,3 +52,6 @@ Across projects/repositories, we use Makefiles and shell scripts to accomplish t
 | Lint (etc.)                      |
 | Run tests                        | `make test`      | `make test`         |
 | ...                              |
+
+### requirements.txt management
+Makefile targets, wrapper scripts and layout of requirements.txt files...
