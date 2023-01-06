@@ -22,34 +22,34 @@ While some of this material may eventually be reflected in the [developer docume
 
 Across projects/repositories, we use CI to accomplish the following tasks in the following ways (including the following exceptions/gaps):
 
-| Repository | `securedrop` | `securedrop-client` | ... |
-| --- | --- | --- | --- |
-| CI image |
-| Python version
-| Runs ShellCheck |
-| ...on any and all shell files present, or passes if none |
-| Runs mypy |
-| ...in strict mode, including Qt |
-| Runs Black |
-| Runs isort |
-| Runs flake8 |
-| Runs safety |
-| Extracts source strings for localization |
-| ...if `babel.cfg` is present, otherwise passes |
-| Caches CI jobs |
-| CI jobs are grouped in workflows |
-| CI jobs are parameterized in matrices |
-| ... |
+| Repository                                               | `securedrop` | `securedrop-client` | `securedrop-proxy`           | `securedrop-export` | `securedrop-log` |
+|----------------------------------------------------------|--------------|---------------------|------------------------------|---------------------|------------------|
+| CI image                                                 |              | `debian`            | `circleci/python:3.7-buster` | `debian`            | `debian`         |
+| Python version                                           |              |                     |                              |                     |                  |
+| Runs ShellCheck                                          |              |                     |                              |                     |                  |
+| ...on any and all shell files present, or passes if none |              |                     |                              |                     |                  |
+| Runs mypy                                                |              |                     |                              |                     |                  |
+| ...in strict mode, including Qt                          |              |                     |                              |                     |                  |
+| Runs Black                                               |              |                     |                              |                     |                  |
+| Runs isort                                               |              |                     |                              |                     |                  |
+| Runs flake8                                              |              |                     |                              |                     |                  |
+| Runs safety                                              |              |                     |                              |                     |                  |
+| Extracts source strings for localization                 |              |                     |                              |                     |                  |
+| ...if `babel.cfg` is present, otherwise passes           |              |                     |                              |                     |                  |
+| Caches CI jobs                                           |              |                     |                              |                     |                  |
+| CI jobs are grouped in workflows                         |              |                     |                              |                     |                  |
+| CI jobs are parameterized in matrices                    |              |                     |                              |                     |                  |
+| ...                                                      |              |                     |                              |                     |                  |
 
 ## Tooling overview
 
 Across projects/repositories, we use Makefiles and shell scripts to accomplish the following tasks in the following ways (including the following exceptions/gaps):
 
-| Repository | `securedrop` | `securedrop-client` | ... |
-| --- | --- | --- | --- |
-| Create a Python venv | `make venv` | `make venv` |
-| Set up Git hooks | `make add-hooks` | `make hooks` |
-| Run in a development environment | `make dev` | `./run.sh` |
-| Lint (etc.) |
-| Run tests | `make test` | `make test` |
-| ... |
+| Repository                       | `securedrop`     | `securedrop-client` | ... |
+|----------------------------------|------------------|---------------------|-----|
+| Create a Python venv             | `make venv`      | `make venv`         |
+| Set up Git hooks                 | `make add-hooks` | `make hooks`        |
+| Run in a development environment | `make dev`       | `./run.sh`          |
+| Lint (etc.)                      |
+| Run tests                        | `make test`      | `make test`         |
+| ...                              |
