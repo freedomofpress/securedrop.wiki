@@ -22,23 +22,23 @@ While some of this material may eventually be reflected in the [developer docume
 
 Across projects/repositories, we use CI to accomplish the following tasks in the following ways (including the following exceptions/gaps):
 
-| Repository                                               | `securedrop` | `securedrop-client`           | `securedrop-proxy`            | `securedrop-export`                         | `securedrop-log`              |
-|----------------------------------------------------------|--------------|-------------------------------|-------------------------------|---------------------------------------------|-------------------------------|
-| CI image                                                 |              | `debian`                      | `circleci/python:3.7-buster`  | `debian`                                    | `debian`                      |
-| Python version                                           |              |                               |                               |                                             |                               |
-| Runs ShellCheck                                          |              |                               |                               |                                             |                               |
-| ...on any and all shell files present, or passes if none |              |                               |                               |                                             |                               |
-| Runs mypy                                                |              | yes, config in Makefile       | yes, config in Makefile       | ‼️no                                        | ‼️no                          |
-| ...in strict mode, including Qt                          |              |                               |                               |                                             |                               |
-| Runs Black+isort                                         |              | yes                           | yes, config in Makefile       | yes black w/ config in Makefile, ‼️no isort | ‼️no                          |
-| Runs flake8                                              |              | yes                           | yes                           | yes                                         | ‼️no                          |
-| Runs safety                                              |              | yes, complex Makefile command | yes, complex Makefile command | yes, complex Makefile command               | yes, complex Makefile command |
-| Extracts source strings for localization                 |              | yes                           | no                            | no                                          | no                            |
-| ...if `babel.cfg` is present, otherwise passes           |              |                               |                               |                                             |                               |
-| Caches CI jobs                                           |              |                               |                               |                                             |                               |
-| CI jobs are grouped in workflows                         |              |                               |                               |                                             |                               |
-| CI jobs are parameterized in matrices                    |              |                               |                               |                                             |                               |
-| ...                                                      |              |                               |                               |                                             |                               |
+| Repository                                               | `securedrop`                           | `securedrop-client`           | `securedrop-proxy`            | `securedrop-export`                         | `securedrop-log`              |
+|----------------------------------------------------------|----------------------------------------|-------------------------------|-------------------------------|---------------------------------------------|-------------------------------|
+| CI image                                                 |                                        | `debian`                      | `circleci/python:3.7-buster`  | `debian`                                    | `debian`                      |
+| Python version                                           |                                        |                               |                               |                                             |                               |
+| Runs ShellCheck                                          | yes                                    |                               |                               |                                             |                               |
+| ...on any and all shell files present, or passes if none |                                        |                               |                               |                                             |                               |
+| Runs mypy                                                | yes, config partially in shell wrapper | yes, config in Makefile       | yes, config in Makefile       | ‼️no                                        | ‼️no                          |
+| ...in strict mode, including Qt                          |                                        |                               |                               |                                             |                               |
+| Runs Black+isort                                         | yes, config in Makefile                | yes                           | yes, config in Makefile       | yes black w/ config in Makefile, ‼️no isort | ‼️no                          |
+| Runs flake8                                              | yes                                    | yes                           | yes                           | yes                                         | ‼️no                          |
+| Runs safety                                              | yes, complex Makefile command          | yes, complex Makefile command | yes, complex Makefile command | yes, complex Makefile command               | yes, complex Makefile command |
+| Extracts source strings for localization                 |                                        | yes                           | no                            | no                                          | no                            |
+| ...if `babel.cfg` is present, otherwise passes           |                                        |                               |                               |                                             |                               |
+| Caches CI jobs                                           | yes, but inefficiently                 |                               |                               |                                             |                               |
+| CI jobs are grouped in workflows                         |                                        |                               |                               |                                             |                               |
+| CI jobs are parameterized in matrices                    |                                        |                               |                               |                                             |                               |
+| ...                                                      |                                        |                               |                               |                                             |                               |
 
 ## Tooling overview
 
