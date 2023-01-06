@@ -31,3 +31,13 @@ Across projects/repositories, we use CI to accomplish the following tasks in the
 | CI jobs are parameterized in matrices |
 
 ## Tooling overview
+
+Across projects/repositories, we use Makefiles and shell scripts to accomplish the following tasks in the following ways (including the following exceptions/gaps):
+
+| Repository | `securedrop` | `securedrop-client` | ... |
+| --- | --- | --- | --- |
+| Create a Python venv | `make venv` | `make venv` |
+| Set up Git hooks | `make add-hooks` | `make hooks` |
+| Run in a development environment | `make dev` | `./run.sh` |
+| Lint (etc.) |
+| Run tests | `make test` | `make test` |
