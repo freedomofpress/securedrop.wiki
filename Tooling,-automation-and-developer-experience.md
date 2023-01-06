@@ -55,3 +55,23 @@ Across projects/repositories, we use Makefiles and shell scripts to accomplish t
 
 ### requirements.txt management
 Makefile targets, wrapper scripts and layout of requirements.txt files...
+
+#### safety
+Here's what we have in securedrop-client:
+```makefile
+IGNORED_VULNERABILITIES ?= "51668"
+
+.PHONY: safety
+safety: ## Runs `safety check` to check python dependencies for vulnerabilities
+	pip install --upgrade safety && \
+		for req_file in `find . -type f -wholename '*requirements.txt'`; do \
+			echo "Checking file $$req_file" \
+			&& safety check --full-report --ignore $(IGNORED_VULNERABILITIES) -r $$req_file \
+			&& echo -e '\n' \
+			|| exit 1; \
+		done
+```
+* only client uses "IGNORED_VULNERABILITIES", the other components don't
+* A simpler way to write this is `cat requirements/*requirements.txt | safety check --full-report`.
+* Also unclear if safety should be pinned or not.
+* Why do we not use the policy file thing? https://docs.pyup.io/docs/safety-20-policy-file What about the new project.json?
