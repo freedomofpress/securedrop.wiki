@@ -1,4 +1,11 @@
-# Goals and principles
+*Work in progress*
+
+This page serves two purposes:
+1. Describe *abstractly* what our interactive (CLI) and automated (CI) tools are for across the repositories that compose the SecureDrop project.
+    * This is in contrast to any given repository's readme, which describes *concretely* how to use these tools in that context.
+2. Track (a) inconsistencies to resolve across repositories and (b) new features, goals, or principles to implement.
+
+## Goals and principles
 - It should be easy to run the same thing that CI is running.  Conversely, CI runs what you're running locally.
 - Standard tooling (e.g. ShellCheck) should be available opportunistically: even if a project has no shell scripts *yet*, ShellCheck should kick in automatically if it acquires one.
 - We're using Make as a command-runner, not for any real build logic.
@@ -29,6 +36,7 @@ Across projects/repositories, we use CI to accomplish the following tasks in the
 | Caches CI jobs |
 | CI jobs are grouped in workflows |
 | CI jobs are parameterized in matrices |
+| ... |
 
 ## Tooling overview
 
@@ -41,3 +49,4 @@ Across projects/repositories, we use Makefiles and shell scripts to accomplish t
 | Run in a development environment | `make dev` | `./run.sh` |
 | Lint (etc.) |
 | Run tests | `make test` | `make test` |
+| ... |
