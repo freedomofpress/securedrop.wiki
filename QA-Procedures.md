@@ -1,5 +1,25 @@
 # Release QA
 
+## Localization QA
+
+On `securedrop-i18n@i18n`, you can check for unwrapped strings (e.g., `"foo"` instead of `gettext("foo")`) by enabling and switching to the Esperanto ["pseudolocale"](https://docs.weblate.org/en/latest/admin/addons.html#pseudolocale-generation) ([sorry](https://github.com/freedomofpress/securedrop/issues/6690#issuecomment-1381189410), Esperantists):
+
+```patch
+--- a/securedrop/i18n.json
++++ b/securedrop/i18n.json
+@@ -1,5 +1,9 @@
+ {
+   "supported_locales": {
++    "eo": {
++      "name": "Esperanto",
++      "deoktop": "eo"
++    },
+     "ca": {
+       "name": "Catalan",
+       "desktop": "ca"
+```
+
+Any `foo` that doesn't show up like `[!foo!]` is unwrapped.
 
 ## RC QA 
 
