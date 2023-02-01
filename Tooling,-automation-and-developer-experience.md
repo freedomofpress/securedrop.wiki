@@ -27,14 +27,14 @@ Across projects/repositories, we use CI to accomplish the following tasks in the
 | -------------------------------------------------------- | -------------------------------------- | ----------------------------- | ----------------------------- | ----------------------------------------- | ----------------------------- | ------------------------ | --------------------------------- |
 | CI image                                                 |                                        | `debian`                      | `circleci/python:3.7-buster`  | `debian`                                  | `debian`                      |                          | `fedora`                          |
 | Python version                                           |                                        |                               |                               |                                           |                               |                          |                                   |
-| Runs ShellCheck                                          | yes                                    |                               |                               |                                           |                               |                          | yes                               |
+| Checks ShellCheck                                        | yes                                    |                               |                               |                                           |                               |                          | yes                               |
 | ...on any and all shell files present, or passes if none |                                        |                               |                               |                                           |                               |                          |                                   |
-| Runs mypy                                                | yes, config partially in shell wrapper | yes, config in Makefile       | yes, config in Makefile       | no                                        | no                            |                          | no                                |
+| Checks mypy                                              | yes, config partially in shell wrapper | yes, config in Makefile       | yes, config in Makefile       | no                                        | no                            |                          | no                                |
 | ...in strict mode, including Qt                          |                                        |                               |                               |                                           |                               |                          |                                   |
 | Runs tests via pytest                                    | yes                                    | yes, with xvfb-run            | no, unittest                  | yes                                       | no, unittest                  | no, unittest             | yes, with xvfb-run                |
-| Runs Black+isort                                         | yes, config in Makefile                | yes                           | yes, config in Makefile       | yes black w/ config in Makefile, no isort | no                            |                          | yes, black has config in Makefile |
+| Checks Black+isort                                       | yes, config in Makefile                | yes                           | yes, config in Makefile       | yes black w/ config in Makefile, no isort | no                            |                          | yes, black has config in Makefile |
 | Runs flake8                                              | yes                                    | yes                           | yes                           | yes                                       | no                            |                          | yes                               |
-| Runs safety                                              | yes, complex Makefile command          | yes, complex Makefile command | yes, complex Makefile command | yes, complex Makefile command             | yes, complex Makefile command |                          | no (but no prod deps)             |
+| Checks safety                                            | yes, complex Makefile command          | yes, complex Makefile command | yes, complex Makefile command | yes, complex Makefile command             | yes, complex Makefile command |                          | no (but no prod deps)             |
 | Extracts source strings for localization                 |                                        | yes                           | no                            | no                                        | no                            |                          | no                                |
 | ...if `babel.cfg` is present, otherwise passes           |                                        |                               |                               |                                           |                               |                          |                                   |
 | Caches CI jobs                                           | yes, but inefficiently                 |                               |                               |                                           |                               |                          |                                   |
@@ -46,14 +46,26 @@ Across projects/repositories, we use CI to accomplish the following tasks in the
 
 Across projects/repositories, we use Makefiles and shell scripts to accomplish the following tasks in the following ways (including the following exceptions/gaps):
 
-| Repository                       | `securedrop`     | `securedrop-client` | ... |
-| -------------------------------- | ---------------- | ------------------- | --- |
-| Create a Python venv             | `make venv`      | `make venv`         |
-| Set up Git hooks                 | `make add-hooks` | `make hooks`        |
-| Run in a development environment | `make dev`       | `./run.sh`          |
-| Lint (etc.)                      |
-| Run tests                        | `make test`      | `make test`         |
-| ...                              |
+| Repository                              | `securedrop`                                   | `securedrop-client` | `securedrop-proxy` | `securedrop-export` | `securedrop-log` | `securedrop-workstation` | `securedrop-updater` |
+| --------------------------------------- | ---------------------------------------------- | ------------------- | ------------------ | ------------------- | ---------------- | ------------------------ | -------------------- |
+| Self-documenting                        | `make help`                                    |
+| Run in a development environment        | `make dev[-tor]`, via script via Docker        | `./run.sh`          |
+| Run in a staging environment            | `make staging`, via script/Molecule            |
+| Create a Python venv                    | `make venv`                                    | `make venv`         |
+| Set up Git hooks                        | `make hooks` (via `make venv`)                 | `make hooks`        |
+| Clean up                                | `make clean`, via script                       |
+| Update Python requirements              | `make update-pip-requirements`                 |
+| Check ShellCheck                        | `make shellcheck`, via script                  |
+| Check mypy                              | `make typelint`, via script                    |
+| Run tests                               | `make test`, via script via Docker             | `make test`         |
+| Check Black + isort                     | `make check-{black,isort}`, config in Makefile |
+| Apply Black + isort                     | `make {black,isort}`                           |
+| Check flake8                            | `make flake8`                                  |
+| Check safety                            | `make safety`, complex Makefile command        |
+| Check Semgrep                           | `make semgrep`, complex Makefile command       |
+| Additional linting                      | Ansible, Bandit, pylint; HTML, YAML            |
+| Extract source strings for localization | `make translate`, via script via Docker        |
+| Package                                 | `make build-debs`, via script                  |
 
 ### requirements.txt management
 
