@@ -10,7 +10,8 @@ While some of this material may eventually be reflected in the [developer docume
 
 ## Goals and principles
 
-- It should be easy to run the same thing that CI is running. Conversely, CI runs what you're running locally.
+- It should be easy to run the same thing that CI is running. Conversely, CI should run what you're running locally.
+- Similarly-named jobs and targets (e.g., `lint` and `make lint`) should do the same thing, following the principle of least surprise.
 - Standard tooling (e.g. ShellCheck) should be available opportunistically: even if a project has no shell scripts _yet_, ShellCheck should kick in automatically if it acquires one.
 - We're using Make as a command-runner, not for any real build logic.
   - Make's main pro is that it's universal, everyone knows "make test", etc. and already has it installed.
