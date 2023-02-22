@@ -19,6 +19,7 @@ While some of this material may eventually be reflected in the [developer docume
 - We should use tool-specific configuration (e.g. Black, pytest) rather than committing complex command invocations to Make targets.
   - Makes it easier for new developers who already have experience using the tool to also use the tool here.
   - Helps with other tooling, e.g. IDEs that know how to use the tool in the standard way (e.g. PyCharm can run `black` to autoformat every time you save a file), but won't know about our wrapper that contains our configuration arguments.
+- Non-trivial changes should (1) originate and get tested in project repositories; (2) get proposed formally in a pull request in `securedrop-tooling`; and finally (3) propagate back out to project repositories.  The DX working group can help you do this!
 
 ## CI overview
 
