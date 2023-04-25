@@ -1,1 +1,1 @@
-See [[Dependency specification and update policies]]
+Moved to developer docs: https://developers.securedrop.org/en/latest/dependency_updates.html
