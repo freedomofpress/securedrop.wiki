@@ -6,7 +6,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 ## Current project status
 
 ### Most recent release
-SecureDrop 2.5.1 was released on December 8, 2022. It included user and permissions-related changes. For more information, see the [full list of SecureDrop releases](https://github.com/freedomofpress/securedrop/releases).
+SecureDrop 2.5.2 was released on February 23, 2023. It included several dependency updates. For more information, see the [full list of SecureDrop releases](https://github.com/freedomofpress/securedrop/releases).
 
 ### SecureDrop Workstation Pilot
 
