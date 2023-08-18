@@ -7,7 +7,9 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.6.0 was released on June 22, 2023. It contains a number of security, accessibility, usability and performance improvements, including a new SecureDrop menu in the Admin and Journalist Workstations.
+
+SecureDrop 2.6.1 was released on August 17, 2023. It contains a fix to the logic for provisioning Journalist Workstations on Tails. As there were no server-side code changes, .deb packages were not built for this release.
+
 
 ### SecureDrop Workstation Pilot
 
