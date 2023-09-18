@@ -28,31 +28,39 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 **⋯ = started**\
 **✔ = completed**
 
-### Q4 2023
+### Q1 2022
+- **Cross-project**
+  - ✔ Onboard new team members
 - **SecureDrop Workstation:**
-  - ⋯ Update Fedora base template version to fedora38 
-  - ⋯ Export submissions to Veracrypt drives
-  - ⋯ Support viewing of additional file types
-  - ⋯ Qubes 4.2 support:
-    - ⋯  Update base template creation process
-    - ⋯  Update Qubes RPC policy formats
-    - ⋯  Simplify system provisioning
-    
+  - ⋯ Read receipts for journalist replies
+  - ⋯ Make SecureDrop Client translatable via Weblate
+  - ⋯ Deletion performance improvements
+  - ⋯ "Download conversation"
 - **SecureDrop Server:**
-  - ⋯ Use Sequioa for GPG operations
-  - ⋯ Use continuous workflow for localization
-
-### Q1 2024                                                           
-- **SecureDrop Workstation:**                                                   
-  - ⋯ Add support for cancelling downloads in the SecureDrop Client                                           
-  - ⋯ Add network performance information in the SecureDrop Client              
-  - ⋯ Qubes 4.2 support:       
-    - ⋯  Simplify system provisioning (ongoing)                                                 
-    - ⋯  Use Qubes updater for template updates, replacing custom update code   
-    - ⋯  Update SecureDrop Client launcher                                      
-    - ⋯  Improve installation process                                           
-    - ⋯  Add backup/restore for system configuration                            
-                                                                                
-- **SecureDrop Server:**                                                            
-  - ⋯ Add support for Tor PoW-based DDoS protection                             
-  - ⋯ Update administration tools for Tails Debian 12 upgrade 
+  - ✔ Deleted user management improvements
+  - ✔ Upgrade to Flask v2.0 
+  - ✔ Conclude accessibility improvements for JI/SI
+  - ✔ Support 11th-gen Intel chipsets for servers (kernel)
+  - ✔ Spam management improvements
+ 
+### Q2 2022
+- **Cross-project**
+  - ✔ Onboard new team members
+- **SecureDrop Workstation:**
+  - ✔ Read receipts for journalist replies 
+  - ✔ Make SecureDrop Client translatable via Weblate
+  - ✔ Deletion performance improvements
+  - ⋯ "Download conversation"
+  - ✔ fedora-35
+  - ✔ Qubes 4.1 compatibility
+  - ✔ Signing key udpate
+- **SecureDrop Server:**
+  - ✔ Source Interface design standardization
+  - ✔ Allow removal of unsupported languages
+  - ✔ 2FA security fixes
+  - ✔ Signing key update
+  - ✔ Source keyring management improvements
+  - ✔ demo.securedrop.org improvements (deployment branch; landing page contents in public repo)
+  - ⋯ Inverted sign-in flow for Source Interface
+  - ✔ Unified sessions for Journalist Interface and API
+  - ✔ Functional test refactoring (community contribution)
