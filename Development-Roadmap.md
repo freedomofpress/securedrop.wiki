@@ -26,7 +26,9 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 [[Roadmap/Archive]]
 
 **⋯ = started**\
-**✔ = completed**### Q4 2023
+**✔ = completed**
+
+### Q4 2023
 - **SecureDrop Workstation:**
   - ⋯ Update Fedora base template version to fedora38 
   - ⋯ Export submissions to Veracrypt drives
