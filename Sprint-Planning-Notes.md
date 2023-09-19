@@ -1,7 +1,11 @@
-The SecureDrop team at Freedom of the Press Foundation organizes its work into two week sprints. These sprints do include volunteer-submitted PRs, and volunteers are also welcome to participate through the sprint format if they like. Sprint planning meetings happen every two weeks on Wednesdays [at 1 PM PT](https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+Sprint+Planning&year=&month=&day=&hour=13&min=00&sec=00&p1=224&am=15), and are typically 120 minutes long. They take place in our [standing GMeet room](https://meet.google.com/ekb-kkhf-mrk).
+The SecureDrop team at Freedom of the Press Foundation organizes its work into three-week sprints (formerly two-week sprints). These sprints do include volunteer-submitted PRs, and volunteers are also welcome to participate through the sprint format if they like. Sprint planning meetings happen every 3 weeks on Mondays [at 1 PM PT](https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+Sprint+Planning&year=&month=&day=&hour=13&min=00&sec=00&p1=224&am=15), and are typically 120 minutes long. They take place in a [standing GMeet room](https://meet.google.com/gmu-uzxa-rco).
+
 
 These are mostly interactive meetings with lots of discussion of pending work, but you can find links to any working documents and notes below.
 
+- [[Sprint Planning Meeting/2023-09-19]]
+
+## Archived 2-week sprint planning notes
 - [[Sprint Planning Meeting/2022-06-08]]
 - [[Sprint Planning Meeting/2022-05-25]]
 - [[Sprint Planning Meeting/2022-05-11]]
