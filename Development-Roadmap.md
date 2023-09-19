@@ -13,7 +13,7 @@ SecureDrop 2.6.1 was released on August 17, 2023. It contains a fix to the logic
 
 ### SecureDrop Workstation Pilot
 
-A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information.
+A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post announcing the pilot](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information. We intend to end the pilot period with the release of Qubes 4.2, incorporating lessons learned into an updated version of SecureDrop Workstation that will act as the base for a general release. See our [blog post describing future directions for Securedrop](https://securedrop.org/news/future-directions-for-securedrop/) for more information on that and other plans.
 
 ## Roadmap
 
