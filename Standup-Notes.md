@@ -9,7 +9,7 @@ We additionally allow ourselves time for:
 - Discussion points, as noted on the board
 
 
-Previously we kept notes, which are archived below:
+We don't currently keep daily notes. Previous notes are archived below:
 
 # August 2021
 - [[Standup Notes/2021-08-09]]
