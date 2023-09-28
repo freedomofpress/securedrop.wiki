@@ -1,14 +1,15 @@
-This page is a list of the notes of the development team's daily standups; this includes both FPF staff and volunteers who want to give status updates. A standup typically answers three questions:
+The development team has daily standups on Monday through Thursday; this includes both FPF staff and volunteers who want to give status updates. The standups are announced on [gitter](https://gitter.im/freedomofpress/securedrop) and held in a [Google Meet room](http://meet.google.com/vsp-jgxg-cov). A standup typically answers three questions:
 
 - What did you do yesterday / most recent work day?
 - What are you planning to do today?
 - What blockers or impediments, if any, do you anticipate?
 
 We additionally allow ourselves time for:
-- Review of the [project board](https://github.com/orgs/freedomofpress/projects/1)
+- Review of the [project board](https://github.com/orgs/freedomofpress/projects/17/views/2)
 - Discussion points, as noted on the board
 
-As of August 2021, the team has moved mostly to asynchronous standups which typically take place on the team's internal Slack. If you would like to request more visibility and to be involved on a day-to-day basis in the team's work, please don't hesitate to ask on https://gitter.im/freedomofpress/securedrop
+
+Previously we kept notes, which are archived below:
 
 # August 2021
 - [[Standup Notes/2021-08-09]]
