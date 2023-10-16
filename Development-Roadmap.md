@@ -6,11 +6,14 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 ## Current project status
 
 ### Most recent release
-SecureDrop 2.5.2 was released on February 23, 2023. It included several dependency updates. For more information, see the [full list of SecureDrop releases](https://github.com/freedomofpress/securedrop/releases).
+
+
+SecureDrop 2.6.1 was released on August 17, 2023. It contains a fix to the logic for provisioning Journalist Workstations on Tails. As there were no server-side code changes, .deb packages were not built for this release.
+
 
 ### SecureDrop Workstation Pilot
 
-A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information.
+A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post announcing the pilot](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information. We intend to end the pilot period with the release of Qubes 4.2, incorporating lessons learned into an updated version of SecureDrop Workstation that will act as the base for a general release. See our [blog post describing future directions for Securedrop](https://securedrop.org/news/future-directions-for-securedrop/) for more information on that and other plans.
 
 ## Roadmap
 
@@ -25,39 +28,31 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 **⋯ = started**\
 **✔ = completed**
 
-### Q1 2022
-- **Cross-project**
-  - ✔ Onboard new team members
+### Q4 2023
 - **SecureDrop Workstation:**
-  - ⋯ Read receipts for journalist replies
-  - ⋯ Make SecureDrop Client translatable via Weblate
-  - ⋯ Deletion performance improvements
-  - ⋯ "Download conversation"
+  - ⋯ Update Fedora base template version to fedora38 
+  - ⋯ Export submissions to Veracrypt drives
+  - ⋯ Support viewing of additional file types
+  - ⋯ Qubes 4.2 support:
+    - ⋯  Update base template creation process
+    - ⋯  Update Qubes RPC policy formats
+    - ⋯  Simplify system provisioning
+    
 - **SecureDrop Server:**
-  - ✔ Deleted user management improvements
-  - ✔ Upgrade to Flask v2.0 
-  - ✔ Conclude accessibility improvements for JI/SI
-  - ✔ Support 11th-gen Intel chipsets for servers (kernel)
-  - ✔ Spam management improvements
- 
-### Q2 2022
-- **Cross-project**
-  - ✔ Onboard new team members
-- **SecureDrop Workstation:**
-  - ✔ Read receipts for journalist replies 
-  - ✔ Make SecureDrop Client translatable via Weblate
-  - ✔ Deletion performance improvements
-  - ⋯ "Download conversation"
-  - ✔ fedora-35
-  - ✔ Qubes 4.1 compatibility
-  - ✔ Signing key udpate
-- **SecureDrop Server:**
-  - ✔ Source Interface design standardization
-  - ✔ Allow removal of unsupported languages
-  - ✔ 2FA security fixes
-  - ✔ Signing key update
-  - ✔ Source keyring management improvements
-  - ✔ demo.securedrop.org improvements (deployment branch; landing page contents in public repo)
-  - ⋯ Inverted sign-in flow for Source Interface
-  - ✔ Unified sessions for Journalist Interface and API
-  - ✔ Functional test refactoring (community contribution)
+  - ⋯ Use Sequioa for GPG operations
+  - ⋯ Use continuous workflow for localization
+
+### Q1 2024                                                           
+- **SecureDrop Workstation:**                                                   
+  - ⋯ Add support for cancelling downloads in the SecureDrop Client                                           
+  - ⋯ Add network performance information in the SecureDrop Client              
+  - ⋯ Qubes 4.2 support:       
+    - ⋯  Simplify system provisioning (ongoing)                                                 
+    - ⋯  Use Qubes updater for template updates, replacing custom update code   
+    - ⋯  Update SecureDrop Client launcher                                      
+    - ⋯  Improve installation process                                           
+    - ⋯  Add backup/restore for system configuration                            
+                                                                                
+- **SecureDrop Server:**                                                            
+  - ⋯ Add support for Tor PoW-based DDoS protection                             
+  - ⋯ Update administration tools for Tails Debian 12 upgrade 
