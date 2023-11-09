@@ -37,8 +37,8 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - ⋯  Simplify system provisioning
     
 - **SecureDrop Server:**
-  - ⋯ Use Sequioa for GPG operations :heavy_check_mark: 
-  - ⋯ Use continuous workflow for localization :heavy_check_mark: 
+  - ✔ Use Sequioa for GPG operations 
+  - ✔ Use continuous workflow for localization
 
 ### Q1 2024                                                           
 - **SecureDrop Workstation:**                                                   
