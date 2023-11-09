@@ -7,9 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-
-SecureDrop 2.6.1 was released on August 17, 2023. It contains a fix to the logic for provisioning Journalist Workstations on Tails. As there were no server-side code changes, .deb packages were not built for this release.
-
+SecureDrop 2.7.0 was released on November 7, 2023. It includes a migration from GnuPG to Sequoia for OpenPGP cryptography functionality, updates to support continuous localization via Weblate, and miscellaneous other bugfixes and updates.
 
 ### SecureDrop Workstation Pilot
 
@@ -39,8 +37,8 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - ⋯  Simplify system provisioning
     
 - **SecureDrop Server:**
-  - ⋯ Use Sequioa for GPG operations
-  - ⋯ Use continuous workflow for localization
+  - ⋯ Use Sequioa for GPG operations :heavy_check_mark: 
+  - ⋯ Use continuous workflow for localization :heavy_check_mark: 
 
 ### Q1 2024                                                           
 - **SecureDrop Workstation:**                                                   
