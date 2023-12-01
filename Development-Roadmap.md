@@ -28,7 +28,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 ### Q4 2023
 - **SecureDrop Workstation:**
-  - ⋯ Update Fedora base template version to fedora38 
+  - ✔ Update Fedora base template version to fedora38 
   - ⋯ Export submissions to Veracrypt drives
   - ⋯ Support viewing of additional file types
   - ⋯ Qubes 4.2 support:
