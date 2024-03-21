@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.7.0 was released on November 7, 2023. It includes a migration from GnuPG to Sequoia for OpenPGP cryptography functionality, updates to support continuous localization via Weblate, and miscellaneous other bugfixes and updates.
+SecureDrop 2.8.0 was released on March 12, 2024. It includes support for Tails 6 Admin and Journalist  Workstations, along with other miscellaneous bugfixes and updates.
 
 ### SecureDrop Workstation Pilot
 
@@ -29,7 +29,7 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 ### Q4 2023
 - **SecureDrop Workstation:**
   - ✔ Update Fedora base template version to fedora38 
-  - ⋯ Export submissions to Veracrypt drives
+  - ✔ Export submissions to Veracrypt drives
   - ⋯ Support viewing of additional file types
   - ⋯ Qubes 4.2 support:
     - ⋯  Update base template creation process
@@ -53,4 +53,4 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
                                                                                 
 - **SecureDrop Server:**                                                            
   - ⋯ Add support for Tor PoW-based DDoS protection                             
-  - ⋯ Update administration tools for Tails Debian 12 upgrade 
+  - ✔ Update administration tools for Tails Debian 12 upgrade 
