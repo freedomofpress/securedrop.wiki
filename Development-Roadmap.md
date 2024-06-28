@@ -42,15 +42,31 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
 
 ### Q1 2024                                                           
 - **SecureDrop Workstation:**                                                   
-  - ⋯ Add support for cancelling downloads in the SecureDrop Client                                           
-  - ⋯ Add network performance information in the SecureDrop Client              
+  - ⋯ Add support for cancelling downloads in the SecureDrop Client - deferred to Q3                                         
+  - ⋯ Add network performance information in the SecureDrop Client - deferred to Q3             
   - ⋯ Qubes 4.2 support:       
     - ⋯  Simplify system provisioning (ongoing)                                                 
-    - ⋯  Use Qubes updater for template updates, replacing custom update code   
-    - ⋯  Update SecureDrop Client launcher                                      
-    - ⋯  Improve installation process                                           
-    - ⋯  Add backup/restore for system configuration                            
+    - ⋯  Use Qubes updater for template updates, replacing custom update code (ongoing)
+    - ⋯  Update SecureDrop Client launcher (ongoing)                                  
+    - ⋯  Improve installation process (ongoing)                                          
+    - ⋯  Add backup/restore for system configuration - deferred to Q3                      
                                                                                 
 - **SecureDrop Server:**                                                            
-  - ⋯ Add support for Tor PoW-based DDoS protection                             
+  - ⋯ Add support for Tor PoW-based DDoS protection  - deferred to Q2                           
   - ✔ Update administration tools for Tails Debian 12 upgrade 
+
+
+### Q2 2024                                                           
+- **SecureDrop Workstation:**                                                   
+  - ✔ Auto-resume failed downloads in SecureDrop Client                                            
+  - ⋯ Qubes 4.2 support:       
+    - ✔  Simplify system provisioning (ongoing)                                                 
+    - ✔  Use Qubes updater for template updates, uUpdate SecureDrop Client launcher                                      
+    - ✔  Improve installation process                                           
+    - ⋯  Add backup/restore for system configuration - deferred to Q3                          
+                                                                                
+- **SecureDrop Server:**                                                            
+  - ✔ Add support for Tor PoW-based DDoS protection     
+  - ✔ Add API support for partial content requests
+                                                                           
+
