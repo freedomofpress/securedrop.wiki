@@ -63,7 +63,6 @@ A pilot project is underway to evaluate the use of Qubes OS as the foundation of
     - ✔  Simplify system provisioning (ongoing)                                                 
     - ✔  Use Qubes updater for template updates, uUpdate SecureDrop Client launcher                                      
     - ✔  Improve installation process                                           
-    - ⋯  Add backup/restore for system configuration - deferred to Q3                          
                                                                                 
 - **SecureDrop Server:**                                                            
   - ✔ Add support for Tor PoW-based DDoS protection     
