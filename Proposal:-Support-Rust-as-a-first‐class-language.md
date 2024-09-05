@@ -91,7 +91,7 @@ SecureDrop server currently shells out to `gpg` via the pretty_bad_privacy libra
 
 It is infeasible to port all of SecureDrop to Rust, but there numerous deficiencies with pretty_bad_privacy that switching to Sequoia will be a significant improvement. The gpg-calling functions have already been mostly isolated via the `EncryptionManager` class. Everything will cross the Rust<-->Python bridge as `String/str` or `Vec<u8>/bytes`, no other types needed.
 
-(Note that this idea is [a separate proposal](https://github.com/freedomofpress/securedrop-engineering/pull/18).)
+(Note that this idea is [a separate proposal](https://github.com/freedomofpress/securedrop/wiki/Proposal:-Replace-pretty_bad_privacy-with-Sequoia-for-PGP-operations-in-SecureDrop-server).)
 
 ### Selected proposal
 The above proposal described in "Initial proposal" was selected.
