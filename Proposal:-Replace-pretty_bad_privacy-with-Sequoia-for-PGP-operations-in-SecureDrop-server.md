@@ -26,7 +26,7 @@ It is worth noting that this is a shortish-term problem, as the next-gen SD work
 
 ### Solution impact
 
-* We will be shipping written-here Rust code as part of SecureDrop (related: #10).
+* We will be shipping written-here Rust code as part of SecureDrop ([related](https://github.com/freedomofpress/securedrop/wiki/Proposal:-Support-Rust-as-a-first%E2%80%90class-language)).
 * Developers feel a lot better about not relying on unmaintained and hacky code for probably one of the most critical parts of SecureDrop - the encryption. We would be in a much better position to deal with any future potential security issues in this area of code.
 * If successful, it is likely that we will pursue replacing gpg with Sequoia in SDW and other places.
 * Messages and files will be encrypted with a non-gpg implementation of OpenPGP. There is some possibility for interop issues if journalists are using GPG on the Tails workstation/SDW, however the Sequoia team appears to care and [has active testing for interop](https://tests.sequoia-pgp.org/#Key_Generation).
