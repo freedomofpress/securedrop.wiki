@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.10.0 was released on September 18, 2024. It addresses one medium-severity and several low-severity security issues found in a routine audit by 7ASecurity.
+SecureDrop 2.10.1 was released on October 22, 2024. This was a translation-only release, with no functional changes from the 2.10.0 version.
 
 ### SecureDrop Workstation Pilot
 
