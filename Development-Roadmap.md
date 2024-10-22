@@ -15,7 +15,7 @@ SecureDrop Workstation is a Qubes-based system designed to make journalists' use
 
 Following the completion of a pilot programme, and the release of version 1.0.0 on Qubes 4.2 in July 2024, we are working to make SecureDrop Workstation broadly available to existing and new users of SecureDrop. 
 
-See our [blog post describing future directions for Securedrop](https://securedrop.org/news/future-directions-for-securedrop/) for more information on the issues that motivated both SecureDrop Worksation  and future plans for a next-generation version of SecureDrop.
+See our [blog post describing future directions for Securedrop](https://securedrop.org/news/future-directions-for-securedrop/) for more information on the issues that motivated both SecureDrop Workstation  and future plans for a next-generation version of SecureDrop.
 
 ## Roadmap
 
