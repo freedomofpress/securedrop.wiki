@@ -9,9 +9,13 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 SecureDrop 2.10.1 was released on October 22, 2024. This was a translation-only release, with no functional changes from the 2.10.0 version.
 
-### SecureDrop Workstation Pilot
+### SecureDrop Workstation 
 
-A pilot project is underway to evaluate the use of Qubes OS as the foundation of an integrated SecureDrop Workstation, with a graphical SecureDrop Client application. See our [blog post announcing the pilot](https://securedrop.org/news/piloting-securedrop-workstation-qubes-os/) for more information. We intend to end the pilot period with the release of Qubes 4.2, incorporating lessons learned into an updated version of SecureDrop Workstation that will act as the base for a general release. See our [blog post describing future directions for Securedrop](https://securedrop.org/news/future-directions-for-securedrop/) for more information on that and other plans.
+SecureDrop Workstation is a Qubes-based system designed to make journalists' use of SecureDrop easier and safer. It replaces the classic workflow involving a separate Tails-based Journalist Workstation and air-gapped Secure Viewing Station with a single computer, using Qubes' security features to provide an equivalent to the air gap for decrypting and viewing submissions. It also simplifies the workflow, replacing the manual process of downloading and decrypting files with a PyQT application that presents a chat-like interface for journalists. 
+
+Following the completion of a pilot programme, and the release of version 1.0.0 on Qubes 4.2 in July 2024, we are working to make SecureDrop Workstation broadly available to existing and new users of SecureDrop. 
+
+See our [blog post describing future directions for Securedrop](https://securedrop.org/news/future-directions-for-securedrop/) for more information on the issues that motivated both SecureDrop Worksation  and future plans for a next-generation version of SecureDrop.
 
 ## Roadmap
 
