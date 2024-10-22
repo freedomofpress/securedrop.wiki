@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.9.0 was released on June 27, 2024. It included an updated expiry date for the release signing key, API support for partial content requests, and support for Tor's PoW-based anti-dDoS defense.
+SecureDrop 2.10.0 was released on September 18, 2024. It addresses one medium-severity and several low-severity security issues found in a routine audit by 7ASecurity.
 
 ### SecureDrop Workstation Pilot
 
