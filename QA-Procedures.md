@@ -48,15 +48,34 @@ Once cloned, `git fetch --tags`, verify the tag for the release branch you are t
 
 4. Manually edit `install_files/ansible-base/roles/install-fpf-repo/defaults/main.yml` to use:
 
+```patch
+--- a/install_files/ansible-base/roles/install-fpf-repo/defaults/main.yml
++++ b/install_files/ansible-base/roles/install-fpf-repo/defaults/main.yml
+@@ -10,7 +10,7 @@
+ #
+ # For testing/QA, set this URL to another apt server. You must also update
+ # the associated public key for the apt repo for testing/QA.
+-apt_repo_url: https://apt.freedom.press
++apt_repo_url: https://apt-test.freedom.press
+ 
+ # By default, install packages from the apt-repo, but under
+ # staging hosts we'll prefer locally-built deb packages
+@@ -20,7 +20,7 @@ install_local_packages: False
+ # May be overridden in staging to install from a test/QA server,
+ # the Release file for which will *not* be signed with the prod key.
+ apt_repo_pubkey_files:
+-  - fpf-signing-key-2021.pub
++  - apt-test-signing-key.pub
+ 
+ # As of v2.0.0, only Focal is supported.
+ apt_repo_target_distro: "{{ ansible_distribution_release }}"
 ```
-apt_repo_url: https://apt-test.freedom.press
-...
-apt_repo_pubkey_files:
-    - apt-test-signing-key.pub
-```
+
 5. Copy the apt-test  signing key to each server manually:
     ```
-    cat install_files/ansible-base/roles/install-fpf-repo/files/apt-test-signing-key.pub | ssh <sd admin>@<server ip> sudo apt-key add
+    USER=sdadmin  # or "vagrant", etc.
+    IP=A.B.C.D  # per server
+    cat install_files/ansible-base/roles/install-fpf-repo/files/apt-test-signing-key.pub | ssh ${USER}@${IP} sudo apt-key add
     ```
 
 5. `cd ~/Persistent/securedrop/install_files/ansible-base/` and copy in the required .asc files, and optionally, copy the `site-specific` file into `./group_vars/all/` (this will pre-populate your previous configuration during setup, and save you some time and typing).
