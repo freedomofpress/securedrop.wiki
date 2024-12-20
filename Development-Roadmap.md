@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.10.1 was released on October 22, 2024. This was a translation-only release, with no functional changes from the 2.10.0 version.
+SecureDrop 2.11.0 was released on December 17, 2024. This release was mainly focused on changes required to prepare for a Q1-2025 migration to Ubuntu 24.04 (Noble), but also contained multiple fixes and cleanups uncovered during Noble prep.
 
 ### SecureDrop Workstation 
 
