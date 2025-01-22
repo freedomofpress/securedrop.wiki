@@ -12,6 +12,8 @@ The noble migration upgrade script is designed to be run fully automatically. It
 
 The script is broken down into a series of sequential steps. A systemd timer regularly starts the script every 3 minutes, including after reboots are crashes. The current step is stored in a state file so it can be safely resumed. Each step is internally idempotent, so in case it crashes midway through a step, it'll be safe to resume from the beginning of it.
 
+The timer is invoked so frequently because it should restart pretty quickly after a reboot or a crash. The no-op case is pretty quiet and light. (It probably could be every minute but then I didn't have enough time between runs to manually poke at things while debugging.)
+
 ### Triggers and bucketing
 
 A configuration file (`/usr/share/securedrop/noble-upgrade.json`), shipped by the securedrop-config package, provides instructions on when to actually begin the upgrade.
