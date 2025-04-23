@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.12.0 was released on March 18, 2025. It contains support for Ubuntu 24.04 (Noble), including a semiautomated and fully automated migration process.
+SecureDrop 2.12.1 was released on March 31, 2025. It was an Admin Workstation-only release, which improved the reliability of the semiautomated Ubuntu Noble upgrade when using SSH-over-Tor.
 
 ### SecureDrop Workstation 
 
