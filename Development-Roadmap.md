@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.12.1 was released on March 31, 2025. It was an Admin Workstation-only release, which improved the reliability of the semiautomated Ubuntu Noble upgrade when using SSH-over-Tor.
+SecureDrop 2.12.2 was released on April 22, 2025. It included configuration changes to trigger the first phase of automatic updates for SecureDrop servers from Ubuntu 20.04 (Focal) to Ubuntu 24.04 (Noble), along with miscellaneous dependency updates and bugfixes.
 
 ### SecureDrop Workstation 
 
