@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.11.1 was released on December 19, 2024. This was a hotfix release against 2.11.0, fixing a bug that caused OSSEC to send multiple spurious alerts after falsely identifying a successful system check as failed.
+SecureDrop 2.12.2 was released on April 22, 2025. It included configuration changes to trigger the first phase of automatic updates for SecureDrop servers from Ubuntu 20.04 (Focal) to Ubuntu 24.04 (Noble), along with miscellaneous dependency updates and bugfixes.
 
 ### SecureDrop Workstation 
 
