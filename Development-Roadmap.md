@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.12.2 was released on April 22, 2025. It included configuration changes to trigger the first phase of automatic updates for SecureDrop servers from Ubuntu 20.04 (Focal) to Ubuntu 24.04 (Noble), along with miscellaneous dependency updates and bugfixes.
+SecureDrop 2.12.9 was released on July 10, 2025. It included configuration changes to disable upgrades from Ubuntu 20.04 (Focal) to Ubuntu 24.04 (Noble), along with UI and dependency updates.
 
 ### SecureDrop Workstation 
 
