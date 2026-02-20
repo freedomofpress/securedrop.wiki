@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.12.9 was released on July 10, 2025. It included configuration changes to disable upgrades from Ubuntu 20.04 (Focal) to Ubuntu 24.04 (Noble), along with UI and dependency updates.
+SecureDrop 2.14.0 was released on February 19, 2026. It includes changes to ensure KeePassXC is available with the admin tools, source guidance updates for the Source Interface, and other miscellaneous updates and bugfixes.
 
 ### SecureDrop Workstation 
 
