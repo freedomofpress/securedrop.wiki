@@ -21,6 +21,21 @@ You can check for unwrapped strings (e.g., `"foo"` instead of `gettext("foo")`) 
 
 Any `foo` that doesn't show up like `[!foo!]` is unwrapped.
 
+## Working with large datasets
+
+Round-trip workflows for generating, exporting, and importing large datasets (both the database and the [`STORE_DIR`]) differ slightly by environment:
+
+| Environment | Generator | Export path | Import path |
+| --- | --- | --- | --- |
+| Development | [`loaddata.py`] | **TODO** [#7792] | [`loadfixeddata.py`] |
+| Staging/production | [`loaddata.py`] | [`securedrop-admin backup`][backup] | [`securedrop-admin restore --skip-tor`][backup] |
+
+[#7792]: https://github.com/freedomofpress/securedrop/issues/7792
+[backup]: https://docs.securedrop.org/en/stable/admin/maintenance/backup_and_restore.html
+[`loaddata.py`]: https://github.com/freedomofpress/securedrop/blob/develop/securedrop/loaddata.py
+[`loadfixeddata.py`]: https://github.com/freedomofpress/securedrop/blob/develop/securedrop/loadfixeddata.py
+[`STORE_DIR`]: https://github.com/freedomofpress/securedrop/blob/04a4c989c4953e1ed0bab13d4cdea34046052871/securedrop/config.py.example#L69
+
 ## RC QA 
 
 ### Hardware installation from scratch (clean install scenario):
