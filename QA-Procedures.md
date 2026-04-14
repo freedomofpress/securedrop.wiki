@@ -135,9 +135,8 @@ Once cloned, `git fetch --tags`, verify the tag for the release branch you are t
 
 2. Either run the ansible QA playbook:   
 ```
-cd ~/Persistent/securedrop
-source admin/.venv3/bin/activate 
-cd install_files/ansible-base
+source /usr/share/securedrop-admin/venv/bin/activate
+cd ~/Persistent/securedrop/install_files/ansible-base
 ansible-playbook -vv --diff securedrop-qa.yml
 ```
 
