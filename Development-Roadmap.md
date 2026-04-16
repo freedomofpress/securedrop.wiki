@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.14.0 was released on February 19, 2026. It includes changes to ensure KeePassXC is available with the admin tools, source guidance updates for the Source Interface, and other miscellaneous updates and bugfixes.
+SecureDrop 2.15.0 was released on April 16, 2026.  It enables an updated API, which is required for [the new Inbox application](https://securedrop.org/news/securedrop-inbox-is-coming/) that will be released soon.
 
 ### SecureDrop Workstation 
 
