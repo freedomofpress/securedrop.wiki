@@ -7,7 +7,7 @@ Please note that this is a tentative roadmap. As releases approach, tickets will
 
 ### Most recent release
 
-SecureDrop 2.15.0 was released on April 16, 2026.  It enables an updated API, which is required for [the new Inbox application](https://securedrop.org/news/securedrop-inbox-is-coming/) that will be released soon.
+SecureDrop 2.15.1 was released on April 23, 2026.  It improves memory management by the v2 Journalist API and fixes an issue where restoring backups without transferring over the network would previously fail.
 
 ### SecureDrop Workstation 
 
