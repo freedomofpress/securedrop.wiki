@@ -9,7 +9,7 @@ now use SecureDrop.
 
 ## When's the next hackathon?
 
-The next SecureDrop hackathon will take place at the [2022 Aaron Swartz Day and International Hackathon](https://www.aaronswartzday.org/) on **November 12-13, 2022** with in-person participation at the Internet Archive in San Francisco, and remote participation world-wide.
+The next SecureDrop hackathon will take place at the [2026 Aaron Swartz Day and International Hackathon](https://www.aaronswartzday.org/) on **November 8, 2026** with in-person participation at the Internet Archive in San Francisco, and remote participation world-wide.
 
 Please join us in our [Gitter chatroom](https://gitter.im/freedomofpress/securedrop) during the event. 
 
